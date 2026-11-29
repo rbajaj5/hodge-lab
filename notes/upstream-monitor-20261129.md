@@ -1,5 +1,26 @@
 # Discussion reports and evidence limits — 29 November 2026
 
+## Correction — 29 November 2026, 23:04 UTC collection
+
+The original 22:07 account below and ledger checkpoint 174 transposed the names of two targets. This is a Hodge Lab labeling error, not a change to the upstream claims. The captured discussion headers and the authors' explicit target names establish the following mapping:
+
+| Discussion and source post | Correct target | Reported family data |
+| --- | --- | --- |
+| [#116 / 19869137](https://github.com/hodge-computer/sextics/discussions/116#discussioncomment-19869137) | `klein-coupled-character` | G14, affine dimension 50, rational Hodge numbers (63,246,63), proposed support-family bound 63 |
+| [#127 / 19869131](https://github.com/hodge-computer/sextics/discussions/127#discussioncomment-19869131) | `one-reflection-skew` | G24, dimension 61, rational Hodge numbers (47,154,47), proposed support-family bound 47 |
+
+In the historical section “One-reflection and Klein”, the first paragraph describes **Klein**, the second describes **one-reflection**, and the following degree-seven closure and Fermat-cover notation correction both concern **one-reflection**. In particular, the reported exclusion of all pure-character Jacobian degree-seven denominators belongs to `one-reflection-skew`. It leaves non-Jacobian `1110` components and even mixtures open. It is not a full degree-seven exclusion. The README table now uses this correct attribution; checkpoint 175 explicitly corrects checkpoint 174 without altering its history.
+
+The [25 November note](upstream-monitor-20261125.md) and the [22:07 source receipt](../results/upstream-monitor-20261129/review.json) already have the correct source mapping and remain unchanged. The numerical data, claimed family scope, author attribution, unverified mathematical status, and four-plus-two bounds and missing packet are unaffected.
+
+The next complete capture contains the same 58 comments and 26 replies. Seventeen records have later link/rendering edits; 67 records and all IDs and reply-parent relationships match. There are no additions, removals or thread metadata changes. These edits preserve mathematical claims, previously recorded credit and acceptance status; the mixed-biweight conic-pencil and flex-cover routes remain alternative drafts. Their mathematical arguments were not replayed.
+
+Upstream remains at `d22d25556ed2de562945e3fb78d1b1cec489f367`, and all 385 target/policy pins match. Hodge Lab is based on `0f48690da5d7db3b94af5c3e8e669fa874d6fa17`, the preceding notebook publication. The catalogue remains **82 targets, 67 published acceptances and 15 without acceptance**, and the contribution tally remains **30 discussion contributions / one closed maintenance PR / zero accepted authored solves**. This correction and the bounded source comparison are recorded in the [new receipt](../results/upstream-monitor-20261129-2304/review.json); no upstream action or mathematical verification occurred.
+
+## Historical account — 22:07 UTC
+
+The original account is retained below. Its four target labels identified above are superseded by this correction.
+
 Collected at 22:07 UTC. Benjamin Diamond now reports unconditional four-plus-two denominator bounds and Picard rank one for the polarized K3 factor, alongside family and construction restrictions for other targets. These are discussion claims, not mathematical checks executed by Hodge Lab or new published acceptances. The catalogue remains **82 targets, 67 published acceptances and 15 targets without acceptance**.
 
 ## Source pins and comparison

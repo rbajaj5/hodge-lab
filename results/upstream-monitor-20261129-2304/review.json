@@ -1,0 +1,1382 @@
+{
+  "schema_version": 1,
+  "automation_id": "hodge-discussion-watch",
+  "heartbeat_trigger_utc": "2026-11-29T23:03:48.347Z",
+  "recorded_utc": "2026-11-29T23:09:55.017224+00:00",
+  "notebook_parent": "0f48690da5d7db3b94af5c3e8e669fa874d6fa17",
+  "repository_head_snapshot": {
+    "retrieved_utc": "2026-11-29T23:04:47.692019+00:00",
+    "method": "read-only gh api REST, 45-second timeout per request",
+    "operations": [
+      {
+        "endpoint": "repos/rbajaj5/hodge-lab/commits/main",
+        "exit_code": 0
+      },
+      {
+        "endpoint": "repos/hodge-computer/sextics/commits/main",
+        "exit_code": 0
+      },
+      {
+        "endpoint": "repos/hodge-computer/sextics/git/trees/d22d25556ed2de562945e3fb78d1b1cec489f367?recursive=1",
+        "exit_code": 0
+      }
+    ],
+    "heads": {
+      "hodge-computer/sextics": {
+        "sha": "d22d25556ed2de562945e3fb78d1b1cec489f367",
+        "url": "https://github.com/hodge-computer/sextics/commit/d22d25556ed2de562945e3fb78d1b1cec489f367",
+        "message": "Merge pull request #279 from hodge-computer/docs/frontier-obstructions-sweep\n\nDocument §3D.8 annihilators, weighted-Fano extension counts, and open-instance obstructions",
+        "committer_date": "2026-11-24T20:45:49Z"
+      },
+      "rbajaj5/hodge-lab": {
+        "sha": "0f48690da5d7db3b94af5c3e8e669fa874d6fa17",
+        "url": "https://github.com/rbajaj5/hodge-lab/commit/0f48690da5d7db3b94af5c3e8e669fa874d6fa17",
+        "message": "Record scoped November 29 discussion claims and evidence gaps",
+        "committer_date": "2026-11-29T22:16:40Z"
+      }
+    },
+    "upstream_comparison_base": "d22d25556ed2de562945e3fb78d1b1cec489f367",
+    "baseline_source": "C:\\Users\\anaxe\\Documents\\Codex\\2026-10-16\\what-is-hodge-theory-by-the\\work\\discussion-monitor\\latest-repository-heads.json",
+    "upstream_head_unchanged": true,
+    "target_and_policy_blobs": {
+      "AGENTS.md": "aeac43db82d97a8337457c807b47c02405de25ec",
+      "CONTRIBUTING.md": "2d19db6b025cea6df526ccf1c5543be717a906e8",
+      "MAINTAINING.md": "a0ca05c91a1605fd8ee3b4fef8a07fa3163ff1db",
+      "README.md": "72022bf07f19fd4a1796155d1c92df8ff18975ca",
+      "data/block-q2/acceptance.json": "277f243c957ca6fbf61a1f8975c74be6270e5939",
+      "data/block-q2/instance.rec": "9da098f7fd53d3b4212935dcb32de14afa1e5935",
+      "data/block-q2/proof.json": "11a2445aa4eca6214071826f77aceec61bd0e80d",
+      "data/block-q2/provenance.json": "e8daa6f515702a9c649042d2d572397e8ef090bf",
+      "data/block-q2/why.md": "3654c79ffd1c54e483fd75b2fb9ebf1bdc17cded",
+      "data/cofactor-eight/acceptance.json": "13ee2c404808fe411caceb0b024fbd036c177386",
+      "data/cofactor-eight/instance.rec": "04a55f3e70a68ef068f09ae3d70acc438c740a4d",
+      "data/cofactor-eight/proof.json": "e044dd42b657b56a1e69c6766f3bf23b8318ec17",
+      "data/cofactor-eight/provenance.json": "24f373063b1ddb2212575fa0ac7ad6d815b3c57d",
+      "data/cofactor-eight/why.md": "8c5be4343d38d3f850ba0377e236516d3e837709",
+      "data/cofactor-mixed/acceptance.json": "5626a22e69b6bca0ba78edaa35f7792de08fc585",
+      "data/cofactor-mixed/instance.rec": "864ba8820316520489f601ad0622b268eb6d02da",
+      "data/cofactor-mixed/proof.json": "0ffc26a0bd1b8fbeb12f1f676429d11533b4b70e",
+      "data/cofactor-mixed/provenance.json": "376f82f23f73eb41d1e8ca967a810e87b893de52",
+      "data/cofactor-mixed/why.md": "fe3fe413052eb0041b7e395090bb1637c78eec1a",
+      "data/collision-h3/acceptance.json": "c74c092b259e17dac8f33f261a2b10d88ecd0df8",
+      "data/collision-h3/instance.rec": "f993541b1fe76a143d272a7939cc8073e580c218",
+      "data/collision-h3/proof.json": "ddc03d9aca092d9f7e681724da8ba12ca97a6094",
+      "data/collision-h3/provenance.json": "73b90990a66e03e9b5827838a308149c52efb725",
+      "data/collision-h3/why.md": "febcfd66a5ce0ffac23e71e99c8383834c52ffd6",
+      "data/completed-square-nambu-holdout/acceptance.json": "34d65d28cce2e3918f62123602a2feab5b5fd180",
+      "data/completed-square-nambu-holdout/instance.rec": "8d210d8bd9cc589a1668597c93292b4e16038dec",
+      "data/completed-square-nambu-holdout/proof.json": "553cb7adc4cb55ff1a688301766439a44ffb5925",
+      "data/completed-square-nambu-holdout/provenance.json": "6c834d6c5d2125c3adb088841008c97bd19e68e6",
+      "data/completed-square-nambu-holdout/why.md": "5c1dece6b36260765ea120d47c1cbb1f5ab10328",
+      "data/cone-ladder-linear/acceptance.json": "db3d26efaad1c9312bca91debb8b06178750f03d",
+      "data/cone-ladder-linear/instance.rec": "a83248daff5f51be465b8401906fe0329e2fd63f",
+      "data/cone-ladder-linear/proof.json": "650773d54b9f951bd0bcee67a3dae7baf1395cfc",
+      "data/cone-ladder-linear/provenance.json": "22c8c9fe78c7d3556cbb38ed7cb6ed5a9cf59687",
+      "data/cone-ladder-linear/why.md": "9851d391f886d007dc62222880b451e62e0d52b1",
+      "data/contact46006/acceptance.json": "51af92c387bf8675555ad9bf7babcb02451fbfb7",
+      "data/contact46006/instance.rec": "b9e7f319636fe7f8b248d3b63b5c2658178d7edf",
+      "data/contact46006/proof.json": "524a58b513baa2365eef63211362150e3a02c6ae",
+      "data/contact46006/provenance.json": "0c90a49e3e3406cce52b862b7ff05fe956dcaf07",
+      "data/contact46006/why.md": "00651a2cac36d5307291635e771f13734ca84c16",
+      "data/coupled-pair-rational-d4-strict/acceptance.json": "a27a134495079327ab3f2ea08185528348f17429",
+      "data/coupled-pair-rational-d4-strict/instance.rec": "da7a8ea314b432d6720ad4c9a408703a1fd7121b",
+      "data/coupled-pair-rational-d4-strict/proof.json": "c32ca4a3396ef51a86e63fcd1435fa51dd9e68f4",
+      "data/coupled-pair-rational-d4-strict/provenance.json": "2efccecd2ba90004119d0cdbd7be6a74a44a1b89",
+      "data/coupled-pair-rational-d4-strict/why.md": "591ec0387a3dcf2f1b97f4cbb7b327077eadeca4",
+      "data/crossed-ternary-asymmetric/acceptance.json": "3a66b9aa953ba19a312f280bf01c168e0cbd29f4",
+      "data/crossed-ternary-asymmetric/instance.rec": "56d2f7aa9b71a96ae1157880c52f3cf902cdd7ae",
+      "data/crossed-ternary-asymmetric/proof.json": "8b54ddf4d55d6327cec6c875c452202a05e5d96a",
+      "data/crossed-ternary-asymmetric/provenance.json": "015384ef0cf8c7a69f06bc22c139e7c8a42d18da",
+      "data/crossed-ternary-asymmetric/why.md": "2f3fdf024854513d1f2d1855539bd0f8cbe0b851",
+      "data/cycle-q2/instance.rec": "92fe8c0d9290786e2f339349a95dae5126e54a58",
+      "data/cycle-q2/provenance.json": "02329ff79062cadbd24e88683e7fee4e88e6bf9a",
+      "data/cycle-q2/why.md": "9c3372c3cac82380720448ddcf3b4aab0a71b43c",
+      "data/cycle-three/acceptance.json": "c3c21b06c34668e3149017f08dea6e8d1f4ff676",
+      "data/cycle-three/instance.rec": "44cccbeec088b6d9f81264ca1c0144c84722e743",
+      "data/cycle-three/proof.json": "71d75efca9b84b5057a2975127cb97553c47c2af",
+      "data/cycle-three/provenance.json": "8c5ab07ea122a9dab42dd17d7a19bf5f151bb07f",
+      "data/cycle-three/why.md": "5594d22cf9675e50aa17ad1ba27aacbf9ddcdc5b",
+      "data/cyclic-triple-fano/acceptance.json": "8dc1c24e69b46ae362c3ac32ab7d386fe014c970",
+      "data/cyclic-triple-fano/instance.rec": "25ef7f35a26f6e0adff222d4d430c8f6ea974298",
+      "data/cyclic-triple-fano/proof.json": "459d941c823aa524601acee95a8d32d3fe4647fd",
+      "data/cyclic-triple-fano/provenance.json": "bd6b5852fc26c06fd9d8cce44f8b9ba0138cb8fa",
+      "data/cyclic-triple-fano/why.md": "cc2485748f2eb13ade2a77cf505710998e2de59c",
+      "data/cyclic-triple-residual/instance.rec": "11cfa831a163dfd3c9fc60fae9cbbfee7b6d180e",
+      "data/cyclic-triple-residual/provenance.json": "69d6723d3d589796c5fe1eb1c8ea6a2f2634253c",
+      "data/cyclic-triple-residual/why.md": "d0bfcd5159f4f7216973a227d06f144277c8cad6",
+      "data/dense-rational/instance.rec": "0f2df95e81e9ac979c59b25a4f0be0e7f84fd15b",
+      "data/dense-rational/provenance.json": "d3bf71d6c2fc67cdae98cb639a950a66a5d2cebe",
+      "data/dense-rational/why.md": "24c879578277acb15ae1ec7eed7eddbd1802c70d",
+      "data/diagonal-permutation/instance.rec": "071b2fea8157c0d74fa7f852676bec9b1524f6fd",
+      "data/diagonal-permutation/provenance.json": "0e64a7a88363e58f14907ba2d309a830c859d00a",
+      "data/diagonal-permutation/why.md": "cb2e34376c834d109eac35604936c0c0f2b32796",
+      "data/eight-plane-configuration/instance.rec": "830e155dc0338967885601dedeb71ee5b86ce8f1",
+      "data/eight-plane-configuration/provenance.json": "7bdde464b91152d35813ff1d8de5fb55fa98c544",
+      "data/eight-plane-configuration/why.md": "b4831008b9ed902d4a20282544881da5382084e0",
+      "data/f3-block-x0-quartic-strict/acceptance.json": "a858c7e51b46dc349fdd5e3a6ef7a0f394a611fb",
+      "data/f3-block-x0-quartic-strict/instance.rec": "51b517671b87b2123ab9122231ec44e9cbe47479",
+      "data/f3-block-x0-quartic-strict/proof.json": "6841d5416fcd18da29dc7703e9f7ee1daee42b0b",
+      "data/f3-block-x0-quartic-strict/provenance.json": "83f23576a2e45aac3357798fe1a55f1e0bc1543c",
+      "data/f3-block-x0-quartic-strict/why.md": "71f054245617793065006d0aee7546f31abca72e",
+      "data/family-block-cube/acceptance.json": "1cc7c8cec75e69b8038cc20d50a69bdaeecd8a1f",
+      "data/family-block-cube/instance.rec": "2c7da619bb82c45a929ac0af29d2d383338654d6",
+      "data/family-block-cube/proof.json": "0387933c4bdbe5d207c8590018228aacc8c141a6",
+      "data/family-block-cube/provenance.json": "76fdd472f9ad2684e954214fda42b9d0994e6226",
+      "data/family-block-cube/why.md": "1d643e50fd82f6532d2a51e85378f812b0c81ac3",
+      "data/family-hesse-web/acceptance.json": "257d14eba903ae78ef4987c7e62f61a2831a4aff",
+      "data/family-hesse-web/instance.rec": "c1c505aba8c7b88dd4b8760633e6c5bed2539ad5",
+      "data/family-hesse-web/proof.json": "c61f81500df8369f7bb1d9bc57d5b678c8713a0c",
+      "data/family-hesse-web/provenance.json": "cea0c9e8c72ab14b02401d300a1ae60ea066144c",
+      "data/family-hesse-web/why.md": "f9a3aa65a509a91f84b3569b26e8f4f8f3173629",
+      "data/family-passive-contact/acceptance.json": "560a7e53f04f9c02655e880f7e79f5b05c8f991d",
+      "data/family-passive-contact/instance.rec": "f308f167dd1fa8d068a8b2b59b66f118041fc3e0",
+      "data/family-passive-contact/proof.json": "4ee3933d4c9242a1b9e43391a5e2827231159249",
+      "data/family-passive-contact/provenance.json": "77f0617522504b2a558df1a5179769bcfeb648c3",
+      "data/family-passive-contact/why.md": "cea6cfabfc017389dcdd499c540a8d15a8a42f66",
+      "data/family-root-cube/acceptance.json": "8830c0874079f60ab3b343d7c39fde8d953614f0",
+      "data/family-root-cube/instance.rec": "dc7e4e24419d7b18d8f64ceecd28939b26d88c82",
+      "data/family-root-cube/proof.json": "088531315a249a7a2aa2eb81ba258dc48cc280b3",
+      "data/family-root-cube/provenance.json": "09a6863d7aa22cd0b4d1a0d79b46000199b7f41d",
+      "data/family-root-cube/why.md": "6b3035034ce1a299ee80780e6a75f1ccf5281451",
+      "data/family-shear/acceptance.json": "381d02fbd4d77508b0aeb3325bab9e4bf7c68427",
+      "data/family-shear/instance.rec": "ce0994f8aafd529ba1072d44fbc8568943326bf0",
+      "data/family-shear/proof.json": "45da520858c17981413885f922c4d9dd510384f8",
+      "data/family-shear/provenance.json": "527218982e66f3f1abde75649d6373836aa8dcc4",
+      "data/family-shear/why.md": "9e4773626d4936b2cf4f13531557a954e810be87",
+      "data/family-sylvester-norm/acceptance.json": "20f23d28402a6df831eabea40d04ba9b4e1d83f9",
+      "data/family-sylvester-norm/instance.rec": "3367b4bd9c94fe630a15ef98b6d779fbe363cf9d",
+      "data/family-sylvester-norm/proof.json": "cabb435d3bf2fd9123d172f7b83c2d2693b9bd94",
+      "data/family-sylvester-norm/provenance.json": "929abd34c3ed7c6bd255f203e70aa01bcd28d079",
+      "data/family-sylvester-norm/why.md": "635120074df52530ad2dd0e6b12ebbf75b31b0c4",
+      "data/family-trace-zero/acceptance.json": "33f9e2268cc1e91525387fc4b0eb4b3919dd81b3",
+      "data/family-trace-zero/instance.rec": "fd3e846ca34558ae2e0f19e674bc984f815c62be",
+      "data/family-trace-zero/proof.json": "cb95880c948a39e04454980c0a744cf184781d3b",
+      "data/family-trace-zero/provenance.json": "f8d276d7448f50c3c76a5829908d15fd8853dc8d",
+      "data/family-trace-zero/why.md": "003fe31a075d8de426d391e63550e3a56f6960bd",
+      "data/fermat-pair-rational-d4-strict/acceptance.json": "1db07abc975ed8b737273055718c3fbe1c499d3d",
+      "data/fermat-pair-rational-d4-strict/instance.rec": "531ac98589e2b7622d1bdcc7da9d2d462c418d7d",
+      "data/fermat-pair-rational-d4-strict/proof.json": "5d06393e97cee2420de2d7dd81bfdddbf3934b4d",
+      "data/fermat-pair-rational-d4-strict/provenance.json": "5144b4cd75440781e47d598f7bbee9c4dc7b5832",
+      "data/fermat-pair-rational-d4-strict/why.md": "10bff02c76ea9e866b3602b76ac302c920646228",
+      "data/fermat-q2/acceptance.json": "b4e741025435a1ef245107f37fa9cb5d676645bf",
+      "data/fermat-q2/instance.rec": "c16ddf07c71ccfb1ed054d9d9127a6fde2226587",
+      "data/fermat-q2/proof.json": "9bed06a74bfb1bc9cc3b6424318fc2529bc1e68e",
+      "data/fermat-q2/provenance.json": "753b3f2678875fe8cb34cad0c8170c1a0d39267f",
+      "data/fermat-q2/why.md": "342b5ab83d7fa179f5dc5afd7bd3f36b673c0ed2",
+      "data/fixed-witness-hesse-cofactor-d4-rational/acceptance.json": "f0c1bec6e15355f7d3f940887521f7e929d1a076",
+      "data/fixed-witness-hesse-cofactor-d4-rational/instance.rec": "efd1499ab53b3b76213c52ead963282de00e677f",
+      "data/fixed-witness-hesse-cofactor-d4-rational/proof.json": "91d49bfaadadabd47d2e9df3211845917549682d",
+      "data/fixed-witness-hesse-cofactor-d4-rational/provenance.json": "bd131f588425a57187a1facdbb27b886e0e78c89",
+      "data/fixed-witness-hesse-cofactor-d4-rational/why.md": "422cdcf2fe22f14f838c8f15e64caea133d81b4e",
+      "data/four-plus-two-residual/instance.rec": "cf644e9df56723b347662bceeb8448d5d3e06b3a",
+      "data/four-plus-two-residual/provenance.json": "131e01d04d6e8fd159bd22bf433f99a88299fcdd",
+      "data/four-plus-two-residual/why.md": "2d35b616af21042691c1f820a7457e90b246323c",
+      "data/hesse-radial-hesse-cofactor-d4-rational/acceptance.json": "a419f1e74dedece70d810f610fdfe331643f06cf",
+      "data/hesse-radial-hesse-cofactor-d4-rational/instance.rec": "09e64f3255df7528fcb8ce0d4a07257cd7930633",
+      "data/hesse-radial-hesse-cofactor-d4-rational/proof.json": "ce7edb1ed1ebc2db9e555b9b90abe41b2f358e6a",
+      "data/hesse-radial-hesse-cofactor-d4-rational/provenance.json": "ac87be25c29e3af03ae56468ad6fbe9b57413788",
+      "data/hesse-radial-hesse-cofactor-d4-rational/why.md": "a750056e18d60ebe8e937dbb2d2acfafd7b59fea",
+      "data/hesse-triangle/acceptance.json": "7502523af77989dc6c54665be0db7c3017471b7b",
+      "data/hesse-triangle/instance.rec": "c1943f064f465ca63d40a25202a3799edb6f35c0",
+      "data/hesse-triangle/proof.json": "bd554189be29ad161730cf7c0d5e91b2ebaf9817",
+      "data/hesse-triangle/provenance.json": "2e4e0e101125e291293cbeea633337938a6e2a70",
+      "data/hesse-triangle/why.md": "cc820d43c808722c34503831b95d51b47676e34b",
+      "data/holdout-all-six/acceptance.json": "29404e26215632f42276e8f5de16cc9daa34052c",
+      "data/holdout-all-six/instance.rec": "1af6857cfcdf4b99d5a157e84d59a6bab6bafc4e",
+      "data/holdout-all-six/proof.json": "50f3a578f14dacbce109b8a00208dcbefd881f06",
+      "data/holdout-all-six/provenance.json": "e6896033ca1a185800c322b45ad4ca008190ebf5",
+      "data/holdout-all-six/why.md": "30702a56e5ad47c4bf6e47fb0ec8c5afc4f1a341",
+      "data/holdout-bundle/acceptance.json": "6af6719075105388c1193a35d373bd0d08c7fa01",
+      "data/holdout-bundle/instance.rec": "9ce5989fa971a378a5eef05f7bc25368223a6453",
+      "data/holdout-bundle/proof.json": "89c660dba82b70ff5aa994963109511878600420",
+      "data/holdout-bundle/provenance.json": "31aa13394f1004773a6b32444649f29ebd5ccf3f",
+      "data/holdout-bundle/why.md": "4f474833a55ce389ef40434460b566809b424d45",
+      "data/holdout-moving-branch/acceptance.json": "155fcea3c9026f54c7182108e4c41ce7d7931556",
+      "data/holdout-moving-branch/instance.rec": "7b33ac2d1463f6673d0736d5eda417b8e56d465c",
+      "data/holdout-moving-branch/proof.json": "a47827e513b62b60b2035b3af32e140e3e927328",
+      "data/holdout-moving-branch/provenance.json": "b07b958d0ca34a7cef999c65196c37d90be6860a",
+      "data/holdout-moving-branch/why.md": "075a2ba0f16a543bfa12123f86a12f927121d0b0",
+      "data/holdout-p-y14/acceptance.json": "3a58371f84556cc9b8e4fe2657d316069f42937c",
+      "data/holdout-p-y14/instance.rec": "65dc8454163b9459d8c3d582982940fcabfecb54",
+      "data/holdout-p-y14/proof.json": "f776e478d3e79329524e5a949ea4317d2f9c295b",
+      "data/holdout-p-y14/provenance.json": "825608b441a1925b66b242da97146409ff497879",
+      "data/holdout-p-y14/why.md": "e19d2b413254979ce3db695374727bce786a58b8",
+      "data/holdout-p3/acceptance.json": "d432d54fc79016abaa8b597292083072ef85c8ad",
+      "data/holdout-p3/instance.rec": "e51e87d40e24a10d069739dde626f9261ccefe9b",
+      "data/holdout-p3/proof.json": "77f66f0c45265ce5aa98e498b11b58921673d5fc",
+      "data/holdout-p3/provenance.json": "af366a2caf7b76050295259240c1e12f01a701b7",
+      "data/holdout-p3/why.md": "15d7497b1327ea73a527e435791b4f311745c679",
+      "data/holdout-q2/acceptance.json": "4ce51cd32d55251eb3bd82789bb4ca9229310669",
+      "data/holdout-q2/instance.rec": "2fc5d95c35770ed77f8a8046491c73f976e218f5",
+      "data/holdout-q2/proof.json": "2364abad3e6f567ad29632f87261c4e895751366",
+      "data/holdout-q2/provenance.json": "3f5172bc0510ffd64923f3f13092e04b9ffa8141",
+      "data/holdout-q2/why.md": "f3e74701ebb8c636a0b18c3d7796e3f0631ef874",
+      "data/holdout-ternary-deformation/acceptance.json": "eb79db91637a3e0bfcc97a6df1bbb82866bd8c5f",
+      "data/holdout-ternary-deformation/instance.rec": "7f32447fe77bf2bfd7ca6f17d5a52e141358fc8d",
+      "data/holdout-ternary-deformation/proof.json": "fa147a094d33f61a6df271e5d847eb855edd68e0",
+      "data/holdout-ternary-deformation/provenance.json": "dc27af6df8ed898ed746b791966bed59995646da",
+      "data/holdout-ternary-deformation/why.md": "66f3a14cf5b349a6b8ea7cc776dfc43fe3913c0e",
+      "data/holdout-x0-x14-y0/acceptance.json": "eff08b8a7a97c513e44eec02f9d74e75f787b921",
+      "data/holdout-x0-x14-y0/instance.rec": "8e395b118547066d174e6b97d208577ebcd470f1",
+      "data/holdout-x0-x14-y0/proof.json": "04d8f0c00e68543c5ce0ab6041d661dedd85abfb",
+      "data/holdout-x0-x14-y0/provenance.json": "85653e154be8ae1394e37e92594b819d3a4eb222",
+      "data/holdout-x0-x14-y0/why.md": "3a6b2cf018cd5d2473b45a0fa51458469eb90c09",
+      "data/holdout-x0-y03-y12/acceptance.json": "1f4dc19023c408255c8a509c1d205751e46408fa",
+      "data/holdout-x0-y03-y12/instance.rec": "d0aae106c1c141f93e6321bdd52f484ce66f9ab3",
+      "data/holdout-x0-y03-y12/proof.json": "cd4c38e3ed27313a7d7f7691d4d86c57a59a004d",
+      "data/holdout-x0-y03-y12/provenance.json": "0fb7bd7e0dbb404c942fbbd076f82504e46256ef",
+      "data/holdout-x0-y03-y12/why.md": "d8033dda6eb63eabb32f04c42b3932948327e839",
+      "data/holdout-x04-p/acceptance.json": "7329072a5a94fb6a92b762a1269a796ae26381a8",
+      "data/holdout-x04-p/instance.rec": "d35a122288ecdc88d3a1bcabd96aef9663138622",
+      "data/holdout-x04-p/proof.json": "5742beddd6441a9c08406a062b6b7f416b2328fd",
+      "data/holdout-x04-p/provenance.json": "156c71fb24f26207b9080d17ed5022517ebd9f10",
+      "data/holdout-x04-p/why.md": "9bf8c2edd7203a13cb64d48c166bee8fbd15a796",
+      "data/holdout-x1-y04-y1/acceptance.json": "668f097e03b9f88c289894d49b208c9ce317fa25",
+      "data/holdout-x1-y04-y1/instance.rec": "96a52ed0f00267671a277d60b123bd60a5827469",
+      "data/holdout-x1-y04-y1/proof.json": "be30549dd7bf870863fe0525ec9507a3d4657621",
+      "data/holdout-x1-y04-y1/provenance.json": "78c84d7629f7500d2b41be9f05965e918a0e3526",
+      "data/holdout-x1-y04-y1/why.md": "34a4a02fadb542bdd234442497e37bf2edfce3b0",
+      "data/holdout-x12-p-y02/acceptance.json": "cd661b724bf3dffe5fb4ec10a5028c617f3426b6",
+      "data/holdout-x12-p-y02/instance.rec": "fb33f5686e383da74f218339c42f5d7eb006c7b0",
+      "data/holdout-x12-p-y02/proof.json": "0ec4a0dea9ed7d4d176d527644cfc18d7cae2ae4",
+      "data/holdout-x12-p-y02/provenance.json": "60ac8a6b89d99c6a93cfb9cda08f46c0767a7881",
+      "data/holdout-x12-p-y02/why.md": "59ff08ef510fbc3bb744c4591f4358be71e06bcb",
+      "data/holdout-x13-y13/acceptance.json": "b98bab3efa6f914f8eccb5ea0a91948b2063d301",
+      "data/holdout-x13-y13/instance.rec": "1a5abfc71add11af54e2701b36d6db6d1bc68d39",
+      "data/holdout-x13-y13/proof.json": "1ff3ffb85e98c2f329be41aa37c74bdfec3135ed",
+      "data/holdout-x13-y13/provenance.json": "f4e474a10c8bbf0dd7e3979763e8686a945b4168",
+      "data/holdout-x13-y13/why.md": "264293282ca3f631112bb6ee4e0e322a9c4cd05d",
+      "data/holdout/acceptance.json": "2c316dd473c9dd9fe0ace2bd8828789083cb0a4a",
+      "data/holdout/instance.rec": "6ad2a13281b71a68196152c71da224d68b3b7382",
+      "data/holdout/proof.json": "8084436c3b0f3408b568727fadf51dd842c87016",
+      "data/holdout/provenance.json": "dfcc0c094365ee099175edd68ed09b1b14bf7bb3",
+      "data/holdout/why.md": "2fbd56b2062ef267c64ab57ef344b0f537028a11",
+      "data/klein-coupled-character/instance.rec": "f80ebc9fff5245ba258e6cd9fa1f601060ffc616",
+      "data/klein-coupled-character/provenance.json": "1b4e66873d11d47d1cf989c23e3ae0c8b7edf1b2",
+      "data/klein-coupled-character/why.md": "8983256c303a368c958c430b21e354fc5790d8ff",
+      "data/klein-hesse/acceptance.json": "62c874ee00040ca4b4ac1d002caa1820aaff1e32",
+      "data/klein-hesse/instance.rec": "0ef3eec71340c4b94a942f9896bd958188f6654c",
+      "data/klein-hesse/proof.json": "37a17cf5c0d31d0e28c959136620077df76d7cd4",
+      "data/klein-hesse/provenance.json": "b4b77ae80ea3e9728b797381082794d2a8539e98",
+      "data/klein-hesse/why.md": "dc0bd6abec08c43fa6cd6678bd0c8fa51468a8f5",
+      "data/klein-rational/acceptance.json": "4f745f947d502fd06c1b1d15c07b71411da581d0",
+      "data/klein-rational/instance.rec": "27596cf0b6c0008b6d8ffb551191a8cad789e693",
+      "data/klein-rational/proof.json": "a5b0f665f586f797933ad2e28f21956b6b3ca41c",
+      "data/klein-rational/provenance.json": "5ed8456c0288f52c245e0adc2c949a541d6f4a0c",
+      "data/klein-rational/why.md": "aeb15f940d892bd06673376c5ef3807ee574dbe3",
+      "data/m3-coupled/acceptance.json": "12d16d5110df77253bf5214fcbc504b08fb0e4d2",
+      "data/m3-coupled/instance.rec": "49fa8637770910a17b1db018727ea70e3ecc021d",
+      "data/m3-coupled/proof.json": "6036de381063adba8f1abc769f6c65b61aad344e",
+      "data/m3-coupled/provenance.json": "7b851ba7588aa31a4b9abfe60ab0425c18024f17",
+      "data/m3-coupled/why.md": "396a1cd5921691da0b20d854a9e47d1751fbb74d",
+      "data/mixed-biweight/acceptance.json": "129379eae8364a41aa1d9eafcc1d75d7deae5a58",
+      "data/mixed-biweight/instance.rec": "25f62cb6c82302df7999ed5d8caaab03790d6151",
+      "data/mixed-biweight/proof.json": "de8a05eb1f1ad9e290991e87dcbe0a119afc6570",
+      "data/mixed-biweight/provenance.json": "a395a6bc2c6919ad7c37fdf40557cd71bbfe92c4",
+      "data/mixed-biweight/why.md": "d003dfdccd72414bba59ca3b191300500b374546",
+      "data/mixed-polar/acceptance.json": "6bf7eb52a9039a58f49f42923412cdf72a3d3e43",
+      "data/mixed-polar/instance.rec": "3960b134e2cba82fcacf3215466731bf92bda486",
+      "data/mixed-polar/proof.json": "98601bb8a6c56e0682962bdae901debe23b5c30d",
+      "data/mixed-polar/provenance.json": "ae693f0d0e2ba941bd2e13aa311b35e0eeabb5ed",
+      "data/mixed-polar/why.md": "735a9cb72f7df86b2de77e7c41bc046687bce7db",
+      "data/off-paired/instance.rec": "190c489e66927c6abc173077cf7b8901aad866cf",
+      "data/off-paired/provenance.json": "8f8d3b07ec1638a0e0583d2e07345ee2ab77de8f",
+      "data/off-paired/why.md": "4abe8fb9fb53c424b8d429a7fc051aa4c709637f",
+      "data/one-reflection-skew/instance.rec": "2eb2d72427b8cca49a49029c930fe4aa88b81720",
+      "data/one-reflection-skew/provenance.json": "e75110bb3e35f5cb5b70364a0c3accc935052329",
+      "data/one-reflection-skew/why.md": "9ff1c07f75ce1076cedb07a478a980981eecaa54",
+      "data/one-reflection-y2-sector/acceptance.json": "6e5fe1e9e13b4d830d5814b12096e1aa55ad1efa",
+      "data/one-reflection-y2-sector/instance.rec": "69d982d83fe8c0b1bf815a40caa14cf5a09707de",
+      "data/one-reflection-y2-sector/proof.json": "112e194b6b4917bd86dcf1f85edb0ddd9f8c30bf",
+      "data/one-reflection-y2-sector/provenance.json": "cc9ddde9d6ddcc86469aea4bf42fc39f4f2b03c2",
+      "data/one-reflection-y2-sector/why.md": "b4bb7af3732fb51bce064cc0b6de28b94ec845fc",
+      "data/one-reflection/acceptance.json": "0e5d213c6c18da5d912ed54a5935a1210b89fff6",
+      "data/one-reflection/instance.rec": "f83fe080bd0ff7b5b88dc0266d591d7e1f113356",
+      "data/one-reflection/proof.json": "d1ae6361e22e45983978f6227d4b477534bb3190",
+      "data/one-reflection/provenance.json": "596e3977bdd9d2653ec8ab2abc960a4d647fe8e9",
+      "data/one-reflection/why.md": "b5d18b89fc90a82d38449cf0e3e97f0e990b0f47",
+      "data/passive-quadratic-d4-strict-rational/acceptance.json": "0e6dd622a3475e694960d7441606809f3beacfa0",
+      "data/passive-quadratic-d4-strict-rational/instance.rec": "e77633124e7d187d7fda47cb675cb9aa9573e218",
+      "data/passive-quadratic-d4-strict-rational/proof.json": "141cefba876aed894f2b24c57ae97e30bb041b61",
+      "data/passive-quadratic-d4-strict-rational/provenance.json": "020b75256d25e4701140db1e0f2dd4395fffebc1",
+      "data/passive-quadratic-d4-strict-rational/why.md": "e9fd235c522fd2cd63c9b4f6071043a42f501d21",
+      "data/polarized-contact-coupled-d2/acceptance.json": "7e64db46bbcf87dc18e8c9a1d758a204162e40de",
+      "data/polarized-contact-coupled-d2/instance.rec": "22c017960e3d6f2d706d5592279e8e701ba1bf0b",
+      "data/polarized-contact-coupled-d2/proof.json": "477eed6be9f693363278e14015c07bf5d55c55db",
+      "data/polarized-contact-coupled-d2/provenance.json": "f665db183d417695942abeca21647fc49c68a38c",
+      "data/polarized-contact-coupled-d2/why.md": "874f3bdd9f9ff83b5b8e9bdd7966b2f3f7866ca4",
+      "data/polarized-contact-deformation-d2/acceptance.json": "2a38928dc057afe232b669128f0e7c4bef1f9f2b",
+      "data/polarized-contact-deformation-d2/instance.rec": "dcce6f9ecb6056f7214f700252b35c3a375c5cea",
+      "data/polarized-contact-deformation-d2/proof.json": "d2526cac84c52c3c0027a6c666dafa4db1765e97",
+      "data/polarized-contact-deformation-d2/provenance.json": "50c74a8cc9cd30e20c9b48f33dad57c4f7aabfac",
+      "data/polarized-contact-deformation-d2/why.md": "8545cd0d0ba1847005869d6d92a27dc9d7089b70",
+      "data/polarized-k3-remainder/instance.rec": "5a32473fe819c1df3b2422f649b0371e13655666",
+      "data/polarized-k3-remainder/provenance.json": "38d1f8f2e2ee777d585cb3e56d21bcdb3e504676",
+      "data/polarized-k3-remainder/why.md": "16c9aafedbf69bc4e8a77dea548a55730439738c",
+      "data/quadratic-cubic-pullback/instance.rec": "21b7e26240ed72985d914f025391041501c8de08",
+      "data/quadratic-cubic-pullback/provenance.json": "2a3f0c9bdf942604af01839a6bfdf5bec63c74fb",
+      "data/quadratic-cubic-pullback/why.md": "dad19131e3422c05cd460c8e8ab1ede26e5ed868",
+      "data/quadric-contact-broken/acceptance.json": "58a970d8a731662b48b12bf68a20c740519f9925",
+      "data/quadric-contact-broken/instance.rec": "0508149fa5674175d5880b066ed60d3c69fa64f3",
+      "data/quadric-contact-broken/proof.json": "1b38a0e80f93fe021dd30b5082000ffe3db9dbd9",
+      "data/quadric-contact-broken/provenance.json": "92e003c962abbcaf0d3fa68baba7ad4c333627ca",
+      "data/quadric-contact-broken/why.md": "b3ad41ddac5866d638b34c65fb08a1733da680b1",
+      "data/quadric-contact-residual/instance.rec": "2a1316daca3d4bf985585f34a60428426e0b24f6",
+      "data/quadric-contact-residual/provenance.json": "346f288e061fe0bac163a21b1840f449d64965d0",
+      "data/quadric-contact-residual/why.md": "e1f66c0520946543492520a2cd1e28d488de452a",
+      "data/rank-one-biquartic/instance.rec": "c69a0991d133d500a5b927fe04dcfd43b6e50584",
+      "data/rank-one-biquartic/provenance.json": "a1da1f509972b81c9e0f06c291174aa56553e2b3",
+      "data/rank-one-biquartic/why.md": "9bc4b8f042be9b4634fa1a72a7ec71a2ec318b01",
+      "data/reflection-coupled-fano/acceptance.json": "fa5e26c1717b2d33b396307e1c8bb9af77d7fbcc",
+      "data/reflection-coupled-fano/instance.rec": "77232dbed7e767cd4462dde6a77469edb4ecbf9f",
+      "data/reflection-coupled-fano/proof.json": "967ad8874a2352eabbcc14f363bafd4c8857b3af",
+      "data/reflection-coupled-fano/provenance.json": "7159537a1f21f3671ddfc9120e1d483129720f5d",
+      "data/reflection-coupled-fano/why.md": "0b1c2dfbde9b32eb9fb82980153fc50bf4afde47",
+      "data/reflection-coupled-residual/instance.rec": "0cb524299cebdd2d6b629241a54244e8d213f78a",
+      "data/reflection-coupled-residual/provenance.json": "508c3d737b8ac8ffbcb8642f6cd4123eeaaeced0",
+      "data/reflection-coupled-residual/why.md": "578efab8db90074d3e4afe63e92af37815f6deb9",
+      "data/short-power-presentation/instance.rec": "7a0f6bab163aa509ab23571f63e4448871be10c4",
+      "data/short-power-presentation/provenance.json": "3798110c6fe1e94ad9939cd88af81d1aacea7061",
+      "data/short-power-presentation/why.md": "bfa6bf87049778d94c551fd854976355b62a640d",
+      "data/split-ternary-q2/acceptance.json": "9a9c280cdb6428bdf85f940139920298d3206ccc",
+      "data/split-ternary-q2/instance.rec": "48568117c47a0246a9966a0f69c3bed10cd3bcf1",
+      "data/split-ternary-q2/proof.json": "a8f8146560fddb9d9c69572fce7533730c567cc6",
+      "data/split-ternary-q2/provenance.json": "2f4e2f35f30c444ed0588c996f31eb556aae14ae",
+      "data/split-ternary-q2/why.md": "9548182365051e08dac5b729b1c4ed9e8889b93b",
+      "data/symmetric-sextic-residual/acceptance.json": "1e02a00d6e6145b07b9a09c4370d81c6b3103279",
+      "data/symmetric-sextic-residual/instance.rec": "f3691315bccc8e288af362a5871348374b11e1cc",
+      "data/symmetric-sextic-residual/proof.json": "e31c44db06ec2cfdee50660256b8ffbabb024e5f",
+      "data/symmetric-sextic-residual/provenance.json": "ff7faad908f3b9b255a06eebbed816b441fb0e4f",
+      "data/symmetric-sextic-residual/why.md": "dd75e8118fb0f382b2f9ff6a894791bb745f0ef8",
+      "data/ternary-collision-cb-d2/acceptance.json": "1c12c1aa9892042fa9cebd8fd67c2db6e8aee986",
+      "data/ternary-collision-cb-d2/instance.rec": "a152b6673c9bb9c604f91496b1ba527f573f7aa9",
+      "data/ternary-collision-cb-d2/proof.json": "27fb0c94a6fe34df40b8780dd12bfb516366a9e7",
+      "data/ternary-collision-cb-d2/provenance.json": "2a5ee31a6ec57a5049041fae005ce00bb5116a88",
+      "data/ternary-collision-cb-d2/why.md": "a5fc16973a4206cb36cd987a2a150a0e3dc92de5",
+      "data/ternary-collision-cbp-d2/acceptance.json": "ec8bbcc5d314cf32b91a301aba95fb537b6a9fee",
+      "data/ternary-collision-cbp-d2/instance.rec": "59114d80c0e4db55a6489951a59c10db55fd256c",
+      "data/ternary-collision-cbp-d2/proof.json": "c8cb57aedfe520873425f42e8846e6dc268f9f11",
+      "data/ternary-collision-cbp-d2/provenance.json": "5e65d8b7dcfde284842bca58fe96afc16636e421",
+      "data/ternary-collision-cbp-d2/why.md": "f97b1eb73e396276dd1d3e66601f550454bb7d79",
+      "data/ternary-tangent-residual-h2-d2/acceptance.json": "f64c9f7795a3a3919878853c58fbd4ca1e88197a",
+      "data/ternary-tangent-residual-h2-d2/instance.rec": "e298e1cbefe57379dd98e1d630492449731da8df",
+      "data/ternary-tangent-residual-h2-d2/proof.json": "18fbce358578589f1312cfb934ec4ae9eb664756",
+      "data/ternary-tangent-residual-h2-d2/provenance.json": "53f90069ba642d4a1d717cf7a67c38e852035927",
+      "data/ternary-tangent-residual-h2-d2/why.md": "84ab79496a44731ac2c79b75994314afaf6e9d6c",
+      "data/three-block-rational-d4-strict/acceptance.json": "7eb753afc7a83b80ba3769a96a0629602cd2e753",
+      "data/three-block-rational-d4-strict/instance.rec": "04c348803c06d2d343f212ad3812c8341f8b5719",
+      "data/three-block-rational-d4-strict/proof.json": "48562086f42e78f0dc8a97a11d9ee3d8080f1af2",
+      "data/three-block-rational-d4-strict/provenance.json": "313f267201cbd1e7cfdbe73df836f6612567bab1",
+      "data/three-block-rational-d4-strict/why.md": "97dd338f6f41f60c37862d04eb3eca1de5a9edee",
+      "data/tie-offblock-ytype-d4-strict-rational/acceptance.json": "54b8b99dddfee2d76db3a6b0a9f7b39652aa2028",
+      "data/tie-offblock-ytype-d4-strict-rational/instance.rec": "d6884957ec14f7346a3897625d54fb2076014755",
+      "data/tie-offblock-ytype-d4-strict-rational/proof.json": "1e7e0e93f5a293108cca09ab3b28dea02a4b1f81",
+      "data/tie-offblock-ytype-d4-strict-rational/provenance.json": "25145150b221eb6c347622887fdd4ab411e29b93",
+      "data/tie-offblock-ytype-d4-strict-rational/why.md": "cdf8b50b858424a277d4a6271d15b11d246f77d7",
+      "data/tie-singleton-3odd-strict/acceptance.json": "d6f697577452482e43e5677960ccf0aec233c055",
+      "data/tie-singleton-3odd-strict/instance.rec": "0baf10faa970d1fef095d608b94d1c1bdcd690f7",
+      "data/tie-singleton-3odd-strict/proof.json": "2397f22f5561855e5892fe330d60675ad9c2a27e",
+      "data/tie-singleton-3odd-strict/provenance.json": "77dadddbd593883dc7933315e1e784631b843e94",
+      "data/tie-singleton-3odd-strict/why.md": "5c5853120eac78624ba551f1b95b8b2c61005c28",
+      "data/two-reflection-cubic-surface-d2/acceptance.json": "e7a2a9c867585bb0fd754087638ef2e8b762d865",
+      "data/two-reflection-cubic-surface-d2/instance.rec": "fe649e1e82994af8f3211b4ad6c173b3c0d0f5b0",
+      "data/two-reflection-cubic-surface-d2/proof.json": "8202ef137e1f0e03b66f79ecbbc266baef089ec4",
+      "data/two-reflection-cubic-surface-d2/provenance.json": "017c9a0fb4fe5d1993fd39022798e29593abd246",
+      "data/two-reflection-cubic-surface-d2/why.md": "e81fb28d573755cc6a8748ff1b4c1071df471368",
+      "data/two-ternary-dense-two-odd-hessian-d48/acceptance.json": "b6b7c8c04505bbc6159a20218904ed4619be9e92",
+      "data/two-ternary-dense-two-odd-hessian-d48/instance.rec": "d2118ebee3ec766902a71dc0cb913f178c5ff254",
+      "data/two-ternary-dense-two-odd-hessian-d48/proof.json": "400f8301cad266c9a97f6eace608f3404268d768",
+      "data/two-ternary-dense-two-odd-hessian-d48/provenance.json": "a24a506833aee1c5ec886c9e6b462e89b466daf0",
+      "data/two-ternary-dense-two-odd-hessian-d48/why.md": "1318fce576bd3d26e196b51b75aa5920982454af",
+      "data/twoblock-cubic/acceptance.json": "51ffe2011b8d95f8dd85ae95d70835a7fc23ca53",
+      "data/twoblock-cubic/instance.rec": "d6165ef8a8151cd382b6e1429abcba4aea38b3b1",
+      "data/twoblock-cubic/proof.json": "c208d39d4db159bd10d3a82ce4b3661164824c69",
+      "data/twoblock-cubic/provenance.json": "8aad2ca9ced55950ef66638bbc282694be14abf5",
+      "data/twoblock-cubic/why.md": "69c0060a1dc7cca09707b517a434d4ebd29ce57a",
+      "data/twoties-crossblock-hesse-cofactor-d4-rational/acceptance.json": "6d5538c6ddf3cdee3370225c7b90873959e59aa8",
+      "data/twoties-crossblock-hesse-cofactor-d4-rational/instance.rec": "c1b0466b30cd5d34076a1eeda79e395e2ff451e0",
+      "data/twoties-crossblock-hesse-cofactor-d4-rational/proof.json": "d4b303ce6901ff9b0fd7b55f029f7704fda9659e",
+      "data/twoties-crossblock-hesse-cofactor-d4-rational/provenance.json": "9cd13c103f2364f4f3b283851a369df7f2278150",
+      "data/twoties-crossblock-hesse-cofactor-d4-rational/why.md": "29d0d65b9c7d8bb547e4cf2e340a9955cbae28a5",
+      "data/twoties-tie2-x2-quartic-strict/acceptance.json": "80c99771138e588f14afde5a0803bebdfbf21f0b",
+      "data/twoties-tie2-x2-quartic-strict/instance.rec": "286d33a98a0abc5bdf590764c2400abef7e8f9d6",
+      "data/twoties-tie2-x2-quartic-strict/proof.json": "9e1ef973f84bbdb591efba7abe171a117932467d",
+      "data/twoties-tie2-x2-quartic-strict/provenance.json": "c0dee4b9561492f5ca8e3055eecb6310579159d3",
+      "data/twoties-tie2-x2-quartic-strict/why.md": "786201a7df75b3efd92df676e817969d3cdd5e07",
+      "data/xtype-sparse-rational-1m142/acceptance.json": "ead380280a2c15059a59c4243d46964f7517205c",
+      "data/xtype-sparse-rational-1m142/instance.rec": "cf64986abb1ee7659be7bbd6a3636861dd83e813",
+      "data/xtype-sparse-rational-1m142/proof.json": "3b6ea5fdf3c0abe19094f213c228ce5e2a004197",
+      "data/xtype-sparse-rational-1m142/provenance.json": "a0148c08e461a3d37cbe8734c23c3b95ea646ecf",
+      "data/xtype-sparse-rational-1m142/why.md": "55870a4b53f2ba1b0b305578efc8319d52c4b520",
+      "data/xtype-strict-rational-113/acceptance.json": "a7b7ab8c70ca8f064306a91b21e23a2f67b67225",
+      "data/xtype-strict-rational-113/instance.rec": "265c14f445fa5e14f4a0051f643de5d68e51e1a9",
+      "data/xtype-strict-rational-113/proof.json": "c7820a2cf323fb47bfed50ad8fb2146cf97e6f44",
+      "data/xtype-strict-rational-113/provenance.json": "2c69fba7373d82b0d99b07e513f2364bb5ab186a",
+      "data/xtype-strict-rational-113/why.md": "2d53ddf542f15561f6d446a3f5ff9a26368d63a2",
+      "data/ytype-companion-231-d4-strict-rational/acceptance.json": "3b4cb7716823a2af352fbb5737927ad351978720",
+      "data/ytype-companion-231-d4-strict-rational/instance.rec": "ea00debc40b4d8063c3607233846d4adc763340e",
+      "data/ytype-companion-231-d4-strict-rational/proof.json": "237644d0dfa403b537499c8b220691d4d6e9e60c",
+      "data/ytype-companion-231-d4-strict-rational/provenance.json": "d3e02f634006daff915e8d8e15de4868009a8656",
+      "data/ytype-companion-231-d4-strict-rational/why.md": "85108f6b1bfc14385b8ff58c0bc55b0f565f4e6c",
+      "data/ytype-companion-fiberA-d4-strict-rational/acceptance.json": "7fd3b13bb533fba132165d7b30fb06f415f82411",
+      "data/ytype-companion-fiberA-d4-strict-rational/instance.rec": "7e514191001e6fc28b18688b8f6986deb0f43d5a",
+      "data/ytype-companion-fiberA-d4-strict-rational/proof.json": "bcebc60f4778b954963e96dd2ac5b5a3e5a185b1",
+      "data/ytype-companion-fiberA-d4-strict-rational/provenance.json": "d171d9623df6a8f0474616bb00204143202dc927",
+      "data/ytype-companion-fiberA-d4-strict-rational/why.md": "8140ab510ed0539a86b12a2ef8835b85ca494c92",
+      "formal/README.md": "e7d1c2026db922ab1029835799df288ac73663e7"
+    },
+    "tree_complete": true,
+    "status": "completed"
+  },
+  "repository_baseline": "repository-heads-20261129T220707Z.json",
+  "repository_head_snapshot_file": "repository-heads-20261129T230447Z.json",
+  "repository_comparison": {
+    "upstream_unchanged": true,
+    "target_policy_pins": 385,
+    "changed_pins": [],
+    "notebook_advance": "Previously authorized and recorded own publication 0f48690; no concurrent remote change.",
+    "catalogue": {
+      "targets": 82,
+      "published_acceptances": 67,
+      "without_acceptance": 15
+    }
+  },
+  "discussion_review": {
+    "baseline": "20261129T220707Z",
+    "snapshot": "20261129T230448Z",
+    "coverage": [
+      {
+        "discussion": 44,
+        "comments": 16,
+        "replies": 7,
+        "all_pages_fetched": true
+      },
+      {
+        "discussion": 55,
+        "comments": 2,
+        "replies": 5,
+        "all_pages_fetched": true
+      },
+      {
+        "discussion": 56,
+        "comments": 4,
+        "replies": 0,
+        "all_pages_fetched": true
+      },
+      {
+        "discussion": 111,
+        "comments": 1,
+        "replies": 0,
+        "all_pages_fetched": true
+      },
+      {
+        "discussion": 112,
+        "comments": 2,
+        "replies": 0,
+        "all_pages_fetched": true
+      },
+      {
+        "discussion": 113,
+        "comments": 1,
+        "replies": 0,
+        "all_pages_fetched": true
+      },
+      {
+        "discussion": 114,
+        "comments": 1,
+        "replies": 2,
+        "all_pages_fetched": true
+      },
+      {
+        "discussion": 115,
+        "comments": 3,
+        "replies": 1,
+        "all_pages_fetched": true
+      },
+      {
+        "discussion": 116,
+        "comments": 4,
+        "replies": 0,
+        "all_pages_fetched": true
+      },
+      {
+        "discussion": 117,
+        "comments": 4,
+        "replies": 2,
+        "all_pages_fetched": true
+      },
+      {
+        "discussion": 118,
+        "comments": 3,
+        "replies": 0,
+        "all_pages_fetched": true
+      },
+      {
+        "discussion": 119,
+        "comments": 0,
+        "replies": 0,
+        "all_pages_fetched": true
+      },
+      {
+        "discussion": 120,
+        "comments": 7,
+        "replies": 5,
+        "all_pages_fetched": true
+      },
+      {
+        "discussion": 127,
+        "comments": 10,
+        "replies": 4,
+        "all_pages_fetched": true
+      }
+    ],
+    "counts": {
+      "comments": 58,
+      "replies": 26,
+      "records": 84,
+      "unchanged": 67,
+      "edited": 17,
+      "added": 0,
+      "removed": 0
+    },
+    "changed_records": [
+      {
+        "discussion": 44,
+        "before": {
+          "id": "DC_kwDOVLOOJc4BIaBW",
+          "url": "https://github.com/hodge-computer/sextics/discussions/44#discussioncomment-18980950",
+          "createdAt": "2026-10-16T18:54:00Z",
+          "updatedAt": "2026-11-10T20:05:09Z",
+          "author": {
+            "login": "fqlx",
+            "name": "Ben Burns"
+          },
+          "body_sha256": "48f4f4af3d6365eda6c08f63e57780fcafc7e7d9b8a72be7f1ee5e5aead6c1b0",
+          "parent": null,
+          "discussion": 44
+        },
+        "after": {
+          "id": "DC_kwDOVLOOJc4BIaBW",
+          "url": "https://github.com/hodge-computer/sextics/discussions/44#discussioncomment-18980950",
+          "createdAt": "2026-10-16T18:54:00Z",
+          "updatedAt": "2026-11-29T22:07:13Z",
+          "author": {
+            "login": "fqlx",
+            "name": "Ben Burns"
+          },
+          "body_sha256": "fcc6f2001bd0c73ec471cbfde1c8a463c482ff12999b6650ae0678185be9f8d4",
+          "parent": null,
+          "discussion": 44
+        },
+        "classification": "link_and_format_maintenance_only"
+      },
+      {
+        "discussion": 44,
+        "before": {
+          "id": "DC_kwDOVLOOJc4BIaCZ",
+          "url": "https://github.com/hodge-computer/sextics/discussions/44#discussioncomment-18981017",
+          "createdAt": "2026-10-16T18:59:12Z",
+          "updatedAt": "2026-11-10T20:05:15Z",
+          "author": {
+            "login": "fqlx",
+            "name": "Ben Burns"
+          },
+          "body_sha256": "9fc6b2261803f2b612696c37b792641027c9ff4c249e6499810dcac84081f59b",
+          "parent": {
+            "id": "DC_kwDOVLOOJc4BIaBW",
+            "url": "https://github.com/hodge-computer/sextics/discussions/44#discussioncomment-18980950"
+          },
+          "discussion": 44
+        },
+        "after": {
+          "id": "DC_kwDOVLOOJc4BIaCZ",
+          "url": "https://github.com/hodge-computer/sextics/discussions/44#discussioncomment-18981017",
+          "createdAt": "2026-10-16T18:59:12Z",
+          "updatedAt": "2026-11-29T22:07:15Z",
+          "author": {
+            "login": "fqlx",
+            "name": "Ben Burns"
+          },
+          "body_sha256": "a925ad9a3e3a69db7075d577bf04d831f34058a3a83dcad6e005885afbf7a013",
+          "parent": {
+            "id": "DC_kwDOVLOOJc4BIaBW",
+            "url": "https://github.com/hodge-computer/sextics/discussions/44#discussioncomment-18980950"
+          },
+          "discussion": 44
+        },
+        "classification": "link_and_format_maintenance_only"
+      },
+      {
+        "discussion": 44,
+        "before": {
+          "id": "DC_kwDOVLOOJc4BIbdS",
+          "url": "https://github.com/hodge-computer/sextics/discussions/44#discussioncomment-18986834",
+          "createdAt": "2026-10-17T02:15:00Z",
+          "updatedAt": "2026-11-10T20:06:05Z",
+          "author": {
+            "login": "fqlx",
+            "name": "Ben Burns"
+          },
+          "body_sha256": "43d9b27beff5dffa7bdeacb10cfdef088d9463d87b6fbe833544657a0af06883",
+          "parent": null,
+          "discussion": 44
+        },
+        "after": {
+          "id": "DC_kwDOVLOOJc4BIbdS",
+          "url": "https://github.com/hodge-computer/sextics/discussions/44#discussioncomment-18986834",
+          "createdAt": "2026-10-17T02:15:00Z",
+          "updatedAt": "2026-11-29T22:07:17Z",
+          "author": {
+            "login": "fqlx",
+            "name": "Ben Burns"
+          },
+          "body_sha256": "58e5b1ce167be749d6d594ffd3dba13a629e540274fe86ee72647f4bef9ca13f",
+          "parent": null,
+          "discussion": 44
+        },
+        "classification": "link_and_format_maintenance_only"
+      },
+      {
+        "discussion": 44,
+        "before": {
+          "id": "DC_kwDOVLOOJc4BIbxq",
+          "url": "https://github.com/hodge-computer/sextics/discussions/44#discussioncomment-18988138",
+          "createdAt": "2026-10-17T04:14:25Z",
+          "updatedAt": "2026-11-10T20:06:13Z",
+          "author": {
+            "login": "fqlx",
+            "name": "Ben Burns"
+          },
+          "body_sha256": "8aa6f8bcd9b0afc4db3e87812e95e80d5c951766bc5dd3417cfb878714ab1c77",
+          "parent": null,
+          "discussion": 44
+        },
+        "after": {
+          "id": "DC_kwDOVLOOJc4BIbxq",
+          "url": "https://github.com/hodge-computer/sextics/discussions/44#discussioncomment-18988138",
+          "createdAt": "2026-10-17T04:14:25Z",
+          "updatedAt": "2026-11-29T22:07:19Z",
+          "author": {
+            "login": "fqlx",
+            "name": "Ben Burns"
+          },
+          "body_sha256": "8153cadc54f28ce11a1ed1375bc0a4d54bca10b15d2931b4dc25f18727881932",
+          "parent": null,
+          "discussion": 44
+        },
+        "classification": "link_and_format_maintenance_only"
+      },
+      {
+        "discussion": 44,
+        "before": {
+          "id": "DC_kwDOVLOOJc4BIcDA",
+          "url": "https://github.com/hodge-computer/sextics/discussions/44#discussioncomment-18989248",
+          "createdAt": "2026-10-17T05:40:33Z",
+          "updatedAt": "2026-11-10T20:06:23Z",
+          "author": {
+            "login": "fqlx",
+            "name": "Ben Burns"
+          },
+          "body_sha256": "ade433549dcf5452d3a7fe9081e44d793772bd759b5f0a806b83fbd72b72574b",
+          "parent": null,
+          "discussion": 44
+        },
+        "after": {
+          "id": "DC_kwDOVLOOJc4BIcDA",
+          "url": "https://github.com/hodge-computer/sextics/discussions/44#discussioncomment-18989248",
+          "createdAt": "2026-10-17T05:40:33Z",
+          "updatedAt": "2026-11-29T22:07:21Z",
+          "author": {
+            "login": "fqlx",
+            "name": "Ben Burns"
+          },
+          "body_sha256": "4448a0d1790a4901f204db1d832ece7f0d0ce5401317c74be570f71d4436d8be",
+          "parent": null,
+          "discussion": 44
+        },
+        "classification": "link_and_format_maintenance_only"
+      },
+      {
+        "discussion": 44,
+        "before": {
+          "id": "DC_kwDOVLOOJc4BIqFI",
+          "url": "https://github.com/hodge-computer/sextics/discussions/44#discussioncomment-19046728",
+          "createdAt": "2026-10-19T17:39:07Z",
+          "updatedAt": "2026-11-10T20:06:52Z",
+          "author": {
+            "login": "DiamondJM",
+            "name": "Josh Diamond"
+          },
+          "body_sha256": "0c620d043abc9f6808bc411bd80b37160ddec8eecd8e36807bcf22d0b9cc6ef7",
+          "parent": null,
+          "discussion": 44
+        },
+        "after": {
+          "id": "DC_kwDOVLOOJc4BIqFI",
+          "url": "https://github.com/hodge-computer/sextics/discussions/44#discussioncomment-19046728",
+          "createdAt": "2026-10-19T17:39:07Z",
+          "updatedAt": "2026-11-29T22:07:23Z",
+          "author": {
+            "login": "DiamondJM",
+            "name": "Josh Diamond"
+          },
+          "body_sha256": "d9cade7d6455e781159480f2ee6466aefdc723077b9eba1fc8be5f02c1829fd4",
+          "parent": null,
+          "discussion": 44
+        },
+        "classification": "link_and_format_maintenance_only"
+      },
+      {
+        "discussion": 55,
+        "before": {
+          "id": "DC_kwDOVLOOJc4BIycn",
+          "url": "https://github.com/hodge-computer/sextics/discussions/55#discussioncomment-19080999",
+          "createdAt": "2026-10-20T20:18:13Z",
+          "updatedAt": "2026-11-10T20:04:14Z",
+          "author": {
+            "login": "hodgepodgeconjecture",
+            "name": null
+          },
+          "body_sha256": "45cb90ac504a67f46dc2c6510cb024b212c733c00befd65e6e090a4f2fb17e13",
+          "parent": {
+            "id": "DC_kwDOVLOOJc4BIxeY",
+            "url": "https://github.com/hodge-computer/sextics/discussions/55#discussioncomment-19077016"
+          },
+          "discussion": 55
+        },
+        "after": {
+          "id": "DC_kwDOVLOOJc4BIycn",
+          "url": "https://github.com/hodge-computer/sextics/discussions/55#discussioncomment-19080999",
+          "createdAt": "2026-10-20T20:18:13Z",
+          "updatedAt": "2026-11-29T22:07:30Z",
+          "author": {
+            "login": "hodgepodgeconjecture",
+            "name": null
+          },
+          "body_sha256": "be99f8dfd603e45570725d571c318f8bdb2e9a428d23c8a38814832d281aeb11",
+          "parent": {
+            "id": "DC_kwDOVLOOJc4BIxeY",
+            "url": "https://github.com/hodge-computer/sextics/discussions/55#discussioncomment-19077016"
+          },
+          "discussion": 55
+        },
+        "classification": "link_and_format_maintenance_only"
+      },
+      {
+        "discussion": 56,
+        "before": {
+          "id": "DC_kwDOVLOOJc4BI3R1",
+          "url": "https://github.com/hodge-computer/sextics/discussions/56#discussioncomment-19100789",
+          "createdAt": "2026-10-21T15:24:57Z",
+          "updatedAt": "2026-11-10T20:03:39Z",
+          "author": {
+            "login": "fqlx",
+            "name": "Ben Burns"
+          },
+          "body_sha256": "44fe2ada64e67a1532bc2ce3e4c63542d494cd7f7c0d7295a9f39257eae4f789",
+          "parent": null,
+          "discussion": 56
+        },
+        "after": {
+          "id": "DC_kwDOVLOOJc4BI3R1",
+          "url": "https://github.com/hodge-computer/sextics/discussions/56#discussioncomment-19100789",
+          "createdAt": "2026-10-21T15:24:57Z",
+          "updatedAt": "2026-11-29T22:07:37Z",
+          "author": {
+            "login": "fqlx",
+            "name": "Ben Burns"
+          },
+          "body_sha256": "4b0baa752b32f792772a69f0ddcdab64ab81f827c8c9ae716a5b30b849a02bf5",
+          "parent": null,
+          "discussion": 56
+        },
+        "classification": "link_and_format_maintenance_only"
+      },
+      {
+        "discussion": 56,
+        "before": {
+          "id": "DC_kwDOVLOOJc4BI3Rv",
+          "url": "https://github.com/hodge-computer/sextics/discussions/56#discussioncomment-19100783",
+          "createdAt": "2026-10-21T15:24:48Z",
+          "updatedAt": "2026-11-10T20:03:31Z",
+          "author": {
+            "login": "fqlx",
+            "name": "Ben Burns"
+          },
+          "body_sha256": "ffe75ccb3bb18649ca2b1f828467727a95bfbe4d30a584b589b2e52e8a39dc5a",
+          "parent": null,
+          "discussion": 56
+        },
+        "after": {
+          "id": "DC_kwDOVLOOJc4BI3Rv",
+          "url": "https://github.com/hodge-computer/sextics/discussions/56#discussioncomment-19100783",
+          "createdAt": "2026-10-21T15:24:48Z",
+          "updatedAt": "2026-11-29T22:07:33Z",
+          "author": {
+            "login": "fqlx",
+            "name": "Ben Burns"
+          },
+          "body_sha256": "bc30deb8618f78e9083ecb43f97cab7205905b33bb65cf72ffa0302f93cd5907",
+          "parent": null,
+          "discussion": 56
+        },
+        "classification": "link_and_format_maintenance_only"
+      },
+      {
+        "discussion": 56,
+        "before": {
+          "id": "DC_kwDOVLOOJc4BI3Rw",
+          "url": "https://github.com/hodge-computer/sextics/discussions/56#discussioncomment-19100784",
+          "createdAt": "2026-10-21T15:24:53Z",
+          "updatedAt": "2026-11-10T20:03:36Z",
+          "author": {
+            "login": "fqlx",
+            "name": "Ben Burns"
+          },
+          "body_sha256": "4ca691758f8f3507545736b6539db804b12e35368d52585f7845ac642d9d15a7",
+          "parent": null,
+          "discussion": 56
+        },
+        "after": {
+          "id": "DC_kwDOVLOOJc4BI3Rw",
+          "url": "https://github.com/hodge-computer/sextics/discussions/56#discussioncomment-19100784",
+          "createdAt": "2026-10-21T15:24:53Z",
+          "updatedAt": "2026-11-29T22:07:35Z",
+          "author": {
+            "login": "fqlx",
+            "name": "Ben Burns"
+          },
+          "body_sha256": "9df9537f4ab04ce9511f14c6823d0e977473172c418336d375131da2375e30c8",
+          "parent": null,
+          "discussion": 56
+        },
+        "classification": "link_and_format_maintenance_only"
+      },
+      {
+        "discussion": 56,
+        "before": {
+          "id": "DC_kwDOVLOOJc4BIfP3",
+          "url": "https://github.com/hodge-computer/sextics/discussions/56#discussioncomment-19002359",
+          "createdAt": "2026-10-17T18:10:48Z",
+          "updatedAt": "2026-11-10T20:03:27Z",
+          "author": {
+            "login": "rbajaj5",
+            "name": null
+          },
+          "body_sha256": "272d71a030d6259398c05cbfa0c3e22130751e6830dd9fd8ffec0198d11ecb74",
+          "parent": null,
+          "discussion": 56
+        },
+        "after": {
+          "id": "DC_kwDOVLOOJc4BIfP3",
+          "url": "https://github.com/hodge-computer/sextics/discussions/56#discussioncomment-19002359",
+          "createdAt": "2026-10-17T18:10:48Z",
+          "updatedAt": "2026-11-29T22:07:32Z",
+          "author": {
+            "login": "rbajaj5",
+            "name": null
+          },
+          "body_sha256": "1b9efe4a6cff39da5db44e0b2c74c52b164de7b7777bc73689b071dcd037b4aa",
+          "parent": null,
+          "discussion": 56
+        },
+        "classification": "link_and_format_maintenance_only"
+      },
+      {
+        "discussion": 111,
+        "before": {
+          "id": "DC_kwDOVLOOJc4BItFi",
+          "url": "https://github.com/hodge-computer/sextics/discussions/111#discussioncomment-19059042",
+          "createdAt": "2026-10-20T04:58:31Z",
+          "updatedAt": "2026-11-10T19:58:33Z",
+          "author": {
+            "login": "fqlx",
+            "name": "Ben Burns"
+          },
+          "body_sha256": "c8afa043249778eb71477fe0f532d99f50c317bb677b8a2558972d4f2d4e0b15",
+          "parent": null,
+          "discussion": 111
+        },
+        "after": {
+          "id": "DC_kwDOVLOOJc4BItFi",
+          "url": "https://github.com/hodge-computer/sextics/discussions/111#discussioncomment-19059042",
+          "createdAt": "2026-10-20T04:58:31Z",
+          "updatedAt": "2026-11-29T22:07:45Z",
+          "author": {
+            "login": "fqlx",
+            "name": "Ben Burns"
+          },
+          "body_sha256": "b05eb310ce97541df128cde9135507fb53536b648c312dbe680b359cac2c76bb",
+          "parent": null,
+          "discussion": 111
+        },
+        "classification": "link_and_format_maintenance_only"
+      },
+      {
+        "discussion": 113,
+        "before": {
+          "id": "DC_kwDOVLOOJc4BIl9O",
+          "url": "https://github.com/hodge-computer/sextics/discussions/113#discussioncomment-19029838",
+          "createdAt": "2026-10-19T03:15:29Z",
+          "updatedAt": "2026-11-10T19:58:20Z",
+          "author": {
+            "login": "kejace",
+            "name": "Kristoffer Josefsson"
+          },
+          "body_sha256": "41d842b7675d00e908557ebc496f011f59ac3a9098e2db9af9beba1336048b7f",
+          "parent": null,
+          "discussion": 113
+        },
+        "after": {
+          "id": "DC_kwDOVLOOJc4BIl9O",
+          "url": "https://github.com/hodge-computer/sextics/discussions/113#discussioncomment-19029838",
+          "createdAt": "2026-10-19T03:15:29Z",
+          "updatedAt": "2026-11-29T22:07:47Z",
+          "author": {
+            "login": "kejace",
+            "name": "Kristoffer Josefsson"
+          },
+          "body_sha256": "35c5dc57dac87535c6a3babbf571ec3c02b99b90203eba1f818ef6a5d5e1a504",
+          "parent": null,
+          "discussion": 113
+        },
+        "classification": "link_and_format_maintenance_only"
+      },
+      {
+        "discussion": 114,
+        "before": {
+          "id": "DC_kwDOVLOOJc4BIqYC",
+          "url": "https://github.com/hodge-computer/sextics/discussions/114#discussioncomment-19047938",
+          "createdAt": "2026-10-19T18:44:35Z",
+          "updatedAt": "2026-11-10T19:57:56Z",
+          "author": {
+            "login": "1337isnot1337",
+            "name": "Cinna Davis"
+          },
+          "body_sha256": "6525eadf6c3d227c90172cd89561ea55b2d036addbfd10a6074ec220412a2de9",
+          "parent": null,
+          "discussion": 114
+        },
+        "after": {
+          "id": "DC_kwDOVLOOJc4BIqYC",
+          "url": "https://github.com/hodge-computer/sextics/discussions/114#discussioncomment-19047938",
+          "createdAt": "2026-10-19T18:44:35Z",
+          "updatedAt": "2026-11-29T22:07:48Z",
+          "author": {
+            "login": "1337isnot1337",
+            "name": "Cinna Davis"
+          },
+          "body_sha256": "545e5eecf5228b7de579f9742ed327b11a8e0bed0bec31e409c9d71289e7fd7b",
+          "parent": null,
+          "discussion": 114
+        },
+        "classification": "link_and_format_maintenance_only"
+      },
+      {
+        "discussion": 114,
+        "before": {
+          "id": "DC_kwDOVLOOJc4BIqjy",
+          "url": "https://github.com/hodge-computer/sextics/discussions/114#discussioncomment-19048690",
+          "createdAt": "2026-10-19T19:24:19Z",
+          "updatedAt": "2026-11-10T19:58:00Z",
+          "author": {
+            "login": "1337isnot1337",
+            "name": "Cinna Davis"
+          },
+          "body_sha256": "5efd62eaf99c5ae60eb3c94182feb645db29f1036a4ed2478d1cdfa7d577bfac",
+          "parent": {
+            "id": "DC_kwDOVLOOJc4BIqYC",
+            "url": "https://github.com/hodge-computer/sextics/discussions/114#discussioncomment-19047938"
+          },
+          "discussion": 114
+        },
+        "after": {
+          "id": "DC_kwDOVLOOJc4BIqjy",
+          "url": "https://github.com/hodge-computer/sextics/discussions/114#discussioncomment-19048690",
+          "createdAt": "2026-10-19T19:24:19Z",
+          "updatedAt": "2026-11-29T22:07:50Z",
+          "author": {
+            "login": "1337isnot1337",
+            "name": "Cinna Davis"
+          },
+          "body_sha256": "11525b52911b908391ba79a5bd274bbd8426fad6cbfd31dc806deb336d700232",
+          "parent": {
+            "id": "DC_kwDOVLOOJc4BIqYC",
+            "url": "https://github.com/hodge-computer/sextics/discussions/114#discussioncomment-19047938"
+          },
+          "discussion": 114
+        },
+        "classification": "link_and_format_maintenance_only",
+        "details": "GitHub source URL and five display-math delimiter-pair migrations; equation content unchanged."
+      },
+      {
+        "discussion": 114,
+        "before": {
+          "id": "DC_kwDOVLOOJc4BIrJO",
+          "url": "https://github.com/hodge-computer/sextics/discussions/114#discussioncomment-19051086",
+          "createdAt": "2026-10-19T20:59:51Z",
+          "updatedAt": "2026-11-10T19:58:03Z",
+          "author": {
+            "login": "1337isnot1337",
+            "name": "Cinna Davis"
+          },
+          "body_sha256": "ac12d0536c6d36e495d31f4061a38bc205cd62f698feac82f11c266a9b153111",
+          "parent": {
+            "id": "DC_kwDOVLOOJc4BIqYC",
+            "url": "https://github.com/hodge-computer/sextics/discussions/114#discussioncomment-19047938"
+          },
+          "discussion": 114
+        },
+        "after": {
+          "id": "DC_kwDOVLOOJc4BIrJO",
+          "url": "https://github.com/hodge-computer/sextics/discussions/114#discussioncomment-19051086",
+          "createdAt": "2026-10-19T20:59:51Z",
+          "updatedAt": "2026-11-29T22:07:52Z",
+          "author": {
+            "login": "1337isnot1337",
+            "name": "Cinna Davis"
+          },
+          "body_sha256": "31cab0b0238b984c4c1a09bee9c6a9a34bca45de18bd328314db098d53af9ec0",
+          "parent": {
+            "id": "DC_kwDOVLOOJc4BIqYC",
+            "url": "https://github.com/hodge-computer/sextics/discussions/114#discussioncomment-19047938"
+          },
+          "discussion": 114
+        },
+        "classification": "link_and_format_maintenance_only"
+      },
+      {
+        "discussion": 117,
+        "before": {
+          "id": "DC_kwDOVLOOJc4BJzBe",
+          "url": "https://github.com/hodge-computer/sextics/discussions/117#discussioncomment-19345502",
+          "createdAt": "2026-11-02T07:46:26Z",
+          "updatedAt": "2026-11-10T19:57:10Z",
+          "author": {
+            "login": "kejace",
+            "name": "Kristoffer Josefsson"
+          },
+          "body_sha256": "a69ea57d43a11da7a525f75575e2d66bb5338ef385882a977b20bc5b2bb6756b",
+          "parent": null,
+          "discussion": 117
+        },
+        "after": {
+          "id": "DC_kwDOVLOOJc4BJzBe",
+          "url": "https://github.com/hodge-computer/sextics/discussions/117#discussioncomment-19345502",
+          "createdAt": "2026-11-02T07:46:26Z",
+          "updatedAt": "2026-11-29T22:07:53Z",
+          "author": {
+            "login": "kejace",
+            "name": "Kristoffer Josefsson"
+          },
+          "body_sha256": "90bc1eea0b5d1a7b5d7a17cd3677db6a3ad16d90506bc39f29253561b8455dfe",
+          "parent": null,
+          "discussion": 117
+        },
+        "classification": "link_and_format_maintenance_only"
+      }
+    ],
+    "metadata_changes": [],
+    "existing_parents_unchanged": true,
+    "target_bindings": [
+      {
+        "discussion": 44,
+        "target": "holdout",
+        "title": "The holdout",
+        "url": "https://github.com/hodge-computer/sextics/discussions/44",
+        "body_sha256": "3e4f6d3fa9011e352245d553e2ff2692d37aac521ebf4a53550d44a22abecf16"
+      },
+      {
+        "discussion": 55,
+        "target": "cycle-three",
+        "title": "Three couplings · cyclic",
+        "url": "https://github.com/hodge-computer/sextics/discussions/55",
+        "body_sha256": "27edbb8f80d7eae7c9bb7220dab4b67e1a6b6a045cb17507362709890d26c30f"
+      },
+      {
+        "discussion": 56,
+        "target": "mixed-biweight",
+        "title": "Mixed biweights · asymmetric",
+        "url": "https://github.com/hodge-computer/sextics/discussions/56",
+        "body_sha256": "c69598db6b2b2e24a66e138297201e604087fe3ba168ac69071fbfb0e19b9cff"
+      },
+      {
+        "discussion": 111,
+        "target": "reflection-coupled-fano",
+        "title": "Reflection · coupled Fano quotient",
+        "url": "https://github.com/hodge-computer/sextics/discussions/111",
+        "body_sha256": "5c32070d666d44da058659cef51207bf6f68e5b14fca32a69deff349009d0616"
+      },
+      {
+        "discussion": 112,
+        "target": "cyclic-triple-fano",
+        "title": "Cyclic triple cover · Fano density",
+        "url": "https://github.com/hodge-computer/sextics/discussions/112",
+        "body_sha256": "9eb89e61deeb6d467eaeaf9ce8ecab48032675f7785ae07c8978f8a905ec23ed"
+      },
+      {
+        "discussion": 113,
+        "target": "split-ternary-q2",
+        "title": "Split ternaries · third-order pole",
+        "url": "https://github.com/hodge-computer/sextics/discussions/113",
+        "body_sha256": "115b75e0a78eed819c46da9b870d6bdaa92c6d148e15de3b39a9dbe1a941864b"
+      },
+      {
+        "discussion": 114,
+        "target": "crossed-ternary-asymmetric",
+        "title": "Crossed ternaries · elliptic transfer",
+        "url": "https://github.com/hodge-computer/sextics/discussions/114",
+        "body_sha256": "486968fba85c0f4bbf4c6804cb1ca18290e69dcb8fa2466f90ecfae225e2e3a5"
+      },
+      {
+        "discussion": 115,
+        "target": "polarized-k3-remainder",
+        "title": "Polarized split · K3 remainder",
+        "url": "https://github.com/hodge-computer/sextics/discussions/115",
+        "body_sha256": "302ce187af3a18dfb18f0ae24f2827be43771cc9e265823dd0fb1d136a3ff3ba"
+      },
+      {
+        "discussion": 116,
+        "target": "klein-coupled-character",
+        "title": "Coupled Klein · nontrivial character",
+        "url": "https://github.com/hodge-computer/sextics/discussions/116",
+        "body_sha256": "503fbe50fa1589091983a19ea53ebf5ecef14566cfa0f72c80170795af53f02c"
+      },
+      {
+        "discussion": 117,
+        "target": "symmetric-sextic-residual",
+        "title": "Permutation symmetry · residual sector",
+        "url": "https://github.com/hodge-computer/sextics/discussions/117",
+        "body_sha256": "cb074960bd88c8f6ad1364b8a9876d8fe82e14fe8273a185498c3e2055f25153"
+      },
+      {
+        "discussion": 118,
+        "target": "rank-one-biquartic",
+        "title": "Rank-one coupling · biquartic pencil",
+        "url": "https://github.com/hodge-computer/sextics/discussions/118",
+        "body_sha256": "9ff68189fc5fcd8f4456657f050668b082862138783ebd25777f1c647357ae44"
+      },
+      {
+        "discussion": 119,
+        "target": "quadric-contact-broken",
+        "title": "Quadric contact · broken reflections",
+        "url": "https://github.com/hodge-computer/sextics/discussions/119",
+        "body_sha256": "8d9df52389ce6352dc15bfe70070bad5933bc33e7acf292ad12017f6ae97318e"
+      },
+      {
+        "discussion": 120,
+        "target": "four-plus-two-residual",
+        "title": "Four plus two · suspension remainder",
+        "url": "https://github.com/hodge-computer/sextics/discussions/120",
+        "body_sha256": "390b740cbd92f7f061ae3f578356d01dd6d99bb6a4b6162dd203ef8c0d1bace1"
+      },
+      {
+        "discussion": 127,
+        "target": "one-reflection-skew",
+        "title": "One reflection · skew coupling",
+        "url": "https://github.com/hodge-computer/sextics/discussions/127",
+        "body_sha256": "a3991d757e9652c532c5572937df02b2e3904fcaa9c343cb1f6d2fcc7431b964"
+      }
+    ],
+    "before_capture_hashes": [
+      {
+        "path": "20261129T220707Z\\discussion-44.json",
+        "sha256": "463cb1474bdca075729119b870d640c9a7665bf7e8c0347e1c3dcde3e3eaba31"
+      },
+      {
+        "path": "20261129T220707Z\\discussion-55.json",
+        "sha256": "f0d99aa3e68e7f80ff25cdcba1df6d1aab744bcc6d180bb3eff9ea43c8c09b40"
+      },
+      {
+        "path": "20261129T220707Z\\discussion-56.json",
+        "sha256": "83b12e926d86165cdfbdda500630ffde8f9f87baf0ac5523067d8204401e469c"
+      },
+      {
+        "path": "20261129T220707Z\\discussion-111.json",
+        "sha256": "e71644e89f4690e18fc7f0b1b3ae3d2cd88a3f4f6c45331e7da3849b7525d0a0"
+      },
+      {
+        "path": "20261129T220707Z\\discussion-112.json",
+        "sha256": "84d20f28c742a86ca6e7849362f1190d6f16810c163ea1fe7b6d7415b0a5258b"
+      },
+      {
+        "path": "20261129T220707Z\\discussion-113.json",
+        "sha256": "6fa972f0ec37a0b392e7e97eca1e2c8b5d5343e99779be3ee36d026ec2ce26d3"
+      },
+      {
+        "path": "20261129T220707Z\\discussion-114.json",
+        "sha256": "7f2657ad6cb26af2e6fddce42cb5f8cc84f873b1587e1b0727e43a4a332aeccf"
+      },
+      {
+        "path": "20261129T220707Z\\discussion-115.json",
+        "sha256": "b50bc93bcfcf7922925c49c403b339113c77bc2de0d411efc0efb95e0a8da1ad"
+      },
+      {
+        "path": "20261129T220707Z\\discussion-116.json",
+        "sha256": "82bb93868afcaafd1cea01085a7ecda2b4f1185cdedb482ea349c03459ef0469"
+      },
+      {
+        "path": "20261129T220707Z\\discussion-117.json",
+        "sha256": "92f410583c31ea5ef2c320f44da2e56abfde83f72eaa5ef76a251ef4a11db91f"
+      },
+      {
+        "path": "20261129T220707Z\\discussion-118.json",
+        "sha256": "a95c6831ca6a5f2860d397bdbf27912555cf213bc6fcc3a1071968384a71b54a"
+      },
+      {
+        "path": "20261129T220707Z\\discussion-119.json",
+        "sha256": "2c6955de15b0f7888e19dae6024a05203a9d325d86c3bea4a5b41685ec7b8dde"
+      },
+      {
+        "path": "20261129T220707Z\\discussion-120.json",
+        "sha256": "6ae33427b5dd54de86e26980ea704ccb59a0feee569e704197b51d64a6362adb"
+      },
+      {
+        "path": "20261129T220707Z\\discussion-127.json",
+        "sha256": "1b126bc52efa26cb3251fcef621645436b772fa52d1a3350b3522c866d6cc1be"
+      }
+    ],
+    "after_capture_hashes": [
+      {
+        "path": "20261129T230448Z\\discussion-44.json",
+        "sha256": "b92f01d767bebe3f221099c3d7b6592f1019d83738d8b243851a86a4f0ba952a"
+      },
+      {
+        "path": "20261129T230448Z\\discussion-55.json",
+        "sha256": "6dbb7f3b51cc18b83d3743cdde563dcbc15467424d126ee2293a3159e065f819"
+      },
+      {
+        "path": "20261129T230448Z\\discussion-56.json",
+        "sha256": "40bdaf2fffdaa86c9daea576f602bfc79ff81ed4d1e7f29fdf8c15d202efa962"
+      },
+      {
+        "path": "20261129T230448Z\\discussion-111.json",
+        "sha256": "ffd566d5f9744f62f0110bee8729296092b1e413adbe35de95779b825b3de53f"
+      },
+      {
+        "path": "20261129T230448Z\\discussion-112.json",
+        "sha256": "a5b4ad142183b801630a9d5ed746340061be1f2ca1b9436b52bfcf87b022e11c"
+      },
+      {
+        "path": "20261129T230448Z\\discussion-113.json",
+        "sha256": "096340e8496468b62d495649372577bdaf0e9e231f373d04af3a202f3eeff226"
+      },
+      {
+        "path": "20261129T230448Z\\discussion-114.json",
+        "sha256": "e0312e36aadfbc864bbe597d3b60ba2388bd098c66ecab949d9632b0c3b00e19"
+      },
+      {
+        "path": "20261129T230448Z\\discussion-115.json",
+        "sha256": "2fb97a94d71ff40d54a3d79e5596929e751bf3e04ad812f384820c164cd095e0"
+      },
+      {
+        "path": "20261129T230448Z\\discussion-116.json",
+        "sha256": "ebc7ad8a5a76634f464552ca1829f06b729d5b00e62149d8385b232f5b34cfad"
+      },
+      {
+        "path": "20261129T230448Z\\discussion-117.json",
+        "sha256": "686259a331442689f9d9b692dbdf26274b097f23c9d280b5c22c70b3ea52e41b"
+      },
+      {
+        "path": "20261129T230448Z\\discussion-118.json",
+        "sha256": "0d8a9ba7042c990bfcbdfef92ce57d94a98a514121875a42af451b9c4a2eaf6e"
+      },
+      {
+        "path": "20261129T230448Z\\discussion-119.json",
+        "sha256": "30bc2c441c38ddf3fb58d14d003b5d03880ba4b4419b7ddf52d98ad958d7fa08"
+      },
+      {
+        "path": "20261129T230448Z\\discussion-120.json",
+        "sha256": "05d62d48e47f46d07ea89472eac3a986faefbe8d65fc95090dd7e4f3f1506ec2"
+      },
+      {
+        "path": "20261129T230448Z\\discussion-127.json",
+        "sha256": "996fc34902a9efc1832409eb610cd2a4566a61783652cbe3e1722ed7b8e07e9a"
+      }
+    ],
+    "scope": "All seventeen edits are URL or rendering maintenance; claims, credit, acceptance and alternative-draft scope unchanged. No mathematical replay."
+  },
+  "correction": {
+    "cause": "Hodge Lab prose in commit 0f48690 transposed two target labels; upstream posts and captured thread markers were already unambiguous.",
+    "correct_targets": {
+      "116": "klein-coupled-character",
+      "127": "one-reflection-skew"
+    },
+    "correct_claims": [
+      {
+        "discussion": 116,
+        "comment": "19869137",
+        "target": "klein-coupled-character",
+        "group": "G14",
+        "rational_hodge_numbers": [
+          63,
+          246,
+          63
+        ],
+        "reported_family_dimension": 50,
+        "dimension_kind": "affine",
+        "reported_support_family_bound": 63
+      },
+      {
+        "discussion": 127,
+        "comment": "19869131",
+        "target": "one-reflection-skew",
+        "group": "G24",
+        "rational_hodge_numbers": [
+          47,
+          154,
+          47
+        ],
+        "reported_family_dimension": 61,
+        "reported_support_family_bound": 47,
+        "reported_degree_seven_scope": "Pure-character Jacobian denominators only; non-Jacobian 1110 and even mixtures remain open.",
+        "notation_correction": "Fermat-cover notation belongs to this target."
+      }
+    ],
+    "changed_artifacts": [
+      "README current table",
+      "Dated erratum above preserved notes/upstream-monitor-20261129.md account",
+      "Append-only ledger checkpoint 175"
+    ],
+    "preserved_artifacts": [
+      "Ledger checkpoint 174",
+      "Original 22:07 note text retained as explicitly superseded history",
+      "Correctly mapped notes/upstream-monitor-20261125.md",
+      "Original results/upstream-monitor-20261129/review.json"
+    ],
+    "verification_status": "Author-reported claims; no independent mathematical verification or new acceptance."
+  },
+  "notebook_preservation": {
+    "agents_sha256": "c6fa2e3422cf470cb1eb8cd7490a8ac80246f6e1c08a430cd2f398cea8148c0d",
+    "ledger_before_bytes": 550301,
+    "ledger_before_sha256": "20c7bffc8a04af1dd82b0b3694ed6f4fdfaab727950451841da25aa30ec06af3",
+    "original_note_sha256": "de912f75eaa7c918a87cbc05a2aeded26b7f6c20fdb893296519c32cc0b37097",
+    "old_review_sha256": "45209eadfe5712cecb5da9fd4ee6950bc72161d2a0debd2fc6ee499f6a5b677e",
+    "nov25_note_sha256": "9754abef6aa6c4429cce4ee4277cd74143e03dc8de29cb38421e6abcbfb32754"
+  },
+  "executed": [
+    "Read current AGENTS and recent ledger.",
+    "Bounded repository-head/tree and fully paginated discussion collection through required helper.",
+    "Compared IDs, timestamps, UTF-8 hashes and parents; reviewed every changed body.",
+    "Verified target names from hodge-instance markers and explicit author post text.",
+    "Fetched origin/main and confirmed clean isolated notebook at expected parent."
+  ],
+  "not_executed": [
+    "Mathematical or Lean replay",
+    "Archive download",
+    "Alternative-draft proof verification",
+    "Prompt 3 reconstruction/rank replay",
+    "Any hodge-computer mutation or message"
+  ],
+  "contribution_tally": {
+    "discussion_contributions": 30,
+    "closed_maintenance_prs": 1,
+    "accepted_authored_solves": 0,
+    "changed": false
+  },
+  "publication": {
+    "destination": "rbajaj5/hodge-lab",
+    "status": "Prepared locally; commit, normal push and remote readback recorded separately.",
+    "upstream_action": null
+  }
+}
