@@ -1,5 +1,9 @@
 # Discussion reports and evidence limits — 29 November 2026
 
+## Availability update — 1 December 2026
+
+The named four-plus-two certified-degree-seven packet is now linked and HEAD-accessible in the consolidated reply. The missing-link statements below describe the November 29 captures and remain historical. This does not verify the archive's contents or mathematical claims, and no new acceptance has appeared. See the [dated availability update and receipt](upstream-monitor-20261201.md).
+
 ## Correction — 29 November 2026, 23:04 UTC collection
 
 The original 22:07 account below and ledger checkpoint 174 transposed the names of two targets. This is a Hodge Lab labeling error, not a change to the upstream claims. The captured discussion headers and the authors' explicit target names establish the following mapping:
