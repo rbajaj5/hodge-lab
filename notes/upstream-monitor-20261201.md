@@ -1,5 +1,9 @@
 # Four-plus-two reproduction link and public statement update — 1 December 2026
 
+## Acceptance update — 2 December 2026
+
+Four-plus-two now has a published accepted existence proof through PR 282. This supersedes the no-accepted-submission status in this dated note. The earlier archive's accessibility and unverified degree-exclusion claims remain separate. See the [acceptance record, proof scope and attribution](upstream-monitor-20261202.md).
+
 Collected at 21:21 UTC. Benjamin Diamond's four-plus-two exclusion reply now links its named reproduction archive. The earlier missing-link observation is superseded for this packet. The reported bounds remain unverified by Hodge Lab, and the target still has no accepted submission. The catalogue remains **82 targets, 67 published acceptances and 15 without acceptance**.
 
 ## Discussion change and evidence scope
