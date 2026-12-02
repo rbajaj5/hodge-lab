@@ -1,5 +1,9 @@
 # Discussion reports and evidence limits — 29 November 2026
 
+## Rank-one status update — 2 December 2026, 04:23 UTC
+
+DiamondJM now reports modular closure of the pure-X Jacobian leftover and exclusion of purely Y-odd degree-seven denominators. The reply relies on the earlier properness argument for characteristic-zero transfer, which the author did not rederive over ℚ and Hodge Lab has not checked. Mixed-parity degree seven remains open. See the [new report, attribution and evidence limits](upstream-monitor-20261202-rank-one-degree-seven.md). The earlier statement below that the pure-X leftover was open is preserved as the November 29 observation.
+
 ## Availability update — 1 December 2026
 
 The named four-plus-two certified-degree-seven packet is now linked and HEAD-accessible in the consolidated reply. The missing-link statements below describe the November 29 captures and remain historical. This does not verify the archive's contents or mathematical claims, and no new acceptance has appeared. See the [dated availability update and receipt](upstream-monitor-20261201.md).
