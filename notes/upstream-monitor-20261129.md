@@ -88,3 +88,8 @@ Objective and decisive question: identify meaningful source changes since the sa
 Process bounds were 45 seconds per network request, 240 seconds for the discussion collector, 20 seconds per local Git check and 45 seconds per Git network operation. The stop rule is completion of this source/status comparison; inaccessible evidence is recorded rather than retried or treated as proof. Outcome: source changes checked within monitoring scope. Mathematical claims remain author-reported; no arithmetic, geometric, Lean or protected-verifier replay occurred. This ordinary maintenance batch creates no new research visualization.
 
 Publication is to Hodge Lab only, with commit and remote readback recorded separately after the push. No hodge-computer post, reply, edit, message or PR was made. The tally remains **30 discussion contributions, one closed maintenance PR, zero accepted authored solves**. Any separately authorized future upstream action still requires a prior ledger audit.
+
+
+## 3 December 2026 addendum — polarized K3 deformation and support report
+
+RAntonello now reports a rank-210 calculation along a selected deformation and two exclusions for specified pencil/discriminant-Jacobian constructions. Fixed-fiber support and the certificate problem remain open. These author-reported results were not verified here and are distinct from the earlier Picard calculation above. See the [new monitor note](upstream-monitor-20261203-k3-deformation.md); the earlier text remains history.
