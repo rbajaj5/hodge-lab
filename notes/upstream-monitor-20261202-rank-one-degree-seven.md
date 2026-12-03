@@ -29,3 +29,8 @@ The notebook parent is [3210b7dd9981f6c48c04ad67587810fff068ad7a](https://github
 The [review receipt](../results/upstream-monitor-20261202-0423/review.json) preserves the new reply and parent, record manifest, raw-capture hashes, separate repository-head baseline, source pins, archive HEAD result and verification limits. Local captures are `work/discussion-monitor/20261202T031910Z` and `20261202T042343Z`; the separate head baseline is `repository-heads-20261202T042343Z.json`.
 
 This was bounded status maintenance. Our checks covered source capture/comparison, archive availability and notebook publication consistency, with no mathematical, Lean or protected-verifier replay. Earlier notes, ledger text and receipts remain history. The contribution tally stays **30 discussion contributions / one closed maintenance PR / zero accepted authored solves**. No upstream action occurred; any separately authorized future upstream action still requires the prior ledger audit.
+
+
+## 3 December, 20:26 UTC addendum — parity-specific transfer clarification
+
+Benjamin Diamond now argues that the pure-even degree-seven exclusion transfers by properness from the existing free integral quotient, without another rational lifting step. He explicitly leaves the pure-odd cascade's elimination-lifting check outstanding; mixed parity remains open. Hodge Lab has not verified either transfer. The separate new linear-algebra argument concerns the already reported unrestricted lower bound of seven, not exclusion of degree seven. See the [follow-up and corrected current scope](upstream-monitor-20261203-followups.md). The earlier text and receipt remain history.

@@ -41,3 +41,8 @@ Notebook parent: [14051e771e26960720411b1ae01c9c3eb1fd885d](https://github.com/r
 The [review receipt](../results/upstream-monitor-20261203/review.json) preserves the new post and prior #115 context, the record manifest, raw-capture hashes, separate repository-head baseline and source pins. Local discussion captures are `20261203T110932Z` and `20261203T121236Z`; the head baseline is `repository-heads-20261203T121235Z.json`.
 
 This is bounded status maintenance, with no mathematical, Lean or protected-verifier replay and no new research batch. Earlier notes, ledger text and receipts remain history. The tally stays **30 discussion contributions / one closed maintenance PR / zero accepted authored solves**. No upstream action occurred; any separately authorized future upstream action still requires the prior pushed-ledger audit.
+
+
+## 20:26 UTC addendum — reported fixed-fiber rank constraint
+
+Benjamin Diamond now claims that the earlier Picard-rank and endomorphism-field results force irreducibility of the full 210-dimensional exterior square even on the fixed surface. This strengthens the rank requirement beyond RAntonello's deformation calculation; it still permits full-rank support and supplies no certificate. The claim and new prime-11 computation remain author-reported. See the [follow-up and verification limits](upstream-monitor-20261203-followups.md). Earlier text and source pins above remain the 12:12 history.
