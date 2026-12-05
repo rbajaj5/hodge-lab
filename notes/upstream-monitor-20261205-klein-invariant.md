@@ -13,3 +13,18 @@ PR 298 reports successful maintenance/publication tests, style and website check
 Collection at **5 December 2026, 03:46 UTC** pins upstream `1b9680b1500999f25ed9492d06b08ae03cf8a6b7`, compared with `9b468e906eb5aeea797f06ff1568128d71fbc430`, and notebook parent `6ab0ea88eef116efea3d31da3187b4c5083a7a8a`. Three commits change seven files. The pin inventory grows from 387 to 390 solely through the new instance, provenance and motivation; every previous target/policy pin matches. All 59 comments and 30 replies in #44, #55, #56, #111–120 and #127 remain unchanged by IDs, timestamps, UTF-8 body hashes and parent/thread identities. Their metadata and target bindings also match. The one-time #299 context read does not expand the standing watch. [Review receipt](../results/upstream-monitor-20261205/review.json)
 
 Our executed checks cover bounded collection, source/blob/hash comparison and notebook consistency. This is status maintenance, with no mathematical, supplied-code, Lean, protected-verifier or upstream-build replay. Historical notes and ledger text are preserved. The tally remains **30 discussion contributions, one closed maintenance PR, zero accepted authored solves**. No upstream action occurred; the user's prohibition on Codex upstream posting remains controlling.
+
+## Correction — 5 December 2026, 15:00 UTC
+
+Benjamin Diamond's merged PR 300 corrects the upstream plane count from **14 to 56** and reverses the cohomological σ-sector labels after including the determinant sign in Griffiths residues. The source replaces an order-24 `S₄` stabilizer with the order-six real orthogonal `S₃` subgroup: 28 involutions each fix a pair of planes, forming two orbits of 28. Our earlier note did not state the old plane count. [PR 300](https://github.com/hodge-computer/sextics/pull/300)
+
+Both `det(τ)` and `det(σ)` are −1 on the six-dimensional coordinate space. The corrected source therefore distinguishes polynomial parity from residue parity as follows; both rows use Y-odd polynomials and τ-invariant cohomology.
+
+| Hodge sector | Polynomial σ-parity | Cohomology σ-parity |
+| --- | --- | --- |
+| `(1,3,1)`, containing the primitive sum of the planes | Odd | Invariant |
+| Target `(3,3,3)`, including `A=Q₂³` | Even | Anti-invariant |
+
+Our earlier unqualified phrase “nine-dimensional invariant target sector” requires this clarification: it is invariant under `PSL₂(F₇)` and τ, but anti-invariant under σ. It is not the full `PGL₂(F₇) × ⟨τ⟩`-invariant cohomology sector. The **fourteen-dimensional invariant subspace** and **nine-dimensional target sector** are unchanged; fourteen was also the former, now corrected plane count. The fixed polynomial numerator remains σ-even. [Corrected motivation, pinned](https://github.com/hodge-computer/sextics/blob/c8cb6bb6df8e2461cc68be2e09115bfb76a31837/data/klein-conjugate-invariant/why.md)
+
+Only the motivation file changed. Protected `F`, `q`, `A`, provenance and acceptance remain unchanged; no certificate or existence conclusion was added. Earlier family-versus-fixed-fiber limits remain in force. These are published upstream corrections, not mathematical checks executed by Hodge Lab. We performed source/blob/hash, discussion-comparison and notebook-consistency checks; no proof, supplied-code, Lean, protected-verifier or build replay occurred. Catalogue: **83 targets, 68 published acceptances, 15 without acceptance**. All 89 watched records remain unchanged. The tally stays **30/1/0**, with no upstream action. [Correction receipt](../results/upstream-monitor-20261205-1500/review.json)
