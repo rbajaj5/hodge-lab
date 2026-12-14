@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "mode": "live",
+  "instanceId": "quadric-contact-residual",
+  "pullRequest": 304,
+  "githubLogin": "kejace",
+  "baseCommit": "8a059183ae04e12a45aac8bb0387cc96849546ac",
+  "headCommit": "25fe62f2b22e771883dbb94ac234a668ab84e8b6",
+  "checkedAt": "2026-12-10T17:51:35.204112+00:00",
+  "companionFiles": [
+    "formal/TECHNIQUES.md",
+    "formal/lean/HodgeComputer/Constructions/CechDeRham/CartierEtale.lean",
+    "formal/lean/HodgeComputer/Constructions/CechDeRham/CartierPolynomial.lean",
+    "formal/lean/HodgeComputer/Constructions/CechDeRham/CartierTrace.lean",
+    "formal/lean/HodgeComputer/Constructions/CechDeRham/CechCartier.lean",
+    "formal/lean/HodgeComputer/Constructions/CechDeRham/CechHodge.lean",
+    "formal/lean/HodgeComputer/Constructions/CechDeRham/CurveTrace.lean",
+    "formal/lean/HodgeComputer/Constructions/CechDeRham/FiniteTraceResidue.lean",
+    "formal/lean/HodgeComputer/Constructions/CechDeRham/ProjectiveResidue.lean",
+    "formal/lean/HodgeComputer/Constructions/CechDeRham/README.md",
+    "formal/lean/HodgeComputer/Constructions/CechDeRham/RegularImmersionClass.lean",
+    "formal/lean/HodgeComputer/Constructions/CechDeRham/ResidueTraceBinding.lean"
+  ],
+  "libraryModules": [
+    "HodgeComputer.Constructions.CechDeRham.CartierPolynomial",
+    "HodgeComputer.Constructions.CechDeRham.CechHodge",
+    "HodgeComputer.Constructions.CechDeRham.FiniteTraceResidue",
+    "HodgeComputer.Constructions.CechDeRham.CartierEtale",
+    "HodgeComputer.Constructions.CechDeRham.CurveTrace",
+    "HodgeComputer.Constructions.CechDeRham.RegularImmersionClass",
+    "HodgeComputer.Constructions.CechDeRham.CechCartier",
+    "HodgeComputer.Constructions.CechDeRham.ProjectiveResidue",
+    "HodgeComputer.Constructions.CechDeRham.CartierTrace",
+    "HodgeComputer.Constructions.CechDeRham.ResidueTraceBinding"
+  ],
+  "leanVersion": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "kernelReplay": true,
+  "axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "witnessChecked": false,
+  "theorem": "Submission.certificate",
+  "sandbox": "docker-no-network",
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "result": "lean-checked-awaiting-owner"
+}

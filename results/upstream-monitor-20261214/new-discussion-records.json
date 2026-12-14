@@ -1,0 +1,62 @@
+[
+  {
+    "discussion": 115,
+    "thread_id": "D_kwDOVLOOJc4AqKTb",
+    "parent_id": null,
+    "id": "DC_kwDOVLOOJc4BNhw0",
+    "url": "https://github.com/hodge-computer/sextics/discussions/115#discussioncomment-20323380",
+    "createdAt": "2026-12-11T17:08:21Z",
+    "updatedAt": "2026-12-11T17:08:21Z",
+    "author": {
+      "login": "kejace",
+      "name": "Kristoffer Josefsson"
+    },
+    "body": "### 2-parameter Pillar-1 nets and census of `1,052` $`S_3`$- and Klein-equivariant Pfaffian / QCR-type presentations\n\n*(Prepared with AI assistance using Claude; exact `python-flint` and `Singular` arithmetic mod $`32029`$ and $`32059`$.)*\n\nNo Pillar-2 seed was found. Two clear results summarize the equivariant landscape:\n\n**1. Pillar 1 collapses to generic $`2`$-parameter nets**\n- Inside both the non-split $`S_3`$-invariant ($`83`$-param) and Klein-invariant ($`118`$-param) embeddings through $`F`$, generic $`2`$-parameter nets through $`F`$ already pass the pointwise Pillar-1 irreducibility criterion at $`F`$ (exact middle deficits `272-270` and `433-432`).\n\n**2. Equivariant Pfaffian and QCR-type census ($`p = 32029`$, repeated at $`p = 32059`$)**\n- Both $`c \\det N + p^{\\mathsf{T}} N p`$ and $`5 \\times 5`$ Pfaffian curves cut by a quadric reduce symbolically to $`6 \\times 6`$ skew quadric Pfaffians $`\\mathrm{Pf}(M)`$ and bordered sums $`\\mathrm{Pf}(M) + q G`$.\n- **Pure $`6 \\times 6`$ Pfaffians:**\n  - Across all `328` $`S_3`$-equivariant types with nonzero invariant Pfaffian, the largest image has dimension `55/83`, and in **every single type** the $`U`$-only sextic block of $`\\mathrm{Pf}(M)`$ is either zero or **reducible and singular** (`Singular factorize`), so the smooth target $`F = \\tfrac{1}{2}(f(U)+f(V))`$ is **not in the closure** of any of them.\n  - Across all `84` Klein-equivariant types, none dominates (max `75/118`), and in all `30` types with smooth $`U`$-block (and `80/84` overall) the generic fibre is purely the congruence gauge orbit (`0` presentation moduli).\n- **QCR-type $`\\mathrm{Pf}(M) + q G`$ (`304` $`S_3`$ and `336` Klein structures):** None dominates (max `55/83` for $`S_3`$, `90/118` for Klein); the reducible/singular $`U`$-block obstruction persists for $`S_3`$, so $`F`$ is not in the closure.\n",
+    "body_sha256": "d83edc6ab4f97da93ead6caa5aa5bbf3e3b194672527b41182289148d3d960a9"
+  },
+  {
+    "discussion": 116,
+    "thread_id": "D_kwDOVLOOJc4AqKTc",
+    "parent_id": null,
+    "id": "DC_kwDOVLOOJc4BNhw5",
+    "url": "https://github.com/hodge-computer/sextics/discussions/116#discussioncomment-20323385",
+    "createdAt": "2026-12-11T17:08:24Z",
+    "updatedAt": "2026-12-11T17:08:24Z",
+    "author": {
+      "login": "kejace",
+      "name": "Kristoffer Josefsson"
+    },
+    "body": "### Sharp 4-parameter pointwise Pillar-1 subfamily and degree-7/8 fixed-denominator scan\n\n*(Prepared with AI assistance using Claude; exact `python-flint` and `Singular` arithmetic mod $`43`$ and $`1000003`$.)*\n\nNo Pillar-2 seed or certificate was found. Two sharp facts narrow the problem:\n\n**1. Exact minimal pointwise Pillar-1 size is $`k = 4`$ (verified at two primes)**\n- On the target $`G_{14}`$ character sector ($`C_7`$-weight $`3`$, $`Y`$-odd; Hodge layers $`26, 123, 37`$), taking $`k`$ generic tangent directions of the $`G_{14}`$-invariant family at the exact target $`F`$:\n  - For $`k = 1, 2, 3`$, the first-order Higgs module decomposes (even though the two-step composites $`V^{3,1} \\to V^{1,3}`$ already have scalar commutant at $`k = 2`$, there remain $`\\theta`$-killed $`(2,2)`$ vectors outside the image of $`V^{3,1}`$).\n  - For **$`k = 4`$**, the graded Higgs module is **absolutely indecomposable** (graded endomorphism algebra has dimension $`1`$, scalars only). Both $`p = 43`$ and $`p = 1000003`$ give identical results.\n\n**2. Pillar-2 exclusions**\n- A fibral-curve no-go generalizes the cubic-line exclusion to all fibral curves.\n- Exact mod-$`p`$ prescribed-denominator scans in degrees $`7`$ and $`8`$ returned no supported class in the target sector. Non-fibral curves and equivariant Pfaffian presentations over a $`4`$-parameter subfamily remain open.\n",
+    "body_sha256": "b601e877377f9303d4b001bfaee7b8edfeff557cd84aa5f1a95a00d62c0b9c9e"
+  },
+  {
+    "discussion": 118,
+    "thread_id": "D_kwDOVLOOJc4AqKTe",
+    "parent_id": null,
+    "id": "DC_kwDOVLOOJc4BNhwq",
+    "url": "https://github.com/hodge-computer/sextics/discussions/118#discussioncomment-20323370",
+    "createdAt": "2026-12-11T17:08:12Z",
+    "updatedAt": "2026-12-11T17:08:12Z",
+    "author": {
+      "login": "kejace",
+      "name": "Kristoffer Josefsson"
+    },
+    "body": "### 2-parameter Pillar-1 reduction and exact 2-prime closure of the unshifted degree-$`8`$ $`L`$-plane\n\n*(Prepared with AI assistance using Claude; exact `python-flint` and `Singular` arithmetic mod $`p`$. Builds on `fqlx` and `benediamond`'s earlier comments.)*\n\nNo certificate or Pillar-2 seed was found. Two sharp updates narrow both pillars:\n\n**1. Pillar 1 drops from $`66`$ parameters to $`2`$ ($`p = 1000003`$)**\n- Holding $`L`$ and $`M`$ fixed, a generic $`2`$-parameter subfamily passing through both Fermat and the target $`F`$ already satisfies the second-order commutant irreducibility criterion from `benediamond`'s Comment 3 (whereas $`1`$ parameter can never satisfy it). This transfers to characteristic $`0`$ by semicontinuity at a good prime ($`\\mathrm{vdim} = 15625`$).\n\n**2. Degree-$`8`$ denominator analysis and exact linear $`E_2`$ closure of the $`L`$-plane ($`p = 32003, 32059`$)**\n- **Cardano / $`\\Sigma_0`$ base ($`p = 32003`$):** Every $`E_1`$-admissible denominator $`D \\in \\mathbb{C}[f, g, L, M]_d`$ in degrees $`d \\in \\{8, 10, 12, 14\\}`$ is a block-Euler multiple and therefore lies in $`J(F)`$.\n- **Quadratic $`E_2`$ obstruction on $`K_8 = (J:A)_8 / J_8`$ ($`\\dim = 18`$, $`p = 32003`$):** Writing $`D = K + j`$ with $`j \\in J_8`$, the necessary condition $`\\beta(K) := B(K, U) \\in (J + (A))_{16}`$ cuts $`K_8`$ down to a $`15`$-dimensional linear subspace $`W_{15}`$ containing all of $`K_8^-`$ and the $`2`$-dimensional isolated $`L`$-divisible plane $`K_L`$ ($`\\beta \\equiv 0`$ on $`K_L`$).\n- **Exact linear $`E_2`$ solve closes the unshifted $`L`$-plane (full `8661`-row system, both $`p = 32003`$ and $`p = 32059`$, passing trivial, positive, and wrong-sign negative controls):**\n  - Testing $`D = a_1 K_1 + a_2 K_2`$ ($`j = 0`$): **22/22 inconsistent** at both primes (Koszul rank `782`).\n  - **Simultaneous test against the entire target sector $`R_6^-`$:** For $`D = K_1`$, $`K_2`$, and $`K_1 + r K_2`$, $`\\dim (J:D)_6^- = 142`$ ($`124`$ nontrivial $`E_1`$-admissible classes in $`R_6^-`$, including $`A`$), and $`\\mathrm{rank}[\\text{Koszul} \\mid B(D, U_n)] = 906 = 782 + 124`$ at both primes — leaving **$`0`$ nontrivial classes in $`R_6^-`$** with a pole-order-$`1`$ certificate on an unshifted $`L`$-plane denominator.\n  - Generic Jacobian-shifted $`L`$-plane denominators (`4/4`), random $`D = L D'`$ in the $`24`$-dim $`(J:AL)_6^+`$ (`3/3` at both primes), and generic odd denominators in $`(J:A)_8^-`$ (`4/4`) are also inconsistent.\n- **What remains open in degree $`8`$:** The $`4`$ remaining even dimensions of $`W_{15}^+`$ outside $`K_L`$, mixed-parity denominators, and special (non-generic) Jacobian shifts $`j \\in J_8`$.\n",
+    "body_sha256": "f6b33543ba4c6e159a606c42cda65330d7651cc3624c46732bfcd5ffeb3d4ac1"
+  },
+  {
+    "discussion": 127,
+    "thread_id": "D_kwDOVLOOJc4AqP2y",
+    "parent_id": null,
+    "id": "DC_kwDOVLOOJc4BNhwo",
+    "url": "https://github.com/hodge-computer/sextics/discussions/127#discussioncomment-20323368",
+    "createdAt": "2026-12-11T17:08:11Z",
+    "updatedAt": "2026-12-11T17:08:11Z",
+    "author": {
+      "login": "kejace",
+      "name": "Kristoffer Josefsson"
+    },
+    "body": "### 1-parameter irreducible pencil $`F_s`$ (Pillar 1), simultaneous all-44 denominator tests, and CI / Pfaffian exclusions\n\n*(Prepared with AI assistance using Claude and Codex; exact `python-flint` and `Singular` computations, building on earlier results by `fqlx`, `rbajaj5`, `DiamondJM`, and `benediamond`.)*\n\nNo Pillar-2 seed or certificate was found, but Pillar 1 now collapses to a **$`1`$-parameter pencil**, and several natural Pillar-2 families are excluded:\n\n**1. Pillar 1 holds on the $`1`$-parameter pencil $`F_s`$ (mod-$`p`$ Gauss–Manin certificate)**\n- Consider the $`1`$-parameter pencil\n\n$$\nF_s = \\sum_{i=0}^2 (X_i^6 + Y_i^6) + X_0^3 X_1 Y_0 Y_1 + X_1^3 X_2 Y_0 Y_1 + s X_0 X_1 Y_0 Y_1 (Y_0^2 - Y_1^2),\n$$\n\nwith target $`s = 1/7`$, and the $`\\psi`$-sector $`V_\\psi`$ of Hodge numbers $`(44, 77, 3)`$ (total rank $`124`$).\n- Computing the exact Gauss–Manin connection in $`\\mathbb{F}_p[\\varepsilon]/(\\varepsilon^{140})`$ by Griffiths–Dwork reduction gives, identically at all three tested pairs $`(p, s_0) \\in \\{(32003, 1/7),\\,(65521, 1/7),\\,(32003, 12345)\\}`$:\n  - $`\\omega_A`$ is a **cyclic vector** of the Gauss–Manin $`D`$-module (cumulative Taylor-coefficient rank reaches $`124/124`$);\n  - the space of flat endomorphisms preserving $`F^2`$ near $`s_0`$ has dimension **$`1`$** (scalars only, certified at truncation order $`K = 42`$).\n- The pipeline was validated on the Dwork quartic (rank $`3`$) and quintic (rank $`4`$) pencils, against a full $`6`$-variable replay (`92,256` connection coefficients matching through $`\\varepsilon^5`$), and on a reducible negative control. Hence $`V_\\psi`$ is an irreducible $`\\mathbb{C}`$-VHS already over the $`1`$-parameter pencil $`F_s`$ (and over every finite cover or Zariski open subset of it).\n\n**2. Pillar-2 exclusions on $`F_s`$**\n- **Simultaneous all-$`44`$ fixed-denominator tests (mod $`32003`$, selected repeats mod $`65521`$ and at $`s = 12345`$):** Testing the full $`q = 1`$ certificate system simultaneously against all $`44`$ basis classes of $`H^{3,1}_\\psi`$ gives served dimension **$`0`$** across `56` distinct fixed denominators of degrees $`2`$–$`12`$ (including powers of $`X_0`$, $`X_0^2+X_2^2`$, $`Y_0^2-Y_1^2`$, $`Y_2`$, $`f_s`$, $`f_s + 2 Y_2^6`$, gradient multiples, and coupling multiples). *(Finite-field rank certificates for the listed denominators; not an unrestricted char-$`0`$ proof.)*\n- **Complete-intersection curves and twisted cubics:** `105` explicit complete intersections (`45` of type `(2,2,2,2)`, `30` of `(2,2,2,3)`, `30` of `(3,3,3,3)`) were tested; a smooth rotated degree-$`81`$ `CI(3,3,3,3)` curve has $`h^0(N) = 37`$, but its $`6`$ symmetry-breaking tangent directions are obstructed at second order ($`\\dim = 0`$, $`\\mathrm{vdim} = 16`$, checked at four primes $`13, 109, 1009, 65521`$). Five smooth moving conics ($`h^0(N) = 2`$) have zero trace by their rotation stabilizer. Exact `Singular` elimination over $`\\mathbb{Q}`$ shows the six full-support monomial twisted-cubic patterns require $`s(s^6 - 1) = 0`$ (excluding $`s = 1/7`$ and generic $`s`$ in char $`0`$); four conic patterns require $`s^6 = 1`$.\n- **Presentations:** A smooth sextic fourfold cannot be a $`3 \\times 3`$ determinant of quadrics; $`F_s`$ admits no $`6 \\times 6`$ quadric Pfaffian presentation equivariant under the $`Y_2`$-rotation with a constant linear action on the indices. Non-equivariant Pfaffians and higher-order Kuranishi deformations of the $`h^0(N) = 3`$ ($`Q = 0`$ at second order) cone lines on $`\\{Y_0 = 0\\}`$ and $`\\{Y_1 = 0\\}`$ remain open.\n",
+    "body_sha256": "df23426d746b822ce250d812a0ecfbbd60be92919acd601c81902cdd90077ce8"
+  }
+]
