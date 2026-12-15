@@ -55,3 +55,9 @@ Monitoring recovered after a December 9 host timeout and a December 11 local-pro
 Our executed work was bounded collection, source and hash comparison, receipt inspection and notebook consistency checks. No mathematics, supplied-code, Lean, protected-verifier or upstream-build replay occurred. Prompt 3 remains complete; alternative conic-pencil and flex-cover drafts were not expanded into proof verification. This is ordinary status maintenance, so no new research visualization is required.
 
 The tally remains **30 discussion contributions, one closed maintenance PR, zero accepted authored solves**. No upstream action occurred. Any separately authorized future upstream action still requires the prior pushed-ledger audit. [Structured review and source pins](../results/upstream-monitor-20261214/review.json).
+
+## Status correction and policy update — 15 December 2026
+
+The #127 post was edited after the snapshot above: selected cone-line deformations previously left open are now reported obstructed at higher order. This is an author-reported closure of that route, not an exclusion of all support curves or degree-seven certificates. New #115 material and #116/#118 edits also retain bounded scopes. Existing attribution, including rbajaj5’s prior credit, is unchanged.
+
+Cycle-q2 has since gained published acceptance, credited to fqlx, bringing the catalogue to 70 of 83. Current CI policy supersedes the earlier 224-GiB/eight-checker/r7i.8xlarge snapshot with 118 GiB, twelve checker workers and r7i.4xlarge; four compile workers, 16 CPUs and the ten-hour budget remain. [Updated evidence, correction and limits](upstream-monitor-20261215-cycle-q2-acceptance.md).

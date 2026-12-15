@@ -151,3 +151,7 @@ and [policy/source review](../results/upstream-monitor-20261111/policy-review.js
 Earlier ledger text and receipts remain history. Ordinary maintenance needs
 no research visualization. Contribution tally remains **30 discussion
 contributions, one closed maintenance PR, zero accepted authored solves**.
+
+## Acceptance update — 15 December 2026
+
+The no-accepted-submission status above is historical. Upstream accepted fqlx’s cycle-q2 PR 245 on December 14 at 19:54:15 UTC. The source-bound protected receipt records kernel replay for the complex q=2 certificate-existence statement, without an exported polynomial witness. The earlier book assertion and this later accepted formal submission retain their separate scope. [Acceptance, attribution and receipt](upstream-monitor-20261215-cycle-q2-acceptance.md).
