@@ -1,0 +1,1538 @@
+{
+  "schema_version": 1,
+  "reviewed_at_utc": "2026-12-18T16:14:14.164251+00:00",
+  "repository": "hodge-computer/sextics",
+  "base_commit": "d688a22f0c0922b9a7d7818709724c6109073df9",
+  "head_commit": "6d1dcf48cae0e53cc3a2176ea25027d34bfb8769",
+  "scope": "Bounded read-only tree, documentation, policy, selected maintenance PR and existing public CI metadata review. No mathematical verification, supplied-code/test execution, Lean replay, protected-verifier run, notebook edits or upstream writes.",
+  "tree": {
+    "base_entries": 2650,
+    "head_entries": 2776,
+    "complete": true,
+    "changed_blob_paths": 320,
+    "counts": {
+      "added": 148,
+      "removed": 25,
+      "modified": 147
+    },
+    "full_path_comparison": "full-tree-changes.json",
+    "base_tree": "../context-20261215T232203Z/tree.json",
+    "head_tree": "tree.json"
+  },
+  "executed_checks": {
+    "saved_text_blob_hash_checks": 52,
+    "scope": "Bounded API retrieval and metadata/text/record/hash comparisons only.",
+    "pr318_prior_target_record_and_witness_identities": 205,
+    "pr318_application_count": 41
+  },
+  "current_policy_baseline": {
+    "policy": {
+      "schemaVersion": 1,
+      "mode": "live",
+      "repository": "hodge-computer/sextics",
+      "maxFiles": 996,
+      "timeoutSeconds": 36000,
+      "memoryMb": 120832,
+      "maxCpus": 16,
+      "compileWorkers": 4,
+      "checkerWorkers": 12,
+      "largeRunner": "aws-r7i-4xlarge",
+      "largeRunnerInstances": [
+        "quadric-contact-residual",
+        "cycle-q2"
+      ]
+    },
+    "policy_unchanged": true,
+    "source_pins": [
+      {
+        "path": ".github/solve-policy.json",
+        "blob_sha": "717e405b641fddca56db8f4f3e932d139019565d",
+        "source_url": "https://github.com/hodge-computer/sextics/blob/6d1dcf48cae0e53cc3a2176ea25027d34bfb8769/.github/solve-policy.json"
+      },
+      {
+        "path": ".github/workflows/solve-proposal.yml",
+        "blob_sha": "bbaade7016fb73e46b33458fb95b21ad65eadb75",
+        "source_url": "https://github.com/hodge-computer/sextics/blob/6d1dcf48cae0e53cc3a2176ea25027d34bfb8769/.github/workflows/solve-proposal.yml"
+      },
+      {
+        "path": ".github/workflows/repository-build.yml",
+        "blob_sha": "bb8b9cdca9c49f28b812f7eb25e8d8b47d2afeae",
+        "source_url": "https://github.com/hodge-computer/sextics/blob/6d1dcf48cae0e53cc3a2176ea25027d34bfb8769/.github/workflows/repository-build.yml"
+      },
+      {
+        "path": ".github/workflows/large-recheck.yml",
+        "blob_sha": "3bc7751a80302d3c8279edae0c4957b369f49645",
+        "source_url": "https://github.com/hodge-computer/sextics/blob/6d1dcf48cae0e53cc3a2176ea25027d34bfb8769/.github/workflows/large-recheck.yml"
+      },
+      {
+        "path": "scripts/proposals/sandbox.py",
+        "blob_sha": "d9bb29e5e23bd285703039338e16eda6f9d12f1e",
+        "source_url": "https://github.com/hodge-computer/sextics/blob/6d1dcf48cae0e53cc3a2176ea25027d34bfb8769/scripts/proposals/sandbox.py"
+      },
+      {
+        "path": "scripts/check-library.py",
+        "blob_sha": "1a953ae5c7dde2801be1c28a9e93e64e46c0270a",
+        "source_url": "https://github.com/hodge-computer/sextics/blob/6d1dcf48cae0e53cc3a2176ea25027d34bfb8769/scripts/check-library.py"
+      },
+      {
+        "path": ".github/scripts/ec2-runner.py",
+        "blob_sha": "a34e348b4a242930a57c58677b8d94ec1591f8e2",
+        "source_url": "https://github.com/hodge-computer/sextics/blob/6d1dcf48cae0e53cc3a2176ea25027d34bfb8769/.github/scripts/ec2-runner.py"
+      },
+      {
+        "path": "AGENTS.md",
+        "blob_sha": "95429a4144655e3832313d1df423f26f0f09267f",
+        "source_url": "https://github.com/hodge-computer/sextics/blob/6d1dcf48cae0e53cc3a2176ea25027d34bfb8769/AGENTS.md"
+      },
+      {
+        "path": "CONTRIBUTING.md",
+        "blob_sha": "9964c000a2f48bc3431ca51bc3dc4335dade6db7",
+        "source_url": "https://github.com/hodge-computer/sextics/blob/6d1dcf48cae0e53cc3a2176ea25027d34bfb8769/CONTRIBUTING.md"
+      },
+      {
+        "path": "MAINTAINING.md",
+        "blob_sha": "172581b64ac8fd223140d1703c5433521e7a31b0",
+        "source_url": "https://github.com/hodge-computer/sextics/blob/6d1dcf48cae0e53cc3a2176ea25027d34bfb8769/MAINTAINING.md"
+      },
+      {
+        "path": "formal/README.md",
+        "blob_sha": "2672e70017675582e2619646cee8a024b681a5f5",
+        "source_url": "https://github.com/hodge-computer/sextics/blob/6d1dcf48cae0e53cc3a2176ea25027d34bfb8769/formal/README.md"
+      },
+      {
+        "path": "formal/LEAN_GUIDELINES.md",
+        "blob_sha": "8fc4ae6fa4d9f7081144aca4d074dca4cfda6177",
+        "source_url": "https://github.com/hodge-computer/sextics/blob/6d1dcf48cae0e53cc3a2176ea25027d34bfb8769/formal/LEAN_GUIDELINES.md"
+      },
+      {
+        "path": "infra/aws/README.md",
+        "blob_sha": "3af05f5112bf369c677a243b24fdf308f8c1b030",
+        "source_url": "https://github.com/hodge-computer/sextics/blob/6d1dcf48cae0e53cc3a2176ea25027d34bfb8769/infra/aws/README.md"
+      }
+    ],
+    "limits": "118 GiB (120832 MiB), 36000 seconds, 16 CPU cap, 4 compile workers, 12 checker workers, 996 files; host clamping and serial behavior on <=20 GiB hosts remain.",
+    "routing": "The same named large instances (quadric-contact-residual, cycle-q2) use ephemeral AWS r7i.4xlarge; standard jobs use ubuntu-24.04. Separate large-runner launch and large-runner-cleanup cleanup environments are source declarations; their live protection/IAM settings were not inspected.",
+    "changed_behavior": [
+      "Native ubuntu:24.04 image is exported/restored through GitHub Actions cache at /tmp/sandbox-ubuntu-24.04.tar with key sandbox-docker-image-v1-${runner.os}-ubuntu-24.04.",
+      "Sandbox checks whether the native image is present before pulling it. Repository build supplies the cached image to application jobs; solve-proposal and large-recheck also load or export it.",
+      "PR320 briefly introduced round-robin solve batches; PR324 reverted batching. Current scripts/check-library.py is blob-identical to the previous pinned baseline: one independent Lean / <instance> job per affected solve plus shared-library replay.",
+      "Repository build pull_request types now explicitly include ready_for_review."
+    ],
+    "unchanged_pins": [
+      "AGENTS.md",
+      ".github/solve-policy.json",
+      "scripts/check-library.py",
+      ".github/scripts/ec2-runner.py",
+      "formal/LEAN_GUIDELINES.md"
+    ],
+    "guidance_change": "CONTRIBUTING now requires monospace instance identifiers and one physical line per prose paragraph/list item across repository Markdown; its example link changes Explicit.lean to Explicit/Basic.lean. These upstream document rules do not authorize posting during this monitor.",
+    "stale_guidance": [
+      {
+        "source": {
+          "path": "CONTRIBUTING.md",
+          "blob_sha": "9964c000a2f48bc3431ca51bc3dc4335dade6db7",
+          "source_url": "https://github.com/hodge-computer/sextics/blob/6d1dcf48cae0e53cc3a2176ea25027d34bfb8769/CONTRIBUTING.md"
+        },
+        "lines": [
+          129,
+          133
+        ],
+        "claim": "Still says 5.5-hour, 56 GiB, two worker threads, all solve PRs on a 64GB hosted runner, and serial CI budget; stale against operative policy."
+      },
+      {
+        "source": {
+          "path": "formal/LEAN_GUIDELINES.md",
+          "blob_sha": "8fc4ae6fa4d9f7081144aca4d074dca4cfda6177",
+          "source_url": "https://github.com/hodge-computer/sextics/blob/6d1dcf48cae0e53cc3a2176ea25027d34bfb8769/formal/LEAN_GUIDELINES.md"
+        },
+        "lines": [
+          5,
+          25,
+          72
+        ],
+        "claim": "Unchanged serial 5.5-hour/19800-second claims remain stale."
+      }
+    ],
+    "format_only_pins": [
+      {
+        "path": "MAINTAINING.md",
+        "blob_sha": "172581b64ac8fd223140d1703c5433521e7a31b0",
+        "source_url": "https://github.com/hodge-computer/sextics/blob/6d1dcf48cae0e53cc3a2176ea25027d34bfb8769/MAINTAINING.md"
+      },
+      {
+        "path": "data/README.md",
+        "blob_sha": "19ec0a2a8b055755697d840ddfecc562c56ec414",
+        "source_url": "https://github.com/hodge-computer/sextics/blob/6d1dcf48cae0e53cc3a2176ea25027d34bfb8769/data/README.md"
+      },
+      {
+        "path": "infra/aws/README.md",
+        "blob_sha": "3af05f5112bf369c677a243b24fdf308f8c1b030",
+        "source_url": "https://github.com/hodge-computer/sextics/blob/6d1dcf48cae0e53cc3a2176ea25027d34bfb8769/infra/aws/README.md"
+      },
+      {
+        "path": "docs/02-explicit-constructions.md",
+        "blob_sha": "45df28ea66b28351b90264cd9b919f516fb6211b",
+        "source_url": "https://github.com/hodge-computer/sextics/blob/6d1dcf48cae0e53cc3a2176ea25027d34bfb8769/docs/02-explicit-constructions.md"
+      },
+      {
+        "path": "docs/02a-binary-blocks.md",
+        "blob_sha": "3421e24c077289ee925b0781d1faf4c6978edd9e",
+        "source_url": "https://github.com/hodge-computer/sextics/blob/6d1dcf48cae0e53cc3a2176ea25027d34bfb8769/docs/02a-binary-blocks.md"
+      }
+    ]
+  },
+  "maintenance": {
+    "pr314": {
+      "number": 314,
+      "url": "https://github.com/hodge-computer/sextics/pull/314",
+      "author": "benediamond",
+      "submitted_head": "8f61aa3dcfe8157f7c7fd2de70958374daeabbca",
+      "merged_at": "2026-12-16T19:11:35Z",
+      "merge_commit": "fbf3b6280452539c2b29610e60ad841ea5badafb",
+      "title": "Prune repetitive finite-certificate-check boilerplate from legacy solution explanations",
+      "scope": "Documentation cleanup of 41 legacy displayed-witness explanations; removes repetitive finite-certificate-check boilerplate and repairs direct witness/Solution links. PR file list is exactly 41 Markdown files and has no protected record, witness or Lean change.",
+      "author_reported_checks": "Content/record build, 167 rendered-page links and KaTeX/editorial checks; not executed by this monitor.",
+      "credit": "Original constructions and solve credits remain."
+    },
+    "pr316": {
+      "number": 316,
+      "url": "https://github.com/hodge-computer/sextics/pull/316",
+      "author": "benediamond",
+      "submitted_head": "7ab736cde0502195e68d2865770c70497a3816c3",
+      "merged_at": "2026-12-16T20:19:46Z",
+      "merge_commit": "3b56fc5eac737f14390fda7bea350d75489e0b03",
+      "title": "Remove unsolicited strict-rational extras from klein-conjugate-invariant and prune unused StrictCertificate library",
+      "scope": "Removes optional downstream Submission.strict_rational and Submission.even_denominator section/import, and the now-unused 15 Lean modules plus README under StrictCertificate. PR description reports protected Submission.certificate unchanged; PR file list contains no instance/proof/acceptance/provenance/witness record changes.",
+      "interpretation": "Current protected acceptance supports its exact HasCertificate statement. Do not carry optional strict-rational/even-denominator extras into the current formal claim; removal does not revoke the accepted protected result or refute the general mathematical strictification theorem.",
+      "author_reported_checks": "Style, content and records; no remaining StrictCertificate references.",
+      "observed_ci": "Lean / klein-conjugate-invariant success; protected proposal verification skipped.",
+      "ci_url": "https://github.com/hodge-computer/sextics/actions/runs/49892718853/job/153761791756"
+    },
+    "pr318": {
+      "number": 318,
+      "url": "https://github.com/hodge-computer/sextics/pull/318",
+      "author": "kejace",
+      "submitted_head": "e9748e5149012dbaa799f20987944b4d353bc96a",
+      "merged_at": "2026-12-17T01:30:21Z",
+      "merge_commit": "90dfe98cf0aabf0ac8812afbda3137257e355a99",
+      "title": "Optional maintenance — share Lean checks for 41 displayed witnesses and simplify m3-coupled tangency",
+      "scope": "kejace optional maintenance shares Verify.of_sextic_evaluation across 41 already accepted displayed witnesses and simplifies m3-coupled tangency exposition. Source-size reduction is not a measured speedup. Independent rank experiment/script/per-case notes were excluded after maintainer review.",
+      "credit": "No new solve or credit requested; the original 41 constructions retain benediamond credit. Prepared with OpenAI Codex.",
+      "maintainer_review": "https://github.com/hodge-computer/sextics/pull/318#issuecomment-7785638715",
+      "author_reported_checks": "Local Docker replay of all 41 applications, shared module, theorem audit, byte-identity and diff checks.",
+      "observed_ci": "At final head e9748e5149012dbaa799f20987944b4d353bc96a, seven application batches (six groups of6, one group of5) and shared-library job succeeded. Earlier Docker Hub pre-Lean failures described in the PR body belong to head0cb7ba1/run49903732065, not final-head failure.",
+      "ci_url": "https://github.com/hodge-computer/sextics/actions/runs/49948995725",
+      "protected_identity_scope": "All41 applications retain identical instance, acceptance, proof, provenance and witness blobs against the previous pinned main baseline (205 identity checks)."
+    },
+    "pr322": {
+      "number": 322,
+      "url": "https://github.com/hodge-computer/sextics/pull/322",
+      "author": "benediamond",
+      "submitted_head": "beb9fba841d332d68f0fc3460bb748fc2c8853ff",
+      "merged_at": "2026-12-17T00:07:41Z",
+      "merge_commit": "dd1b44131ed9d24ca7fbc57efa5a359f15c98bd2",
+      "title": "Migrate four-plus-two-residual Pillar 2 to six-factor Koszul matrix factorizations",
+      "scope": "Four-plus-two residual Pillar2 is replaced by six-factor Koszul matrix-factorization/non-exactness and cubic-cover projection machinery; introduces six shared KoszulTrace modules. Pillar1/two-prime architecture and protected records remain. The shared CechDeRham library remains used by cycle-q2 and quadric-contact-residual.",
+      "author_reported_checks": "Six shared modules replayed in121seconds and18 application modules compiled/replayed/audited in410seconds; style/content/KaTeX checks. Source reduction and timings are author reports, not our measurements.",
+      "observed_ci": "Lean / four-plus-two-residual and shared-library checks succeeded; protected proposal verification skipped.",
+      "ci_url": "https://github.com/hodge-computer/sextics/actions/runs/49936211480/job/153914820699",
+      "attribution": "Current solution credits fqlx for two-prime p-curvature and matrix-factorization/syzygy non-exactness engines, adapted by benediamond, and retains geometric/literature references. CechDeRham differential-trace attribution to benediamond is preserved with direct shared-module links."
+    },
+    "pr320": {
+      "number": 320,
+      "url": "https://github.com/hodge-computer/sextics/pull/320",
+      "author": "benediamond",
+      "submitted_head": "d99aef2a9492fabc5a77c7059f58aab1244da111",
+      "merged_at": "2026-12-17T01:14:24Z",
+      "merge_commit": "0217c02cd3ae24f7ff52156109a214a212f340a9",
+      "title": "Cache native ubuntu:24.04 sandbox image once and batch CI solve checks",
+      "status": "Image caching survives; solve batching and batching speed/resource claims are superseded by PR324."
+    },
+    "pr324": {
+      "number": 324,
+      "url": "https://github.com/hodge-computer/sextics/pull/324",
+      "author": "benediamond",
+      "submitted_head": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+      "merged_at": "2026-12-17T05:06:04Z",
+      "merge_commit": "fe1def2c5b88234f4b4b130f1efac93f21338255",
+      "title": "Revert CI solve batching while keeping cached native ubuntu:24.04 image",
+      "status": "Restores per-instance jobs and retains image cache. Existing final-head checks show standard jobs successful but the separate large-recheck workflow cancelled; do not describe this as all protected/large checks passing.",
+      "author_reported_checks": "21 maintenance tests,4 publication tests,6 Discord tests,YAML parsing; not executed by us."
+    }
+  },
+  "documentation": {
+    "format_only_why": [
+      {
+        "path": "data/holdout-all-six/why.md",
+        "blob_sha": "b002ade621ec5442bd9ab768cedaa98954559d63",
+        "source_url": "https://github.com/hodge-computer/sextics/blob/6d1dcf48cae0e53cc3a2176ea25027d34bfb8769/data/holdout-all-six/why.md"
+      },
+      {
+        "path": "data/mixed-biweight/why.md",
+        "blob_sha": "fee0961e651bf7c526b496827f39aca09708fbb7",
+        "source_url": "https://github.com/hodge-computer/sextics/blob/6d1dcf48cae0e53cc3a2176ea25027d34bfb8769/data/mixed-biweight/why.md"
+      },
+      {
+        "path": "data/mixed-polar/why.md",
+        "blob_sha": "39d6e535940a7c06822330ee75172c1580a1797e",
+        "source_url": "https://github.com/hodge-computer/sextics/blob/6d1dcf48cae0e53cc3a2176ea25027d34bfb8769/data/mixed-polar/why.md"
+      }
+    ],
+    "formal_readme": {
+      "source": {
+        "path": "formal/README.md",
+        "blob_sha": "2672e70017675582e2619646cee8a024b681a5f5",
+        "source_url": "https://github.com/hodge-computer/sextics/blob/6d1dcf48cae0e53cc3a2176ea25027d34bfb8769/formal/README.md"
+      },
+      "change": "Adds DoubleOctic and KoszulTrace to reusable-construction map; retains explicit-hypothesis/completed-application/attribution requirements."
+    },
+    "book3b": {
+      "source": {
+        "path": "docs/03b-weighted-threefolds.md",
+        "blob_sha": "6652af3d9e7db1610bab2371d18f60a24c16f464",
+        "source_url": "https://github.com/hodge-computer/sextics/blob/6d1dcf48cae0e53cc3a2176ea25027d34bfb8769/docs/03b-weighted-threefolds.md"
+      },
+      "change": "New §3B.13 double-octic/dihedral/deck-descent exposition, scalar-square matrix factorizations, mod8 two-prime propagation, and six-factor Koszul/cubic-cover projection. These broader family/all-pole statements are upstream book exposition, not an expanded protected acceptance or our proof check."
+    },
+    "book5": {
+      "source": {
+        "path": "docs/05-computation.md",
+        "blob_sha": "2e1ad197b831cae721f4c4822294ae5b612f20d9",
+        "source_url": "https://github.com/hodge-computer/sextics/blob/6d1dcf48cae0e53cc3a2176ea25027d34bfb8769/docs/05-computation.md"
+      },
+      "change": "Adds conditional Hessian obstruction for q1 low-degree denominators in the Jacobian ideal, using multiplication-injectivity hypotheses before a quadratic obstruction. No computation or completed Prompt3 rerun was performed by us. General strictification prose remains despite removal of unused optional StrictCertificate code."
+    },
+    "off_paired_history": [
+      {
+        "number": 323,
+        "url": "https://github.com/hodge-computer/sextics/pull/323",
+        "author": "benediamond",
+        "submitted_head": "f4ead55fa719cd6cedf44e0c636b3e04a7506f90",
+        "merged_at": "2026-12-17T01:15:30Z",
+        "merge_commit": "13974db66f340478fe4c864c9fa42a272a30e9c4",
+        "title": "Document Weierstrass singular-pencil support (§3D.9) and mark off-paired existence known",
+        "change": "Introduces §3D.9 Weierstrass singular-pencil support exposition credited to fqlx and existenceKnown badge. Author reports algebraic/Hodge/SymPy/mod10009 checks; none run by us."
+      },
+      {
+        "number": 327,
+        "url": "https://github.com/hodge-computer/sextics/pull/327",
+        "author": "benediamond",
+        "submitted_head": "ffd967238c114c68f4be4ee6291a21cee7e49bdb",
+        "merged_at": "2026-12-17T05:17:05Z",
+        "merge_commit": "01e2d01b0cf5a2fba39c1446c5fc478a3decb18f",
+        "title": "Document formalized off-paired proof in TECHNIQUES.md and Chapter 3D",
+        "change": "Adds accepted application index and formal algebraic route, distinguishing it from geometric monodromy/Leray/projector exposition."
+      },
+      {
+        "number": 328,
+        "url": "https://github.com/hodge-computer/sextics/pull/328",
+        "author": "benediamond",
+        "submitted_head": "27b94be15ea959daf112635b02c65dad8f301966",
+        "merged_at": "2026-12-17T12:43:54Z",
+        "merge_commit": "6c69af059077fe2785a4e9fedf743266b974a634",
+        "title": "Keep Chapter 3D §3D.9 purely mathematical and timeless",
+        "change": "Removes fqlx attribution and instance-first narrative only from book §3D.9; moves general characteristic-zero twisted-divergence statement before the example. This editorial change is not removal/reassignment of solve credit."
+      }
+    ],
+    "off_paired_scope": {
+      "why_source": {
+        "path": "data/off-paired/why.md",
+        "blob_sha": "02e5c0c03566b0c0ad73d2b54a0b4847a83fd839",
+        "source_url": "https://github.com/hodge-computer/sextics/blob/6d1dcf48cae0e53cc3a2176ea25027d34bfb8769/data/off-paired/why.md"
+      },
+      "book_source": {
+        "path": "docs/03d-hodge-loci.md",
+        "blob_sha": "047e72ec17378071cbae67790546de8c71bb9361",
+        "source_url": "https://github.com/hodge-computer/sextics/blob/6d1dcf48cae0e53cc3a2176ea25027d34bfb8769/docs/03d-hodge-loci.md"
+      },
+      "solution_source": {
+        "path": "data/off-paired/solution.md",
+        "blob_sha": "485f267b87c521494753d06b306014243e507b8e",
+        "source_url": "https://github.com/hodge-computer/sextics/blob/6d1dcf48cae0e53cc3a2176ea25027d34bfb8769/data/off-paired/solution.md"
+      },
+      "book_claim": "Divisor support for all94 primitive G36-invariant dimensions, rational certificate existence for invariant numerators at every positive pole order.",
+      "formal_scope": "Current solution describes protected fixed q1 HasCertificate, no displayed witness or numerical denominator bound; quotient Q may be nonzero and no full invariant-cohomology claim is made by that target theorem. Parent handles acceptance/receipt audit.",
+      "stale_text": "Current why.md still says an explicit rational tuple and formal Lean proof remain open. The formal-proof portion is stale against acceptance; lack of expanded tuple remains distinct.",
+      "attribution": "Current why and solution retain fqlx attribution, OpenAI Codex and Lean Beam acknowledgment, and prior Diamond/kejace analysis.",
+      "permalinks": [
+        "https://github.com/hodge-computer/sextics/discussions/57#discussioncomment-19866074",
+        "https://github.com/hodge-computer/sextics/discussions/57#discussioncomment-20425578"
+      ],
+      "prior_constructions": "DoubleOctic from fqlx Klein solve; ResidueTransport from hodgepodgeconjecture cycle-three; ResidueCalculus from Hodge Computer contributors."
+    },
+    "klein_scope": {
+      "source": {
+        "path": "data/klein-conjugate-invariant/solution.md",
+        "blob_sha": "6f8e1af34383f58d9326b0cff98c664ccc988bcf",
+        "source_url": "https://github.com/hodge-computer/sextics/blob/6d1dcf48cae0e53cc3a2176ea25027d34bfb8769/data/klein-conjugate-invariant/solution.md"
+      },
+      "scope": "Protected pole-one certificate existence without expanded tuple; current source no longer exports optional strict-rational/even-denominator extras. Broader smooth-pencil/full-nine-dimensional-sector book claims are distinct.",
+      "attribution": "fqlx with OpenAI Codex assistance and Lean Beam; cycle-q2 by fqlx, four-plus-two by benediamond, earlier fqlx/kejace computations linked to discussion299.",
+      "permalink": "https://github.com/hodge-computer/sextics/discussions/299"
+    }
+  },
+  "ci_metadata": {
+    "316": {
+      "total_count": 12,
+      "complete_first_page": true,
+      "runs": [
+        {
+          "name": "publish",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "7ab736cde0502195e68d2865770c70497a3816c3",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49895500976/job/153767549025"
+        },
+        {
+          "name": "Lean / klein-conjugate-invariant",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "7ab736cde0502195e68d2865770c70497a3816c3",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49892718853/job/153761791756"
+        },
+        {
+          "name": "Build shared Lean library",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "7ab736cde0502195e68d2865770c70497a3816c3",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49892718853/job/153758505691"
+        },
+        {
+          "name": "Recheck affected large solves",
+          "status": "completed",
+          "conclusion": "skipped",
+          "head_sha": "7ab736cde0502195e68d2865770c70497a3816c3",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49892719076/job/153758294984"
+        },
+        {
+          "name": "Terminate large AWS runner",
+          "status": "completed",
+          "conclusion": "skipped",
+          "head_sha": "7ab736cde0502195e68d2865770c70497a3816c3",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49892719076/job/153758294222"
+        },
+        {
+          "name": "Provision large AWS runner",
+          "status": "completed",
+          "conclusion": "skipped",
+          "head_sha": "7ab736cde0502195e68d2865770c70497a3816c3",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49892719076/job/153758293152"
+        },
+        {
+          "name": "Terminate large AWS runner",
+          "status": "completed",
+          "conclusion": "skipped",
+          "head_sha": "7ab736cde0502195e68d2865770c70497a3816c3",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49892718993/job/153758032773"
+        },
+        {
+          "name": "Protected proposal verification",
+          "status": "completed",
+          "conclusion": "skipped",
+          "head_sha": "7ab736cde0502195e68d2865770c70497a3816c3",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49892718993/job/153758029656"
+        },
+        {
+          "name": "Provision large AWS runner",
+          "status": "completed",
+          "conclusion": "skipped",
+          "head_sha": "7ab736cde0502195e68d2865770c70497a3816c3",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49892718993/job/153758025443"
+        },
+        {
+          "name": "Identify affected large solves",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "7ab736cde0502195e68d2865770c70497a3816c3",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49892719076/job/153757706838"
+        },
+        {
+          "name": "build",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "7ab736cde0502195e68d2865770c70497a3816c3",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49892718853/job/153757706732"
+        },
+        {
+          "name": "Classify and validate proposal",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "7ab736cde0502195e68d2865770c70497a3816c3",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49892718993/job/153757706278"
+        }
+      ]
+    },
+    "318": {
+      "total_count": 19,
+      "complete_first_page": true,
+      "runs": [
+        {
+          "name": "publish",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "e9748e5149012dbaa799f20987944b4d353bc96a",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49951173178/job/153963192319"
+        },
+        {
+          "name": "Lean / batch 5/7 (6 solves)",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "e9748e5149012dbaa799f20987944b4d353bc96a",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49948995725/job/153957597319"
+        },
+        {
+          "name": "Lean / batch 1/7 (6 solves)",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "e9748e5149012dbaa799f20987944b4d353bc96a",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49948995725/job/153957597301"
+        },
+        {
+          "name": "Lean / batch 7/7 (5 solves)",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "e9748e5149012dbaa799f20987944b4d353bc96a",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49948995725/job/153957597253"
+        },
+        {
+          "name": "Lean / batch 6/7 (6 solves)",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "e9748e5149012dbaa799f20987944b4d353bc96a",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49948995725/job/153957597243"
+        },
+        {
+          "name": "Lean / shared library",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "e9748e5149012dbaa799f20987944b4d353bc96a",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49948995725/job/153957597235"
+        },
+        {
+          "name": "Lean / batch 2/7 (6 solves)",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "e9748e5149012dbaa799f20987944b4d353bc96a",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49948995725/job/153957597205"
+        },
+        {
+          "name": "Lean / batch 4/7 (6 solves)",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "e9748e5149012dbaa799f20987944b4d353bc96a",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49948995725/job/153957597194"
+        },
+        {
+          "name": "Lean / batch 3/7 (6 solves)",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "e9748e5149012dbaa799f20987944b4d353bc96a",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49948995725/job/153957597178"
+        },
+        {
+          "name": "Build shared Lean library",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "e9748e5149012dbaa799f20987944b4d353bc96a",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49948995725/job/153956426931"
+        },
+        {
+          "name": "Terminate large AWS runner",
+          "status": "completed",
+          "conclusion": "skipped",
+          "head_sha": "e9748e5149012dbaa799f20987944b4d353bc96a",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49948990931/job/153956219074"
+        },
+        {
+          "name": "Recheck affected large solves",
+          "status": "completed",
+          "conclusion": "skipped",
+          "head_sha": "e9748e5149012dbaa799f20987944b4d353bc96a",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49948990931/job/153956217908"
+        },
+        {
+          "name": "Provision large AWS runner",
+          "status": "completed",
+          "conclusion": "skipped",
+          "head_sha": "e9748e5149012dbaa799f20987944b4d353bc96a",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49948990931/job/153956217813"
+        },
+        {
+          "name": "Terminate large AWS runner",
+          "status": "completed",
+          "conclusion": "skipped",
+          "head_sha": "e9748e5149012dbaa799f20987944b4d353bc96a",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49948991056/job/153956001773"
+        },
+        {
+          "name": "Provision large AWS runner",
+          "status": "completed",
+          "conclusion": "skipped",
+          "head_sha": "e9748e5149012dbaa799f20987944b4d353bc96a",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49948991056/job/153955999683"
+        },
+        {
+          "name": "Protected proposal verification",
+          "status": "completed",
+          "conclusion": "skipped",
+          "head_sha": "e9748e5149012dbaa799f20987944b4d353bc96a",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49948991056/job/153955999672"
+        },
+        {
+          "name": "build",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "e9748e5149012dbaa799f20987944b4d353bc96a",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49948995725/job/153955815531"
+        },
+        {
+          "name": "Classify and validate proposal",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "e9748e5149012dbaa799f20987944b4d353bc96a",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49948991056/job/153955798900"
+        },
+        {
+          "name": "Identify affected large solves",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "e9748e5149012dbaa799f20987944b4d353bc96a",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49948990931/job/153955798213"
+        }
+      ]
+    },
+    "322": {
+      "total_count": 13,
+      "complete_first_page": true,
+      "runs": [
+        {
+          "name": "publish",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "beb9fba841d332d68f0fc3460bb748fc2c8853ff",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49938285161/job/153919361762"
+        },
+        {
+          "name": "Lean / four-plus-two-residual",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "beb9fba841d332d68f0fc3460bb748fc2c8853ff",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49936211480/job/153914820699"
+        },
+        {
+          "name": "Lean / shared library",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "beb9fba841d332d68f0fc3460bb748fc2c8853ff",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49936211480/job/153914820641"
+        },
+        {
+          "name": "Build shared Lean library",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "beb9fba841d332d68f0fc3460bb748fc2c8853ff",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49936211480/job/153912870670"
+        },
+        {
+          "name": "Terminate large AWS runner",
+          "status": "completed",
+          "conclusion": "skipped",
+          "head_sha": "beb9fba841d332d68f0fc3460bb748fc2c8853ff",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49936211635/job/153912665142"
+        },
+        {
+          "name": "Recheck affected large solves",
+          "status": "completed",
+          "conclusion": "skipped",
+          "head_sha": "beb9fba841d332d68f0fc3460bb748fc2c8853ff",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49936211635/job/153912664704"
+        },
+        {
+          "name": "Provision large AWS runner",
+          "status": "completed",
+          "conclusion": "skipped",
+          "head_sha": "beb9fba841d332d68f0fc3460bb748fc2c8853ff",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49936211635/job/153912663263"
+        },
+        {
+          "name": "Terminate large AWS runner",
+          "status": "completed",
+          "conclusion": "skipped",
+          "head_sha": "beb9fba841d332d68f0fc3460bb748fc2c8853ff",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49936211623/job/153912524122"
+        },
+        {
+          "name": "Protected proposal verification",
+          "status": "completed",
+          "conclusion": "skipped",
+          "head_sha": "beb9fba841d332d68f0fc3460bb748fc2c8853ff",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49936211623/job/153912523213"
+        },
+        {
+          "name": "Provision large AWS runner",
+          "status": "completed",
+          "conclusion": "skipped",
+          "head_sha": "beb9fba841d332d68f0fc3460bb748fc2c8853ff",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49936211623/job/153912522653"
+        },
+        {
+          "name": "Identify affected large solves",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "beb9fba841d332d68f0fc3460bb748fc2c8853ff",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49936211635/job/153912249870"
+        },
+        {
+          "name": "Classify and validate proposal",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "beb9fba841d332d68f0fc3460bb748fc2c8853ff",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49936211623/job/153912249257"
+        },
+        {
+          "name": "build",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "beb9fba841d332d68f0fc3460bb748fc2c8853ff",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49936211480/job/153912248682"
+        }
+      ]
+    },
+    "324": {
+      "total_count": 81,
+      "complete_first_page": true,
+      "runs": [
+        {
+          "name": "publish",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49980892481/job/154061435307"
+        },
+        {
+          "name": "Lean / twoties-crossblock-hesse-cofactor-d4-rational",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042013386"
+        },
+        {
+          "name": "Lean / xtype-strict-rational-113",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042012945"
+        },
+        {
+          "name": "Lean / xtype-sparse-rational-1m142",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042012904"
+        },
+        {
+          "name": "Lean / ytype-companion-fiberA-d4-strict-rational",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042012901"
+        },
+        {
+          "name": "Lean / twoties-tie2-x2-quartic-strict",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042012898"
+        },
+        {
+          "name": "Lean / ytype-companion-231-d4-strict-rational",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042012851"
+        },
+        {
+          "name": "Lean / ternary-collision-cbp-d2",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042009315"
+        },
+        {
+          "name": "Lean / two-ternary-dense-two-odd-hessian-d48",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042009306"
+        },
+        {
+          "name": "Lean / two-reflection-cubic-surface-d2",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042009248"
+        },
+        {
+          "name": "Lean / m3-coupled",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042009244"
+        },
+        {
+          "name": "Lean / tie-singleton-3odd-strict",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042009241"
+        },
+        {
+          "name": "Lean / three-block-rational-d4-strict",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042009226"
+        },
+        {
+          "name": "Lean / ternary-tangent-residual-h2-d2",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042009217"
+        },
+        {
+          "name": "Lean / reflection-coupled-fano",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042009209"
+        },
+        {
+          "name": "Lean / one-reflection-y2-sector",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042009190"
+        },
+        {
+          "name": "Lean / twoblock-cubic",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042009183"
+        },
+        {
+          "name": "Lean / passive-quadratic-d4-strict-rational",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042009182"
+        },
+        {
+          "name": "Lean / tie-offblock-ytype-d4-strict-rational",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042009176"
+        },
+        {
+          "name": "Lean / ternary-collision-cb-d2",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042009169"
+        },
+        {
+          "name": "Lean / split-ternary-q2",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042009153"
+        },
+        {
+          "name": "Lean / symmetric-sextic-residual",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042009141"
+        },
+        {
+          "name": "Lean / polarized-contact-deformation-d2",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042009136"
+        },
+        {
+          "name": "Lean / one-reflection",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042009124"
+        },
+        {
+          "name": "Lean / polarized-contact-coupled-d2",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042009119"
+        },
+        {
+          "name": "Lean / mixed-polar",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042009108"
+        },
+        {
+          "name": "Lean / holdout-q2",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042009094"
+        },
+        {
+          "name": "Lean / family-sylvester-norm",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042009085"
+        },
+        {
+          "name": "Lean / quadric-contact-broken",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042009066"
+        },
+        {
+          "name": "Lean / holdout-x12-p-y02",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042009032"
+        },
+        {
+          "name": "Lean / holdout-x13-y13",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042009004"
+        },
+        {
+          "name": "Lean / holdout-x0-x14-y0",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042008957"
+        },
+        {
+          "name": "Lean / klein-hesse",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042008947"
+        },
+        {
+          "name": "Lean / holdout-ternary-deformation",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042008945"
+        },
+        {
+          "name": "Lean / holdout-bundle",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042008929"
+        },
+        {
+          "name": "Lean / klein-conjugate-invariant",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042008907"
+        },
+        {
+          "name": "Lean / holdout-x1-y04-y1",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042008901"
+        },
+        {
+          "name": "Lean / fixed-witness-hesse-cofactor-d4-rational",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042008888"
+        },
+        {
+          "name": "Lean / klein-rational",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042008872"
+        },
+        {
+          "name": "Lean / mixed-biweight",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042008866"
+        },
+        {
+          "name": "Lean / holdout-p-y14",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042008860"
+        },
+        {
+          "name": "Lean / four-plus-two-residual",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042008838"
+        },
+        {
+          "name": "Lean / hesse-triangle",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042008835"
+        },
+        {
+          "name": "Lean / holdout-p3",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042008825"
+        },
+        {
+          "name": "Lean / holdout-x0-y03-y12",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042008822"
+        },
+        {
+          "name": "Lean / holdout-all-six",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042008819"
+        },
+        {
+          "name": "Lean / f3-block-x0-quartic-strict",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042008802"
+        },
+        {
+          "name": "Lean / holdout-x04-p",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042008783"
+        },
+        {
+          "name": "Lean / hesse-radial-hesse-cofactor-d4-rational",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042008768"
+        },
+        {
+          "name": "Lean / fermat-pair-rational-d4-strict",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042008713"
+        },
+        {
+          "name": "Lean / family-root-cube",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042008708"
+        },
+        {
+          "name": "Lean / holdout-moving-branch",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042008693"
+        },
+        {
+          "name": "Lean / family-shear",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042008689"
+        },
+        {
+          "name": "Lean / cone-ladder-linear",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042008663"
+        },
+        {
+          "name": "Lean / family-trace-zero",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042008657"
+        },
+        {
+          "name": "Lean / family-hesse-web",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042008646"
+        },
+        {
+          "name": "Lean / holdout",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042008632"
+        },
+        {
+          "name": "Lean / fermat-q2",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042008630"
+        },
+        {
+          "name": "Lean / contact46006",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042008614"
+        },
+        {
+          "name": "Lean / block-q2",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042008595"
+        },
+        {
+          "name": "Lean / family-block-cube",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042008588"
+        },
+        {
+          "name": "Lean / shared library",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042008586"
+        },
+        {
+          "name": "Lean / cofactor-eight",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042008564"
+        },
+        {
+          "name": "Lean / coupled-pair-rational-d4-strict",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042008559"
+        },
+        {
+          "name": "Lean / family-passive-contact",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042008529"
+        },
+        {
+          "name": "Lean / cofactor-mixed",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042008525"
+        },
+        {
+          "name": "Lean / cyclic-triple-fano",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042008515"
+        },
+        {
+          "name": "Lean / cycle-three",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042008511"
+        },
+        {
+          "name": "Lean / collision-h3",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042008490"
+        },
+        {
+          "name": "Lean / crossed-ternary-asymmetric",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042008489"
+        },
+        {
+          "name": "Lean / completed-square-nambu-holdout",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154042008456"
+        },
+        {
+          "name": "Build shared Lean library",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154028815858"
+        },
+        {
+          "name": "Terminate large AWS runner",
+          "status": "completed",
+          "conclusion": "cancelled",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970798121/job/154028489248"
+        },
+        {
+          "name": "Recheck affected large solves",
+          "status": "completed",
+          "conclusion": "cancelled",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970798121/job/154028488547"
+        },
+        {
+          "name": "Provision large AWS runner",
+          "status": "completed",
+          "conclusion": "cancelled",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970798121/job/154028488453"
+        },
+        {
+          "name": "Terminate large AWS runner",
+          "status": "completed",
+          "conclusion": "skipped",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970798042/job/154028448463"
+        },
+        {
+          "name": "Protected proposal verification",
+          "status": "completed",
+          "conclusion": "skipped",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970798042/job/154028447337"
+        },
+        {
+          "name": "Provision large AWS runner",
+          "status": "completed",
+          "conclusion": "skipped",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970798042/job/154028447027"
+        },
+        {
+          "name": "build",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970801508/job/154028307704"
+        },
+        {
+          "name": "Classify and validate proposal",
+          "status": "completed",
+          "conclusion": "success",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970798042/job/154028297214"
+        },
+        {
+          "name": "Identify affected large solves",
+          "status": "completed",
+          "conclusion": "cancelled",
+          "head_sha": "a00058e1c3404e70c2429dcea67d3534f312ecfa",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/49970798121/job/154028296972"
+        }
+      ]
+    }
+  },
+  "source_validation": [
+    {
+      "path": "CONTRIBUTING.md",
+      "side": "base",
+      "blob_sha": "c1db9c378719ea583477059049a94da9860d2003"
+    },
+    {
+      "path": "MAINTAINING.md",
+      "side": "base",
+      "blob_sha": "e9cccb779611e6e9532f04e5214590c7ef14afaf"
+    },
+    {
+      "path": "data/README.md",
+      "side": "base",
+      "blob_sha": "a13afdbb3e5aa7d1551b670381f106414a18b1c1"
+    },
+    {
+      "path": "formal/README.md",
+      "side": "base",
+      "blob_sha": "e6235f0e450bef21a424779de5b8830bf5766382"
+    },
+    {
+      "path": ".github/workflows/large-recheck.yml",
+      "side": "base",
+      "blob_sha": "19035e78c9212bf90a25754698650a70a6143203"
+    },
+    {
+      "path": ".github/workflows/repository-build.yml",
+      "side": "base",
+      "blob_sha": "c7fc16cd57aaef43bbd3f4c1af498cb907be65ca"
+    },
+    {
+      "path": ".github/workflows/solve-proposal.yml",
+      "side": "base",
+      "blob_sha": "eee9d84f939ed609dfa4f97e88abaa2a85d4af17"
+    },
+    {
+      "path": "infra/aws/README.md",
+      "side": "base",
+      "blob_sha": "a9954713d7bc41d13bcf67caaea765bec84925df"
+    },
+    {
+      "path": "scripts/proposals/sandbox.py",
+      "side": "base",
+      "blob_sha": "561fb655f6f4011a8ba3ac3b62c955defe14e58e"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "side": "head",
+      "blob_sha": "9964c000a2f48bc3431ca51bc3dc4335dade6db7"
+    },
+    {
+      "path": "MAINTAINING.md",
+      "side": "head",
+      "blob_sha": "172581b64ac8fd223140d1703c5433521e7a31b0"
+    },
+    {
+      "path": "data/README.md",
+      "side": "head",
+      "blob_sha": "19ec0a2a8b055755697d840ddfecc562c56ec414"
+    },
+    {
+      "path": "formal/README.md",
+      "side": "head",
+      "blob_sha": "2672e70017675582e2619646cee8a024b681a5f5"
+    },
+    {
+      "path": ".github/workflows/large-recheck.yml",
+      "side": "head",
+      "blob_sha": "3bc7751a80302d3c8279edae0c4957b369f49645"
+    },
+    {
+      "path": ".github/workflows/repository-build.yml",
+      "side": "head",
+      "blob_sha": "bb8b9cdca9c49f28b812f7eb25e8d8b47d2afeae"
+    },
+    {
+      "path": ".github/workflows/solve-proposal.yml",
+      "side": "head",
+      "blob_sha": "bbaade7016fb73e46b33458fb95b21ad65eadb75"
+    },
+    {
+      "path": "formal/lean/HodgeComputer/Constructions/KoszulTrace/README.md",
+      "side": "head",
+      "blob_sha": "7b2ed560ddf4a1d9186d084746c6e59ea986433f"
+    },
+    {
+      "path": "infra/aws/README.md",
+      "side": "head",
+      "blob_sha": "3af05f5112bf369c677a243b24fdf308f8c1b030"
+    },
+    {
+      "path": "scripts/proposals/sandbox.py",
+      "side": "head",
+      "blob_sha": "d9bb29e5e23bd285703039338e16eda6f9d12f1e"
+    },
+    {
+      "path": "docs/02-explicit-constructions.md",
+      "side": "base",
+      "blob_sha": "7adf5d757b09b034a9ae940a565c4adc27cda465"
+    },
+    {
+      "path": "docs/02a-binary-blocks.md",
+      "side": "base",
+      "blob_sha": "0c277a04b1cd57802f6fb549a4e7f392648c1366"
+    },
+    {
+      "path": "docs/03b-weighted-threefolds.md",
+      "side": "base",
+      "blob_sha": "3d1d4d4c3b99ea2147003d5f12c023e46a11ccfa"
+    },
+    {
+      "path": "docs/03d-hodge-loci.md",
+      "side": "base",
+      "blob_sha": "2186806083973c222bcefdcdb1f9e1b7fe17741a"
+    },
+    {
+      "path": "docs/05-computation.md",
+      "side": "base",
+      "blob_sha": "dfacb085e61d7a415e4b0ea211459db4a3b3d85a"
+    },
+    {
+      "path": "docs/overview.md",
+      "side": "base",
+      "blob_sha": "99ca1bd0604821278067252d2b283fc77b6d8a42"
+    },
+    {
+      "path": "docs/README.md",
+      "side": "base",
+      "blob_sha": "5379e49a225785b56ded9909c8b1b9c811154766"
+    },
+    {
+      "path": "formal/TECHNIQUES.md",
+      "side": "base",
+      "blob_sha": "faafd4368909b2e9bd0dbc9a30b5aec8d3953ca4"
+    },
+    {
+      "path": "data/four-plus-two-residual/solution.md",
+      "side": "base",
+      "blob_sha": "8bde4fd1c344d42ecd009548ca7c351af5cbb8da"
+    },
+    {
+      "path": "data/holdout-all-six/why.md",
+      "side": "base",
+      "blob_sha": "30702a56e5ad47c4bf6e47fb0ec8c5afc4f1a341"
+    },
+    {
+      "path": "data/m3-coupled/solution.md",
+      "side": "base",
+      "blob_sha": "c4727c04ecdf6711ce3aabc2644b4ba80c6e77f7"
+    },
+    {
+      "path": "data/mixed-biweight/why.md",
+      "side": "base",
+      "blob_sha": "d003dfdccd72414bba59ca3b191300500b374546"
+    },
+    {
+      "path": "data/mixed-polar/why.md",
+      "side": "base",
+      "blob_sha": "735a9cb72f7df86b2de77e7c41bc046687bce7db"
+    },
+    {
+      "path": "data/off-paired/why.md",
+      "side": "base",
+      "blob_sha": "9880fed0a5b4211450a3bc66e5d43c30a148479f"
+    },
+    {
+      "path": "formal/lean/HodgeComputer/Constructions/CechDeRham/README.md",
+      "side": "base",
+      "blob_sha": "186f7b07045646016042c5180535517fb4ef38b7"
+    },
+    {
+      "path": "docs/02-explicit-constructions.md",
+      "side": "head",
+      "blob_sha": "45df28ea66b28351b90264cd9b919f516fb6211b"
+    },
+    {
+      "path": "docs/02a-binary-blocks.md",
+      "side": "head",
+      "blob_sha": "3421e24c077289ee925b0781d1faf4c6978edd9e"
+    },
+    {
+      "path": "docs/03b-weighted-threefolds.md",
+      "side": "head",
+      "blob_sha": "6652af3d9e7db1610bab2371d18f60a24c16f464"
+    },
+    {
+      "path": "docs/03d-hodge-loci.md",
+      "side": "head",
+      "blob_sha": "047e72ec17378071cbae67790546de8c71bb9361"
+    },
+    {
+      "path": "docs/05-computation.md",
+      "side": "head",
+      "blob_sha": "2e1ad197b831cae721f4c4822294ae5b612f20d9"
+    },
+    {
+      "path": "docs/overview.md",
+      "side": "head",
+      "blob_sha": "97dafb1b1b80d9c232652110b9fa2a34bfff6a72"
+    },
+    {
+      "path": "docs/README.md",
+      "side": "head",
+      "blob_sha": "82a11cc77d61b94360813ae94d38a8fb7ed00545"
+    },
+    {
+      "path": "formal/TECHNIQUES.md",
+      "side": "head",
+      "blob_sha": "27a2ca5b6a5c1453d5412b821611318f52f5ea31"
+    },
+    {
+      "path": "data/four-plus-two-residual/solution.md",
+      "side": "head",
+      "blob_sha": "5d0b381683b542f1ea9f89d368dfa195e75bedcd"
+    },
+    {
+      "path": "data/holdout-all-six/why.md",
+      "side": "head",
+      "blob_sha": "b002ade621ec5442bd9ab768cedaa98954559d63"
+    },
+    {
+      "path": "data/klein-conjugate-invariant/solution.md",
+      "side": "head",
+      "blob_sha": "6f8e1af34383f58d9326b0cff98c664ccc988bcf"
+    },
+    {
+      "path": "data/m3-coupled/solution.md",
+      "side": "head",
+      "blob_sha": "b30e688798a1fd2838f5709e6f2551d5c0be6e5a"
+    },
+    {
+      "path": "data/mixed-biweight/why.md",
+      "side": "head",
+      "blob_sha": "fee0961e651bf7c526b496827f39aca09708fbb7"
+    },
+    {
+      "path": "data/mixed-polar/why.md",
+      "side": "head",
+      "blob_sha": "39d6e535940a7c06822330ee75172c1580a1797e"
+    },
+    {
+      "path": "data/off-paired/solution.md",
+      "side": "head",
+      "blob_sha": "485f267b87c521494753d06b306014243e507b8e"
+    },
+    {
+      "path": "data/off-paired/why.md",
+      "side": "head",
+      "blob_sha": "02e5c0c03566b0c0ad73d2b54a0b4847a83fd839"
+    },
+    {
+      "path": "formal/lean/HodgeComputer/Constructions/CechDeRham/README.md",
+      "side": "head",
+      "blob_sha": "b65bf3a4f00904d03aad93adc7733b8f1c4acb6e"
+    },
+    {
+      "path": "formal/lean/HodgeComputer/Constructions/DoubleOctic/README.md",
+      "side": "head",
+      "blob_sha": "1a3242d3ed828231eb85b579c9f1de77d8e628c7"
+    }
+  ],
+  "limits": "Public CI conclusion metadata was inspected, not logs or maintenance artifacts. No CI replay or independent mathematical verification. Parent separately handles new protected solve receipts. Existing credit is not new contribution credit."
+}
