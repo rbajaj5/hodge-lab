@@ -93,3 +93,9 @@ Publication is to Hodge Lab only, with commit and remote readback recorded separ
 ## 3 December 2026 addendum — polarized K3 deformation and support report
 
 RAntonello now reports a rank-210 calculation along a selected deformation and two exclusions for specified pencil/discriminant-Jacobian constructions. Fixed-fiber support and the certificate problem remain open. These author-reported results were not verified here and are distinct from the earlier Picard calculation above. See the [new monitor note](upstream-monitor-20261203-k3-deformation.md); the earlier text remains history.
+
+## Correction — 19 December 2026
+
+PR 332 corrects the rational-sector description recorded above for coupled Klein: the three (63,246,63) inverse-character pairs are real summands, not separate rational sectors. The full nontrivial rational sector is (189,738,189). The author's revised support bound is sum h²,⁰≥189 for resolved source components of a support family over a smooth connected base dominating the complete 50-dimensional coefficient family, with nonzero projected Gysin image after resolving/shrinking. Projection may require symmetry translates. This gives no isolated-fiber bound; a proper subfamily needs its own propagation argument.
+
+[New source, exact conditions and preserved attribution](upstream-monitor-20261219-klein-reflection.md#corrected-rational-sectors-and-support-scope). These are upstream corrections, not new calculations or proof verification by Hodge Lab. Earlier text and the previous target-name erratum remain historical.

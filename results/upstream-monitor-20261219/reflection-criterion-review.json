@@ -1,0 +1,164 @@
+{
+  "review_kind": "bounded read-only source-and-status review; no mathematical proof verification",
+  "repository": "hodge-computer/sextics",
+  "monitor_base": "6d1dcf48cae0e53cc3a2176ea25027d34bfb8769",
+  "snapshot_commit": "3adac4a18d4a56afcaeabfce6debef19172195b7",
+  "pr": {
+    "number": 331,
+    "url": "https://github.com/hodge-computer/sextics/pull/331",
+    "title": "Extend Weierstrass exactness and the cubic-cover criterion",
+    "author": "benediamond",
+    "created_at": "2026-12-19T10:37:11Z",
+    "merged_at": "2026-12-19T19:01:04Z",
+    "head_sha": "421d510e5653019466f6e102b69c26c24bbba272",
+    "pr_base_sha": "9f36cdcfe058f5bd118c5198fee1d3f4b3c20ed2",
+    "merge_commit_sha": "3adac4a18d4a56afcaeabfce6debef19172195b7",
+    "changed_files": [
+      "data/reflection-coupled-residual/why.md",
+      "docs/01-certificates.md",
+      "docs/03d-hodge-loci.md"
+    ],
+    "issue_comments_observed": 0,
+    "submitted_reviews_observed": 0,
+    "author_attribution": "Prepared with OpenAI assistance. The PR credits fqlx for the simple-pole argument in the off-paired solution.",
+    "attributed_simple_pole_source": "https://github.com/hodge-computer/sextics/blob/3adac4a18d4a56afcaeabfce6debef19172195b7/data/off-paired/solution.md",
+    "scope_statement": "The author says the protected record and Lean sources are unchanged; the changed-file list is confined to the two book chapters and one motivation. Instance calculations and analysis of a genus-one remainder are separate discussion material.",
+    "author_reported_validation": {
+      "instances": 83,
+      "chapters": 12,
+      "accepted_constructions": 72,
+      "open_targets": 11,
+      "rendered_formulas": 14417,
+      "html_files": 169,
+      "other": "Static release packaging and git diff --check reported passed.",
+      "review_limit": "These are PR-body reports, not commands rerun by this reviewer. Parent independently checks catalogue counts."
+    }
+  },
+  "findings": [
+    {
+      "id": "higher-pole-existence",
+      "classification": "new author-asserted mathematical existence result in merged book prose; family claim within stated hypotheses",
+      "summary": "Chapter 3D adds a higher-pole corollary: for every integer r >= 1 and every odd polynomial form G of bidegree (12r,12r), its restricted g*/h^r is a twisted divergence at alpha=1/2.",
+      "hypotheses": [
+        "A field of characteristic zero.",
+        "The five displayed variables have bidegrees (1,0),(1,0),(0,1),(4,4),(0,1).",
+        "H is a nonzero even form of bidegree (12,12).",
+        "Parity means simultaneous negation of x1 and s1.",
+        "h and g* are restrictions at s0=1."
+      ],
+      "scope": "The simple-pole theorem and the higher-pole corollary are stated without a smoothness or nonvanishing-discriminant hypothesis on H. This is more than a mere conditional reduction inside this precise setting, but the review does not certify its proof.",
+      "boundary": "The localization conclusion covers odd elements of the diagonal polynomial ring localized at H. It does not cover arbitrary rational numerators merely having the same degree and parity. The new prose expressly gives a counterexample to that extension.",
+      "new_accepted_instance": false,
+      "sources": [
+        "https://github.com/hodge-computer/sextics/blob/3adac4a18d4a56afcaeabfce6debef19172195b7/docs/03d-hodge-loci.md#L1142-L1158",
+        "https://github.com/hodge-computer/sextics/blob/3adac4a18d4a56afcaeabfce6debef19172195b7/docs/03d-hodge-loci.md#L1169-L1187"
+      ]
+    },
+    {
+      "id": "cardano-criterion",
+      "classification": "new author-asserted equivalence/reduction, not existence for every target",
+      "summary": "The existing cubic-cover certificate criterion uses the rank-two trace-zero differential module. PR331 adds a scalar formulation over the quadratic Cardano field, optionally carrying a quadratic twist.",
+      "hypotheses_and_cases": [
+        "The preceding cubic-cover setting is a smooth even sextic, odd numerator, q >= 1, and an irreducible cubic fixed field.",
+        "For the single scalar equation over E'=E(sqrt(D)), D=Q^2/4+P^3/27 must be nonsquare; the optional twist parameter kappa is nonzero.",
+        "The Cardano field is the discriminant field when sqrt(-3) lies in E, including over C; the two may differ over other characteristic-zero fields.",
+        "The nonzero-square D case with P nonzero requires both split scalar equations; P=0 is treated separately."
+      ],
+      "remaining_requirement": "The required scalar twisted-divergence equation must still have a rational solution. Giving an equivalent equation does not supply the primitive or show that a fixed residual target satisfies it.",
+      "sources": [
+        "https://github.com/hodge-computer/sextics/blob/3adac4a18d4a56afcaeabfce6debef19172195b7/docs/01-certificates.md#L104-L122",
+        "https://github.com/hodge-computer/sextics/blob/3adac4a18d4a56afcaeabfce6debef19172195b7/docs/01-certificates.md#L131-L167",
+        "https://github.com/hodge-computer/sextics/blob/3adac4a18d4a56afcaeabfce6debef19172195b7/docs/01-certificates.md#L184"
+      ]
+    },
+    {
+      "id": "finite-fields-and-gauge",
+      "classification": "extension of the book's differential-operator framework",
+      "summary": "The twisted-divergence discussion now allows finite extensions of the rational coefficient field and records how the connection changes when its radicand is multiplied by a perfect power.",
+      "boundary": "The same paragraph retains additional homogeneity and regularity requirements for the strict ambient equation. The pole-symbol discussion still says identifying its kernel with geometric coniveau requires comparison with projective cohomology and restriction to the generic point; a presentation relation alone gives no nonzero supported class.",
+      "sources": [
+        "https://github.com/hodge-computer/sextics/blob/3adac4a18d4a56afcaeabfce6debef19172195b7/docs/01-certificates.md#L588-L600",
+        "https://github.com/hodge-computer/sextics/blob/3adac4a18d4a56afcaeabfce6debef19172195b7/docs/01-certificates.md#L615"
+      ]
+    },
+    {
+      "id": "reflection-coupled-residual",
+      "classification": "fixed open target; source/character identification, not a solve",
+      "summary": "This is the same sextic as the coupled-Fano construction with target X0^3 Y0^3, even in Y2. Its residue has the complementary reflection character to the served target X0^3 Y2^3. The new paragraph identifies its trace-zero cubic coefficient and the quadratic factor k^(-1/2).",
+      "remaining_requirement": "The unrestricted certificate/primitive remains open. The reflection theorem provides no existence conclusion for this selected class; a changed quotient polynomial source cannot by itself repair the character mismatch.",
+      "boundary": "Failures of the listed decomposition/Euler/diagonal-quotient mechanisms are not nonexistence results and do not exclude nondiagonal geometry or other denominators.",
+      "sources": [
+        "https://github.com/hodge-computer/sextics/blob/3adac4a18d4a56afcaeabfce6debef19172195b7/data/reflection-coupled-residual/why.md#L1-L14",
+        "https://github.com/hodge-computer/sextics/pull/331"
+      ]
+    },
+    {
+      "id": "one-reflection-skew",
+      "classification": "unchanged fixed-target frontier; no new seed supplied by PR331",
+      "summary": "Current motivation still says the skew term breaks the relevant exchanges, the surviving reflection does not serve X0^3 Y0^3, and the full cyclic-six family's invariance hypotheses fail for this deformation.",
+      "remaining_requirements": [
+        "Serving auxiliary geometry for this fixed sextic.",
+        "A primitive for any replacement model, compatible parameter derivatives, and the physical density identity."
+      ],
+      "boundary": "Reusable lifting/integration/moving-map machinery does not establish rational exactness for arbitrary elliptic sources. Failure of the displayed exchanges is not unrestricted-certificate nonexistence.",
+      "prior_note_effect": "The prior missing-seed/serving-geometry qualification survives this PR. Do not infer that the higher-pole Weierstrass theorem automatically applies to this target.",
+      "source": "https://github.com/hodge-computer/sextics/blob/3adac4a18d4a56afcaeabfce6debef19172195b7/data/one-reflection-skew/why.md#L1-L22"
+    },
+    {
+      "id": "reflection-coupled-fano",
+      "classification": "existing fixed-instance construction; no new construction in PR331",
+      "summary": "The motivation states nonconstructive existence for the reflection-odd target. The existing solution says it constructs a certificate for the fixed coupling c=5/7, q=1, A=X0^3 Y2^3, with concrete conic/deformation data and a final formal binding.",
+      "important_distinction": "The solution explicitly does not export expanded denominator/numerator polynomials or a numerical denominator degree. Thus the motivation's missing explicit polynomial tuple is a different claim from absence of a construction. Its proposed first contribution of a concrete curve is historical motivation superseded by the solution's concrete curve data. Do not describe this instance as newly solved or as still unsolved based on why.md alone.",
+      "family_boundary": "The construction states that the protected target and exact characteristic-zero coupling remain fixed. Do not promote its use of a family in the argument to a new all-parameter or all-target construction.",
+      "formal_status_limit": "The parent checks the protected catalogue; this review reads the solution's statement and does not recheck Lean or the mathematical argument.",
+      "sources": [
+        "https://github.com/hodge-computer/sextics/blob/3adac4a18d4a56afcaeabfce6debef19172195b7/data/reflection-coupled-fano/why.md#L1-L9",
+        "https://github.com/hodge-computer/sextics/blob/3adac4a18d4a56afcaeabfce6debef19172195b7/data/reflection-coupled-fano/solution.md#L1-L5",
+        "https://github.com/hodge-computer/sextics/blob/3adac4a18d4a56afcaeabfce6debef19172195b7/data/reflection-coupled-fano/solution.md#L28-L51"
+      ]
+    }
+  ],
+  "formal_metadata": {
+    "bound_head_sha": "421d510e5653019466f6e102b69c26c24bbba272",
+    "interpretation": "Documentation merge, with no accepted-record or Lean source change. Successful general build/classification metadata is not a new formal proof or complete replay. Lean/shared-library, affected-large-solve, and protected-verification checks were skipped at this exact head.",
+    "checks": [
+      {
+        "name": "build",
+        "conclusion": "success",
+        "url": "https://github.com/hodge-computer/sextics/actions/runs/50526790072/job/155904437877"
+      },
+      {
+        "name": "Classify and validate proposal",
+        "conclusion": "success",
+        "url": "https://github.com/hodge-computer/sextics/actions/runs/50526787753/job/155904137696"
+      },
+      {
+        "name": "Identify affected large solves",
+        "conclusion": "success",
+        "url": "https://github.com/hodge-computer/sextics/actions/runs/50526787731/job/155904137812"
+      },
+      {
+        "name": "Build shared Lean library",
+        "conclusion": "skipped",
+        "url": "https://github.com/hodge-computer/sextics/actions/runs/50526790072/job/155904810700"
+      },
+      {
+        "name": "Lean matrix",
+        "conclusion": "skipped",
+        "url": "https://github.com/hodge-computer/sextics/actions/runs/50526790072/job/155904811404"
+      },
+      {
+        "name": "Recheck affected large solves",
+        "conclusion": "skipped",
+        "url": "https://github.com/hodge-computer/sextics/actions/runs/50526787731/job/155904358234"
+      },
+      {
+        "name": "Protected proposal verification",
+        "conclusion": "skipped",
+        "url": "https://github.com/hodge-computer/sextics/actions/runs/50526787753/job/155904253340"
+      }
+    ],
+    "prior_68_module_replay_note": "PR331 supplies no new metadata that promotes the prior fqlx local 68-module replay statement to independent complete validation. Preserve the prior conditional qualification; discussion review belongs to the parent."
+  },
+  "recommended_monitor_wording": "Merged PR331 extends the book's Weierstrass exactness claim to higher poles under its specified parity, bidegree and localization conditions, and rewrites the cubic-cover obstruction as a scalar Cardano-field equation under its stated cases. It identifies the coupled residual target's complementary quadratic character but leaves its unrestricted primitive open. This is a documentation/theory update, with no new accepted construction or exact-head Lean replay."
+}

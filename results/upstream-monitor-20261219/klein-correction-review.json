@@ -1,0 +1,271 @@
+{
+  "review_type": "bounded_read_only_repository_status_maintenance",
+  "repository": "hodge-computer/sextics",
+  "base_commit": "6d1dcf48cae0e53cc3a2176ea25027d34bfb8769",
+  "current_commit": "3adac4a18d4a56afcaeabfce6debef19172195b7",
+  "review_scope": "Read PR metadata/body, changed documentation in context, and pinned base/current sources; no mathematical proof audit, no verifier/script/Lean execution, no upstream writes, no notebook edits.",
+  "pr": {
+    "number": 332,
+    "title": "Correct Klein rational character sectors and support thresholds",
+    "url": "https://github.com/hodge-computer/sextics/pull/332",
+    "author": "benediamond",
+    "author_url": "https://github.com/benediamond",
+    "merged_by": "benediamond",
+    "merged_at": "2026-12-19T18:29:53Z",
+    "merge_commit": "9f36cdcfe058f5bd118c5198fee1d3f4b3c20ed2",
+    "head_commit": "e0413e66125d2d000bb1619a531886d2450ba297",
+    "head_commit_url": "https://github.com/hodge-computer/sextics/commit/e0413e66125d2d000bb1619a531886d2450ba297",
+    "changed_files": [
+      {
+        "filename": "data/klein-conjugate-invariant/why.md",
+        "status": "modified",
+        "additions": 9,
+        "deletions": 3
+      },
+      {
+        "filename": "data/klein-coupled-character/why.md",
+        "status": "modified",
+        "additions": 9,
+        "deletions": 7
+      },
+      {
+        "filename": "docs/03d-hodge-loci.md",
+        "status": "modified",
+        "additions": 27,
+        "deletions": 3
+      },
+      {
+        "filename": "docs/04-known-locus-and-frontier.md",
+        "status": "modified",
+        "additions": 54,
+        "deletions": 2
+      },
+      {
+        "filename": "scripts/verify-klein-characters.py",
+        "status": "added",
+        "additions": 268,
+        "deletions": 0
+      }
+    ]
+  },
+  "attribution": {
+    "primary": "Benjamin Diamond / benediamond, author and merger of PR332.",
+    "author_disclosure": "The finite calculations and the dominant-family proof here were independently reconstructed with ChatGPT assistance.",
+    "prior_discussion_credit": "The PR body explicitly notes that h^(3,1)=189 also appears in kejace's later discussion.",
+    "discussion_author": "kejace",
+    "discussion_permalink": "https://github.com/hodge-computer/sextics/discussions/116#discussioncomment-20497989",
+    "attribution_source": "https://github.com/hodge-computer/sextics/pull/332"
+  },
+  "author_reported_verification": {
+    "status": "Reported in PR body, not rerun by this review.",
+    "commands": [
+      "python3 scripts/verify-klein-characters.py",
+      "python3 scripts/build-content.py",
+      "python3 scripts/validate-records.py",
+      "python3 scripts/check-content.py",
+      "git diff --check"
+    ],
+    "notes": "Author reports all passed, 83 instances/records, 14,406 formulas on the main-based correction, no Lean rebuild required."
+  },
+  "findings": [
+    {
+      "id": "rational_sectors",
+      "kind": "correction",
+      "summary": "The author replaces four claimed rational pieces with the invariant sector (19,128,19) plus a full nontrivial rational sector (189,738,189). All six nontrivial characters form one Galois orbit. The three inverse-character pairs (63,246,63) remain real summands; their projectors are over Q(zeta7+zeta7^-1), not Q. The target remains in the complex zeta^3 eigenspace (26,123,37).",
+      "sources": [
+        {
+          "path": "data/klein-coupled-character/why.md",
+          "ref": "3adac4a18d4a56afcaeabfce6debef19172195b7",
+          "line_start": 9,
+          "line_end": 9,
+          "permalink": "https://github.com/hodge-computer/sextics/blob/3adac4a18d4a56afcaeabfce6debef19172195b7/data/klein-coupled-character/why.md#L9"
+        },
+        {
+          "path": "docs/04-known-locus-and-frontier.md",
+          "ref": "3adac4a18d4a56afcaeabfce6debef19172195b7",
+          "line_start": 380,
+          "line_end": 390,
+          "permalink": "https://github.com/hodge-computer/sextics/blob/3adac4a18d4a56afcaeabfce6debef19172195b7/docs/04-known-locus-and-frontier.md#L380-L390"
+        }
+      ]
+    },
+    {
+      "id": "dominant_irreducibility",
+      "kind": "new_corrected_statement",
+      "summary": "The author states rational irreducibility after every smooth connected dominant base change of the smooth 50-dimensional coefficient family. The reported calculation covers all six nontrivial characters and all 189 top Hodge directions, including cross-pair maps; the simultaneous self-adjoint solution space is three-dimensional and pairwise scalar. These are source claims, not independently verified results.",
+      "sources": [
+        {
+          "path": "data/klein-coupled-character/why.md",
+          "ref": "3adac4a18d4a56afcaeabfce6debef19172195b7",
+          "line_start": 11,
+          "line_end": 11,
+          "permalink": "https://github.com/hodge-computer/sextics/blob/3adac4a18d4a56afcaeabfce6debef19172195b7/data/klein-coupled-character/why.md#L11"
+        },
+        {
+          "path": "docs/04-known-locus-and-frontier.md",
+          "ref": "3adac4a18d4a56afcaeabfce6debef19172195b7",
+          "line_start": 392,
+          "line_end": 414,
+          "permalink": "https://github.com/hodge-computer/sextics/blob/3adac4a18d4a56afcaeabfce6debef19172195b7/docs/04-known-locus-and-frontier.md#L392-L414"
+        }
+      ]
+    },
+    {
+      "id": "support_threshold_and_projection",
+      "kind": "corrected_scope",
+      "summary": "For a family of divisor supports on a smooth connected base dominating the complete cyclic-seven family, a nonzero projected Gysin image equals the whole nontrivial rational sector, and the original resolved source components satisfy sum h^(2,0)(E_i)>=189. Projection may require a union of symmetry translates. If the original unprojected image already contains a nonzero class in the sector, the original divisor supports the whole sector. Dominance is essential: the result gives no such lower bound at a single isolated atlas member, and a proper subfamily needs its own propagation argument.",
+      "sources": [
+        {
+          "path": "data/klein-coupled-character/why.md",
+          "ref": "3adac4a18d4a56afcaeabfce6debef19172195b7",
+          "line_start": 13,
+          "line_end": 13,
+          "permalink": "https://github.com/hodge-computer/sextics/blob/3adac4a18d4a56afcaeabfce6debef19172195b7/data/klein-coupled-character/why.md#L13"
+        },
+        {
+          "path": "data/klein-coupled-character/why.md",
+          "ref": "3adac4a18d4a56afcaeabfce6debef19172195b7",
+          "line_start": 23,
+          "line_end": 23,
+          "permalink": "https://github.com/hodge-computer/sextics/blob/3adac4a18d4a56afcaeabfce6debef19172195b7/data/klein-coupled-character/why.md#L23"
+        },
+        {
+          "path": "docs/04-known-locus-and-frontier.md",
+          "ref": "3adac4a18d4a56afcaeabfce6debef19172195b7",
+          "line_start": 416,
+          "line_end": 422,
+          "permalink": "https://github.com/hodge-computer/sextics/blob/3adac4a18d4a56afcaeabfce6debef19172195b7/docs/04-known-locus-and-frontier.md#L416-L422"
+        }
+      ]
+    },
+    {
+      "id": "higgs_hypotheses",
+      "kind": "hypothesis_correction",
+      "summary": "Weight-three lemma explicitly restricts Hodge types to {(2,1),(1,2)} and connected finite etale covers of a dense open. Weight-four lemma explicitly restricts types to {(3,1),(2,2),(1,3)} over a smooth connected base; its spanning and zero-common-kernel hypotheses remain. The added cyclotomic variant inherits those hypotheses and replaces scalar self-adjointness by dimension (ell-1)/2, with a flat polarization-preserving automorphism of odd prime order ell and no fixed sector.",
+      "sources": [
+        {
+          "path": "docs/03d-hodge-loci.md",
+          "ref": "3adac4a18d4a56afcaeabfce6debef19172195b7",
+          "line_start": 131,
+          "line_end": 137,
+          "permalink": "https://github.com/hodge-computer/sextics/blob/3adac4a18d4a56afcaeabfce6debef19172195b7/docs/03d-hodge-loci.md#L131-L137"
+        },
+        {
+          "path": "docs/03d-hodge-loci.md",
+          "ref": "3adac4a18d4a56afcaeabfce6debef19172195b7",
+          "line_start": 711,
+          "line_end": 726,
+          "permalink": "https://github.com/hodge-computer/sextics/blob/3adac4a18d4a56afcaeabfce6debef19172195b7/docs/03d-hodge-loci.md#L711-L726"
+        }
+      ]
+    },
+    {
+      "id": "auxiliary_counts",
+      "kind": "corrected_counts_and_limitations",
+      "summary": "On a smooth Y-hyperplane pencil member the real pair stays (1,38,38,1) but the full nontrivial rational sector is (3,114,114,3). The nonzero (3,0) part prevents the entire sector from lying in N^1H^3, so the relative support corollary gives no conclusion; a pencil derivative could still kill a particular class on the total space. For general b in P^2_Y, the smooth quotient sextic surface has real pair (1,10,1) and full rational sector (3,30,3). Counting all three rational Hodge conditions changes expected surplus to 2-3=-1; moving equivariant complete intersections of degrees 1 through 5 have reported expected surplus <=-1. These are expected dimensions only; dependent Hodge equations require separate analysis.",
+      "sources": [
+        {
+          "path": "data/klein-coupled-character/why.md",
+          "ref": "3adac4a18d4a56afcaeabfce6debef19172195b7",
+          "line_start": 19,
+          "line_end": 20,
+          "permalink": "https://github.com/hodge-computer/sextics/blob/3adac4a18d4a56afcaeabfce6debef19172195b7/data/klein-coupled-character/why.md#L19-L20"
+        }
+      ]
+    },
+    {
+      "id": "geometry",
+      "kind": "correction_and_retained_narrow_exclusion",
+      "summary": "The weighted Fano model is stated to be birational to X/<tau,sigma>; resolving its rational projection gives a cubic-surface fibration. The ordinary-fibral-line exclusion is retained in its narrow scope, not an exclusion of every curve/correspondence mechanism. The PR body says its existing proof packet was checked by the author.",
+      "author_body_quote": "The narrowly stated ordinary-line exclusion was checked against its existing proof packet and retained.",
+      "sources": [
+        {
+          "path": "data/klein-coupled-character/why.md",
+          "ref": "3adac4a18d4a56afcaeabfce6debef19172195b7",
+          "line_start": 21,
+          "line_end": 21,
+          "permalink": "https://github.com/hodge-computer/sextics/blob/3adac4a18d4a56afcaeabfce6debef19172195b7/data/klein-coupled-character/why.md#L21"
+        },
+        {
+          "path": "docs/04-known-locus-and-frontier.md",
+          "ref": "3adac4a18d4a56afcaeabfce6debef19172195b7",
+          "line_start": 338,
+          "line_end": 351,
+          "permalink": "https://github.com/hodge-computer/sextics/blob/3adac4a18d4a56afcaeabfce6debef19172195b7/docs/04-known-locus-and-frontier.md#L338-L351"
+        }
+      ]
+    },
+    {
+      "id": "distinct_order_seven_actions",
+      "kind": "comparison_correction",
+      "summary": "The conjugate-invariant pencil uses dual representations on X and Y with weights {+/-1,+/-2,+/-4}; klein-coupled-character fixes Y pointwise. The earlier comparison as merely keeping the cyclic subgroup is replaced with this distinction and the full rational sector size.",
+      "sources": [
+        {
+          "path": "data/klein-conjugate-invariant/why.md",
+          "ref": "3adac4a18d4a56afcaeabfce6debef19172195b7",
+          "line_start": 12,
+          "line_end": 12,
+          "permalink": "https://github.com/hodge-computer/sextics/blob/3adac4a18d4a56afcaeabfce6debef19172195b7/data/klein-conjugate-invariant/why.md#L12"
+        }
+      ]
+    },
+    {
+      "id": "monodromy_and_surface_scope",
+      "kind": "correction",
+      "summary": "For the (3,3,3) pencil sector the text replaces Zariski-dense SO(6,3) with full closure O(Q_Z) and identity component SO(Q_Z), invoking determinant -1 of rank-one Picard-Lefschetz reflections. The t=-1 operator is stated only to have rank(M-I)=2, replacing rank-two commuting-reflection language. Connected finite covers preserve the absolutely irreducible identity-component representation. A correspondence family over such a cover whose image contains A must carry all nine dimensions; for a source H^2(S_t)(-1) with S_t a smooth projective surface, p_g>=3 excludes K3 and abelian surfaces. The former broad exclusion of abelian varieties is narrowed to abelian surfaces in this stated source setup. Type III unipotence is specified after quadratic base change.",
+      "sources": [
+        {
+          "path": "data/klein-conjugate-invariant/why.md",
+          "ref": "3adac4a18d4a56afcaeabfce6debef19172195b7",
+          "line_start": 14,
+          "line_end": 18,
+          "permalink": "https://github.com/hodge-computer/sextics/blob/3adac4a18d4a56afcaeabfce6debef19172195b7/data/klein-conjugate-invariant/why.md#L14-L18"
+        }
+      ]
+    },
+    {
+      "id": "unchanged_history",
+      "kind": "prior_history_not_new",
+      "summary": "The 56-plane paragraph and determinant-twisted cohomological parity were already present at the baseline and in the Dec 5 notebook history supplied by the parent. PR332 leaves the entire 56-plane paragraph unchanged and changes only the final description of the splitting in the parity paragraph from minimal pieces to eigenspaces. Do not present the plane count, sectors (1,3,1)/(3,3,3), or numerator-versus-cohomology parity as new discoveries.",
+      "sources": [
+        {
+          "path": "data/klein-conjugate-invariant/why.md",
+          "ref": "6d1dcf48cae0e53cc3a2176ea25027d34bfb8769",
+          "line_start": 7,
+          "line_end": 10,
+          "permalink": "https://github.com/hodge-computer/sextics/blob/6d1dcf48cae0e53cc3a2176ea25027d34bfb8769/data/klein-conjugate-invariant/why.md#L7-L10"
+        },
+        {
+          "path": "data/klein-conjugate-invariant/why.md",
+          "ref": "3adac4a18d4a56afcaeabfce6debef19172195b7",
+          "line_start": 7,
+          "line_end": 10,
+          "permalink": "https://github.com/hodge-computer/sextics/blob/3adac4a18d4a56afcaeabfce6debef19172195b7/data/klein-conjugate-invariant/why.md#L7-L10"
+        }
+      ]
+    },
+    {
+      "id": "status_impact",
+      "kind": "no_acceptance_change",
+      "summary": "PR332 is mathematical-documentation maintenance plus an added Python verifier. Its author explicitly states that the invariant (19,128,19) support theorem and existing Klein solves are unaffected, with no target, Lean proof, or acceptance-record changes. Both why pages still state no existence theorem/certificate for their targets. This review does not independently recount catalogue state; parent owns target/acceptance checks.",
+      "author_body_quote": "The invariant $`(19,128,19)`$ support theorem and existing Klein solves are unaffected. No target, Lean proof, or acceptance record changes.",
+      "sources": [
+        {
+          "path": "data/klein-coupled-character/why.md",
+          "ref": "3adac4a18d4a56afcaeabfce6debef19172195b7",
+          "line_start": 25,
+          "line_end": 25,
+          "permalink": "https://github.com/hodge-computer/sextics/blob/3adac4a18d4a56afcaeabfce6debef19172195b7/data/klein-coupled-character/why.md#L25"
+        },
+        {
+          "path": "data/klein-conjugate-invariant/why.md",
+          "ref": "3adac4a18d4a56afcaeabfce6debef19172195b7",
+          "line_start": 22,
+          "line_end": 22,
+          "permalink": "https://github.com/hodge-computer/sextics/blob/3adac4a18d4a56afcaeabfce6debef19172195b7/data/klein-conjugate-invariant/why.md#L22"
+        }
+      ]
+    }
+  ],
+  "status_clarification": "The absolute no-existence statement in conjugate-invariant why.md is stale against its unchanged fqlx PR311 acceptance. Coupled-character remains unaccepted. No acceptance is retracted."
+}

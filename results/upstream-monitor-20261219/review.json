@@ -1,0 +1,592 @@
+{
+  "schema_version": 1,
+  "observed_utc": "2026-12-19T22:46:25.112056+00:00",
+  "scope": "Bounded repository/discussion monitoring and notebook status maintenance, not research or proof verification.",
+  "notebook_parent": "bac432e74b09db7b05429b72bffcfa6130b2ba37",
+  "repository": {
+    "observed_heads": {
+      "hodge-computer/sextics": {
+        "sha": "3adac4a18d4a56afcaeabfce6debef19172195b7",
+        "url": "https://github.com/hodge-computer/sextics/commit/3adac4a18d4a56afcaeabfce6debef19172195b7",
+        "message": "Merge pull request #331 from hodge-computer/research/reflection-weierstrass\n\nExtend Weierstrass exactness and the cubic-cover criterion",
+        "committer_date": "2026-12-19T19:01:03Z"
+      },
+      "rbajaj5/hodge-lab": {
+        "sha": "bac432e74b09db7b05429b72bffcfa6130b2ba37",
+        "url": "https://github.com/rbajaj5/hodge-lab/commit/bac432e74b09db7b05429b72bffcfa6130b2ba37",
+        "message": "Record Klein and off-paired acceptances with scoped discussion updates",
+        "committer_date": "2026-12-18T17:57:12Z"
+      }
+    },
+    "baseline_heads": {
+      "hodge-computer/sextics": {
+        "sha": "6d1dcf48cae0e53cc3a2176ea25027d34bfb8769",
+        "url": "https://github.com/hodge-computer/sextics/commit/6d1dcf48cae0e53cc3a2176ea25027d34bfb8769",
+        "message": "Merge pull request #329 from hodge-computer/feat/curate-klein-coupled-and-dense-rational\n\nCurate normalized slices for klein-coupled-character and dense-rational",
+        "committer_date": "2026-12-17T14:32:45Z"
+      },
+      "rbajaj5/hodge-lab": {
+        "sha": "bac432e74b09db7b05429b72bffcfa6130b2ba37",
+        "url": "https://github.com/rbajaj5/hodge-lab/commit/bac432e74b09db7b05429b72bffcfa6130b2ba37",
+        "message": "Record Klein and off-paired acceptances with scoped discussion updates",
+        "committer_date": "2026-12-18T17:57:12Z"
+      }
+    },
+    "protected_blob_counts_unchanged": {
+      "instance.rec": 83,
+      "acceptance.json": 72,
+      "proof.json": 72,
+      "provenance.json": 83
+    },
+    "target_context_changes": [
+      {
+        "path": "data/eight-plane-configuration/why.md",
+        "before": "b589c6afcd8f85dddd02eb285937553a776fdda8",
+        "after": "4b2c3359e1e382db5fd0573c05edd8a7c4145d4f"
+      },
+      {
+        "path": "data/klein-conjugate-invariant/why.md",
+        "before": "37efb46a6c63f1095275ff5508dbde3205ab5a76",
+        "after": "02cfbeb0897c75642b09adde9d2e772037d90717"
+      },
+      {
+        "path": "data/klein-coupled-character/why.md",
+        "before": "547948f70717ff5864bac7c4f4c8513c16f7c747",
+        "after": "1553174a78223b58721e1bf2a43d62c49685d6cc"
+      },
+      {
+        "path": "data/off-paired/why.md",
+        "before": "02e5c0c03566b0c0ad73d2b54a0b4847a83fd839",
+        "after": "ad490ee9a0fe2ccfdbd096a4916edec9e71d40b0"
+      },
+      {
+        "path": "data/one-reflection-skew/why.md",
+        "before": "9ff1c07f75ce1076cedb07a478a980981eecaa54",
+        "after": "0eec711048572c22a2b575c17c945919a4891e70"
+      },
+      {
+        "path": "data/quadric-contact-residual/why.md",
+        "before": "4e90cc43d915498bf2eb8a6871ec6c2f5143cb03",
+        "after": "f963e9c9e5d11ba29ec894964449062b8905e6f4"
+      },
+      {
+        "path": "data/reflection-coupled-fano/why.md",
+        "before": "0b1c2dfbde9b32eb9fb82980153fc50bf4afde47",
+        "after": "4cdc9aea6c9acfe17edc5a055f24522d7b82adb9"
+      },
+      {
+        "path": "data/reflection-coupled-residual/why.md",
+        "before": "b0e5e01592682316bb075905e2ad43c6ab1c9d44",
+        "after": "aef815f3894f102c6417a75161c18688bf8fa8c6"
+      }
+    ],
+    "upstream_commits": 25,
+    "changed_files": 62,
+    "changed_file_status_counts": {
+      "added": 5,
+      "removed": 2,
+      "modified": 55
+    },
+    "file_list_method": "Complete GitHub compare response below300-filecap; main head reader confirmed current tree untruncated. Optional redundant full-tree download exited1 and was not retried.",
+    "discussions": {
+      "threads": 14,
+      "comments": 70,
+      "replies": 31,
+      "unchanged_records": 101,
+      "metadata_unchanged": true,
+      "parent_thread_target_bindings_unchanged": true,
+      "all_pages_fetched": true
+    }
+  },
+  "catalogue": {
+    "targets": 83,
+    "published_acceptances": 72,
+    "without_acceptance": 11,
+    "new_acceptances": 0
+  },
+  "policy_baseline": {
+    "repository": "hodge-computer/sextics",
+    "head": "3adac4a18d4a56afcaeabfce6debef19172195b7",
+    "retrieved_utc": "2026-12-19T22:46:25.112056+00:00",
+    "previous_head": "6d1dcf48cae0e53cc3a2176ea25027d34bfb8769",
+    "source": "repository-heads-20261219T224625Z.json/upstream_comparison/files",
+    "method": "Updated prior pinned blobs with complete62-file compare metadata (below300-filecap); initial head collector confirmed current tree untruncated. Redundant subsequent full-tree download exited1 and was not repeated.",
+    "pins": {
+      ".github/solve-policy.json": "717e405b641fddca56db8f4f3e932d139019565d",
+      ".github/workflows/solve-proposal.yml": "bbaade7016fb73e46b33458fb95b21ad65eadb75",
+      ".github/workflows/repository-build.yml": "bb8b9cdca9c49f28b812f7eb25e8d8b47d2afeae",
+      "scripts/proposals/sandbox.py": "d9bb29e5e23bd285703039338e16eda6f9d12f1e",
+      "scripts/check-library.py": "1a953ae5c7dde2801be1c28a9e93e64e46c0270a",
+      "formal/LEAN_GUIDELINES.md": "8fc4ae6fa4d9f7081144aca4d074dca4cfda6177",
+      "formal/TECHNIQUES.md": "6fd553dda90d986f0d8b169a85f8c1b3cc79c7d1",
+      ".github/workflows/large-recheck.yml": "3bc7751a80302d3c8279edae0c4957b369f49645",
+      ".github/scripts/ec2-runner.py": "a34e348b4a242930a57c58677b8d94ec1591f8e2",
+      "infra/aws/README.md": "3af05f5112bf369c677a243b24fdf308f8c1b030"
+    },
+    "changes": [
+      {
+        "path": "formal/TECHNIQUES.md",
+        "before": "27a2ca5b6a5c1453d5412b821611318f52f5ea31",
+        "after": "6fd553dda90d986f0d8b169a85f8c1b3cc79c7d1"
+      }
+    ]
+  },
+  "changed_files": [
+    {
+      "path": "assets/style.css",
+      "status": "modified",
+      "blob_sha": "709d62e2c5754d75d9666b5e833f558f9631897a"
+    },
+    {
+      "path": "data/cycle-three/solution.md",
+      "status": "modified",
+      "blob_sha": "bd7a277fa5254f1b0c8ba15e0602ba6a68222506"
+    },
+    {
+      "path": "data/cyclic-triple-fano/solution.md",
+      "status": "modified",
+      "blob_sha": "d25833f9e9d6f3efb56087e42c6afb7cba780a38"
+    },
+    {
+      "path": "data/eight-plane-configuration/why.md",
+      "status": "modified",
+      "blob_sha": "4b2c3359e1e382db5fd0573c05edd8a7c4145d4f"
+    },
+    {
+      "path": "data/four-plus-two-residual/FptSpecialization.lean",
+      "status": "modified",
+      "blob_sha": "13b7633c3b4ab302246a1cbecbd5b823022a68e1"
+    },
+    {
+      "path": "data/four-plus-two-residual/solution.md",
+      "status": "modified",
+      "blob_sha": "e6498bb951ee0fde20d4de7dcfaf0914ce30a547"
+    },
+    {
+      "path": "data/holdout-bundle/solution.md",
+      "status": "modified",
+      "blob_sha": "b935b976bb84d4fb12adcbddd1a5c066af3799df"
+    },
+    {
+      "path": "data/holdout-moving-branch/solution.md",
+      "status": "modified",
+      "blob_sha": "ac0853d3a756b13bb6c87620c9667349a584299f"
+    },
+    {
+      "path": "data/holdout-ternary-deformation/solution.md",
+      "status": "modified",
+      "blob_sha": "e7f3ecfd6674e03e3ccfed3de4ea7213c63dcfe7"
+    },
+    {
+      "path": "data/holdout/solution.md",
+      "status": "modified",
+      "blob_sha": "1ca2b0b43335946d54e9edf238e457d48d4c3f74"
+    },
+    {
+      "path": "data/klein-conjugate-invariant/solution.md",
+      "status": "modified",
+      "blob_sha": "f080bef578a0ba9a483ca1b575e9a4e6664850d0"
+    },
+    {
+      "path": "data/klein-conjugate-invariant/why.md",
+      "status": "modified",
+      "blob_sha": "02cfbeb0897c75642b09adde9d2e772037d90717"
+    },
+    {
+      "path": "data/klein-coupled-character/why.md",
+      "status": "modified",
+      "blob_sha": "1553174a78223b58721e1bf2a43d62c49685d6cc"
+    },
+    {
+      "path": "data/mixed-biweight/solution.md",
+      "status": "modified",
+      "blob_sha": "c71d91491a70da9b36be96c8702cb36793ce95ca"
+    },
+    {
+      "path": "data/mixed-polar/solution.md",
+      "status": "modified",
+      "blob_sha": "bd4a80c22c9c31925a21f06e040a24a040be13ed"
+    },
+    {
+      "path": "data/off-paired/Absorb.lean",
+      "status": "modified",
+      "blob_sha": "a2dbd1a6c06e40d19cc98669735a4d4c9a9d8fae"
+    },
+    {
+      "path": "data/off-paired/Dehomogenize.lean",
+      "status": "modified",
+      "blob_sha": "ea368a93f8a5a3c399572afa0db2be117bd3ff12"
+    },
+    {
+      "path": "data/off-paired/RationalSystem.lean",
+      "status": "modified",
+      "blob_sha": "fc5be2c2bdf9e430b720096b5a710c4e951de658"
+    },
+    {
+      "path": "data/off-paired/Specialization.lean",
+      "status": "modified",
+      "blob_sha": "681bc510c6891e57feca89ea000f62cd262f987c"
+    },
+    {
+      "path": "data/off-paired/Symbol.lean",
+      "status": "modified",
+      "blob_sha": "83c1f651e1558f90886ecb881a878e65ed5f430c"
+    },
+    {
+      "path": "data/off-paired/solution.md",
+      "status": "modified",
+      "blob_sha": "43d9cbb6a8785e15613e65242417013788789430"
+    },
+    {
+      "path": "data/off-paired/why.md",
+      "status": "modified",
+      "blob_sha": "ad490ee9a0fe2ccfdbd096a4916edec9e71d40b0"
+    },
+    {
+      "path": "data/one-reflection-skew/why.md",
+      "status": "modified",
+      "blob_sha": "0eec711048572c22a2b575c17c945919a4891e70"
+    },
+    {
+      "path": "data/one-reflection/solution.md",
+      "status": "modified",
+      "blob_sha": "831330cf048b45eb6c83586b3d4ab03726ca0c45"
+    },
+    {
+      "path": "data/quadric-contact-residual/solution.md",
+      "status": "modified",
+      "blob_sha": "4f110a1211262c7666ecfb2eaf71545a0d2c5da7"
+    },
+    {
+      "path": "data/quadric-contact-residual/why.md",
+      "status": "modified",
+      "blob_sha": "f963e9c9e5d11ba29ec894964449062b8905e6f4"
+    },
+    {
+      "path": "data/reflection-coupled-fano/solution.md",
+      "status": "modified",
+      "blob_sha": "1cfce7995e85b29e7b761e15ae245c6b4999120d"
+    },
+    {
+      "path": "data/reflection-coupled-fano/why.md",
+      "status": "modified",
+      "blob_sha": "4cdc9aea6c9acfe17edc5a055f24522d7b82adb9"
+    },
+    {
+      "path": "data/reflection-coupled-residual/why.md",
+      "status": "modified",
+      "blob_sha": "aef815f3894f102c6417a75161c18688bf8fa8c6"
+    },
+    {
+      "path": "data/split-ternary-q2/solution.md",
+      "status": "modified",
+      "blob_sha": "2761e7a31b2c5da2902c896287f66d2133686d75"
+    },
+    {
+      "path": "data/symmetric-sextic-residual/solution.md",
+      "status": "modified",
+      "blob_sha": "e10a1ec7a1e43b5ea9e40c46258bd9cad58cb8d8"
+    },
+    {
+      "path": "docs/01-certificates.md",
+      "status": "modified",
+      "blob_sha": "3991b7ada2512c4f731c523236efc5e90f9cdf32"
+    },
+    {
+      "path": "docs/01a-generic-fiber.md",
+      "status": "added",
+      "blob_sha": "8c204d7667bb41b1ce05dcf83061edf05448d820"
+    },
+    {
+      "path": "docs/02-explicit-constructions.md",
+      "status": "modified",
+      "blob_sha": "2e71652ae2bf9bb8684d869535b1a9406d4f0100"
+    },
+    {
+      "path": "docs/02a-binary-blocks.md",
+      "status": "modified",
+      "blob_sha": "5549f87bf41d5287555c2d8ba89efc63c36dd8a5"
+    },
+    {
+      "path": "docs/03-geometric-support.md",
+      "status": "modified",
+      "blob_sha": "28311c11d609cf841090f241ba14cc1a89ff560a"
+    },
+    {
+      "path": "docs/03a-split-and-k3.md",
+      "status": "modified",
+      "blob_sha": "7571c6a02476608d552be743b1314f31fa3114e6"
+    },
+    {
+      "path": "docs/03b-weighted-threefolds.md",
+      "status": "modified",
+      "blob_sha": "deba351aa5d7850ce6f5c795a8674dfe976a4a68"
+    },
+    {
+      "path": "docs/03c-quadratic-nets.md",
+      "status": "modified",
+      "blob_sha": "29c5e7de8f60ab09ebabaac23da1b64632b4c49f"
+    },
+    {
+      "path": "docs/03d-hodge-loci.md",
+      "status": "modified",
+      "blob_sha": "b0516f3c78680792271872a033bac146dc259db0"
+    },
+    {
+      "path": "docs/04-known-locus-and-frontier.md",
+      "status": "modified",
+      "blob_sha": "3164769f2be40b61c54e34e47bc69fe1a9c111a1"
+    },
+    {
+      "path": "docs/05-computation.md",
+      "status": "modified",
+      "blob_sha": "5ee70ff4a47c81e324fd06701c25c1bfd2f9647c"
+    },
+    {
+      "path": "docs/README.md",
+      "status": "modified",
+      "blob_sha": "3bb67dabddc809234c0b13f3e0ec8565b5da453d"
+    },
+    {
+      "path": "docs/index.json",
+      "status": "modified",
+      "blob_sha": "ef06fa5376f86dd57cce5bf6aee05cfd66b63b2a"
+    },
+    {
+      "path": "docs/overview.md",
+      "status": "modified",
+      "blob_sha": "43c43a8b599b89bbbdd7202d6458f8a12d9dc5bf"
+    },
+    {
+      "path": "formal/TECHNIQUES.md",
+      "status": "modified",
+      "blob_sha": "6fd553dda90d986f0d8b169a85f8c1b3cc79c7d1"
+    },
+    {
+      "path": "formal/lean/HodgeComputer/Constructions/DoubleOctic/ClearDenom.lean",
+      "status": "modified",
+      "blob_sha": "be09ec058f4d9da06725401429f19178cf4a6f97"
+    },
+    {
+      "path": "formal/lean/HodgeComputer/Constructions/DoubleOctic/Jets.lean",
+      "status": "modified",
+      "blob_sha": "068bc0907f332664fb7e5b7db48596b3c6b67386"
+    },
+    {
+      "path": "formal/lean/HodgeComputer/Constructions/DoubleOctic/Kernel.lean",
+      "status": "modified",
+      "blob_sha": "875fa8e6a864a15088f3f648695327f7173d4b69"
+    },
+    {
+      "path": "formal/lean/HodgeComputer/Constructions/DoubleOctic/Line.lean",
+      "status": "removed",
+      "blob_sha": "b4a6c26a4de034de17ae7cc010252562917484d7"
+    },
+    {
+      "path": "formal/lean/HodgeComputer/Constructions/DoubleOctic/Octic.lean",
+      "status": "modified",
+      "blob_sha": "762853612400d1aa50dd4e2b64a3d17acb43cb69"
+    },
+    {
+      "path": "formal/lean/HodgeComputer/Constructions/DoubleOctic/Pencil.lean",
+      "status": "modified",
+      "blob_sha": "2d2d2f4285494bd76057276223db022126dbafa0"
+    },
+    {
+      "path": "formal/lean/HodgeComputer/Constructions/DoubleOctic/README.md",
+      "status": "modified",
+      "blob_sha": "98bad14a6acb1c631393063a49bbc51b5e57eb90"
+    },
+    {
+      "path": "formal/lean/HodgeComputer/Constructions/DoubleOctic/Reduction.lean",
+      "status": "modified",
+      "blob_sha": "910cab653110a5f58fe5002ccf21834ee9ca0f1b"
+    },
+    {
+      "path": "formal/lean/HodgeComputer/Constructions/DoubleOctic/Removal.lean",
+      "status": "removed",
+      "blob_sha": "31a9e7087f8eeefbee1fa3c80e1f62c54598c80c"
+    },
+    {
+      "path": "formal/lean/HodgeComputer/Constructions/DoubleOctic/Represent.lean",
+      "status": "modified",
+      "blob_sha": "c492118a85842c6fae7fbf7c40579047a3fab9e0"
+    },
+    {
+      "path": "formal/lean/HodgeComputer/Constructions/DoubleOctic/Twist.lean",
+      "status": "modified",
+      "blob_sha": "8f4b0f5700e891154dbe37cb6da365e865dc140c"
+    },
+    {
+      "path": "formal/lean/HodgeComputer/Constructions/KoszulTrace/README.md",
+      "status": "modified",
+      "blob_sha": "c3a7fbabe2ab8cd04afb9901dd682e4e66f57684"
+    },
+    {
+      "path": "formal/lean/HodgeComputer/Constructions/TwistedDeRham/Connection.lean",
+      "status": "added",
+      "blob_sha": "cd497a817ae42acff841d162aa85e147465f9938"
+    },
+    {
+      "path": "formal/lean/HodgeComputer/Constructions/TwistedDeRham/README.md",
+      "status": "added",
+      "blob_sha": "a677e1331cb97dd66e3af26de0677a191d29065e"
+    },
+    {
+      "path": "formal/lean/HodgeComputer/Constructions/TwistedDeRham/Specialization.lean",
+      "status": "added",
+      "blob_sha": "d98461a6d08216ee696d7a8f9685d435f114a2e4"
+    },
+    {
+      "path": "scripts/verify-klein-characters.py",
+      "status": "added",
+      "blob_sha": "fdecc375c40ee3bc907a642826a9d3e35ddb15a5"
+    }
+  ],
+  "pr330": {
+    "url": "https://github.com/hodge-computer/sextics/pull/330",
+    "author": "benediamond",
+    "merged_at": "2026-12-19T17:17:11Z",
+    "head": "69c0c0bf4d577b37e34031aacf65f33e54587925",
+    "merge": "5e22327d38304d5cbc3175385672a9e13be5ad6f",
+    "classification": "Book reformulation plus shared-library maintenance/generalization; no new accepted solve or accepted Lean scope extension.",
+    "claims": [
+      "Projective generic image and full function-field cohomology are distinguished. The stated middle-degree theorem identifies the generic-fiber absolute image, with only inclusion for a smooth projective total model; strict inclusion is allowed.",
+      "Freely varying support, prescribed support and denominator bounds are distinct. The general even-sextic problem remains open.",
+      "TwistedDeRham.Connection/Specialization consolidate arbitrary rational twists. DoubleOctic/off-paired use1/2 and four-plus-two uses5/3; old wrappers/duplicate specializations are removed or reduced.",
+      "The fixed Klein t=5 pole-one formal certificate is distinct from the book whole-pencil/pole-two sector assertion. No broader rational-coefficient/all-pole-order verification is claimed."
+    ],
+    "current_source_pins": [
+      {
+        "path": "docs/01-certificates.md",
+        "blob_sha": "3991b7ada2512c4f731c523236efc5e90f9cdf32",
+        "url": "https://github.com/hodge-computer/sextics/blob/3adac4a18d4a56afcaeabfce6debef19172195b7/docs/01-certificates.md"
+      },
+      {
+        "path": "docs/01a-generic-fiber.md",
+        "blob_sha": "8c204d7667bb41b1ce05dcf83061edf05448d820",
+        "url": "https://github.com/hodge-computer/sextics/blob/3adac4a18d4a56afcaeabfce6debef19172195b7/docs/01a-generic-fiber.md"
+      },
+      {
+        "path": "docs/overview.md",
+        "blob_sha": "43c43a8b599b89bbbdd7202d6458f8a12d9dc5bf",
+        "url": "https://github.com/hodge-computer/sextics/blob/3adac4a18d4a56afcaeabfce6debef19172195b7/docs/overview.md"
+      },
+      {
+        "path": "formal/lean/HodgeComputer/Constructions/TwistedDeRham/README.md",
+        "blob_sha": "a677e1331cb97dd66e3af26de0677a191d29065e",
+        "url": "https://github.com/hodge-computer/sextics/blob/3adac4a18d4a56afcaeabfce6debef19172195b7/formal/lean/HodgeComputer/Constructions/TwistedDeRham/README.md"
+      }
+    ],
+    "version_limit": "Current Chapter1B contains later PR331 material and differs from PR330 final-head file. The historical PR330 patch, rather than an optional denied historical-page fetch, supplies that version distinction.",
+    "attribution": "benediamond authored PR330. Off-paired retains fqlx, Codex/Lean Beam, Diamond/kejace, DoubleOctic origin in fqlx Klein work, and hodgepodgeconjecture ResidueTransport credit. Four-plus-two retains fqlx two-prime-method credit.",
+    "maintenance_checks": [
+      {
+        "name": "Lean / klein-conjugate-invariant",
+        "head_sha": "69c0c0bf4d577b37e34031aacf65f33e54587925",
+        "conclusion": "success",
+        "html_url": "https://github.com/hodge-computer/sextics/actions/runs/50514119283/job/155866575959"
+      },
+      {
+        "name": "Lean / four-plus-two-residual",
+        "head_sha": "69c0c0bf4d577b37e34031aacf65f33e54587925",
+        "conclusion": "success",
+        "html_url": "https://github.com/hodge-computer/sextics/actions/runs/50514119283/job/155866575868"
+      },
+      {
+        "name": "Lean / off-paired",
+        "head_sha": "69c0c0bf4d577b37e34031aacf65f33e54587925",
+        "conclusion": "success",
+        "html_url": "https://github.com/hodge-computer/sextics/actions/runs/50514119283/job/155866575867"
+      },
+      {
+        "name": "Lean / shared library",
+        "head_sha": "69c0c0bf4d577b37e34031aacf65f33e54587925",
+        "conclusion": "success",
+        "html_url": "https://github.com/hodge-computer/sextics/actions/runs/50514119283/job/155866575819"
+      },
+      {
+        "name": "Build shared Lean library",
+        "head_sha": "69c0c0bf4d577b37e34031aacf65f33e54587925",
+        "conclusion": "success",
+        "html_url": "https://github.com/hodge-computer/sextics/actions/runs/50514119283/job/155865013110"
+      },
+      {
+        "name": "Recheck affected large solves",
+        "head_sha": "69c0c0bf4d577b37e34031aacf65f33e54587925",
+        "conclusion": "skipped",
+        "html_url": "https://github.com/hodge-computer/sextics/actions/runs/50514119455/job/155864902660"
+      },
+      {
+        "name": "Protected proposal verification",
+        "head_sha": "69c0c0bf4d577b37e34031aacf65f33e54587925",
+        "conclusion": "skipped",
+        "html_url": "https://github.com/hodge-computer/sextics/actions/runs/50514119457/job/155864778769"
+      },
+      {
+        "name": "build",
+        "head_sha": "69c0c0bf4d577b37e34031aacf65f33e54587925",
+        "conclusion": "success",
+        "html_url": "https://github.com/hodge-computer/sextics/actions/runs/50514119283/job/155864776117"
+      }
+    ],
+    "ci_limit": "Observed exact-PR-head check metadata only. No logs, candidate-merge checkout proof, protected receipt or all-acceptances replay inferred. The18-module count remains author-reported.",
+    "motivations": {
+      "eight-plane-configuration": "Nine invariant fiber forms obstruct the full-sector surface criterion; vanishing after base differentiation remains open. No universal support exclusion.",
+      "off-paired": "Chapter reference only; stale formal-proof-remains-open sentence persists.",
+      "quadric-contact-residual": "Chapter/corollary references change; stale outstanding-formal-proof sentence persists."
+    }
+  },
+  "other_change": "PR333 only adjusts not-found-page layout.",
+  "evidence_files": {
+    "klein-correction-review.json": {
+      "sha256": "a0492e00d516374fc4d576ab537803c00b4f08c3e782999c2a5c306948970f9e",
+      "bytes": 15853
+    },
+    "reflection-criterion-review.json": {
+      "sha256": "1524436fc12c3fb468a32783d2f2a7095c586d776ef538bbb7c98bfcf912a7c6",
+      "bytes": 12702
+    }
+  },
+  "access_limitations": [
+    {
+      "operation": "Redundant full-tree download at pinned current head",
+      "outcome": "gh api exited1; stderr was not retained by the raising wrapper. No retry.",
+      "effect": "Initial head reader had already fetched an untruncated tree and saved protected/context pins. Complete25-commit/62-file comparison supplies changed-file coverage."
+    },
+    {
+      "operation": "Optional agent fetch of Chapter1B at PR330 final head",
+      "outcome": "Automatic approval review rejected the optional fetch citing the original local-only/no-network subtask scope. Not retried.",
+      "effect": "Existing saved PR330 patches and separately pinned current text supply the required version evidence."
+    },
+    {
+      "operation": "Optional agent-written PR330 review script/file",
+      "outcome": "Automatic approval review rejected the writer citing original no-edits subtask scope. No retry or alternate writer for that optional artifact.",
+      "effect": "A separate pr330-review.json is not required; findings and raw read-only evidence were consumed in this parent-authored consolidated notebook receipt."
+    }
+  ],
+  "checks_by_monitor": [
+    "bounded read-only collection",
+    "complete paginated discussion comparison byIDs/times/UTF-8 bodySHA256",
+    "parent/thread/target-binding comparisons",
+    "protected target/proof/acceptance/provenance blob equality",
+    "pinned source/PR-file review",
+    "public CI metadata inspection",
+    "notebook history/link/JSON/diff consistency"
+  ],
+  "not_executed": [
+    "mathematical proof verification",
+    "new finite verifier or other research code",
+    "Lean or protected verifier",
+    "upstream build",
+    "discussion archives"
+  ],
+  "contribution_tally": {
+    "discussion_contributions": 30,
+    "closed_maintenance_prs": 1,
+    "accepted_authored_solves": 0,
+    "changed": false
+  },
+  "upstream_writes": [],
+  "publication": "Prepared notebook update; final pushed commit is recorded separately under work/discussion-monitor."
+}
