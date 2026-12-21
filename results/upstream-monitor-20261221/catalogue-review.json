@@ -1,0 +1,422 @@
+{
+  "scope": "Bounded pinned catalogue, attribution and operational-policy status review only. No research, proof validation, repository code execution, workflows, deployments, upstream mutations or messages.",
+  "oldCommit": "3adac4a18d4a56afcaeabfce6debef19172195b7",
+  "newCommit": "08c60716ccb07da4936486772b73a5308090c139",
+  "catalogue": {
+    "oldTargets": 83,
+    "currentTargets": 80,
+    "addedCount": 6,
+    "retiredCount": 9,
+    "survivingPriorIds": 74,
+    "survivorOrderPreserved": true,
+    "survivorDiscussionBindingsChanged": {},
+    "indexMatchesCatalogue": true,
+    "distinctCurrentDiscussionNumbers": 80,
+    "distinctCurrentNodeIds": 80,
+    "countsReportedByPR349": {
+      "targets": 80,
+      "accepted": 66,
+      "withoutAcceptance": 14
+    },
+    "countVerificationBoundary": "Catalogue and mapping totals checked here; complete tree and acceptance counts are the root agent separate review.",
+    "sources": [
+      "https://github.com/hodge-computer/sextics/blob/08c60716ccb07da4936486772b73a5308090c139/data/catalogue.json",
+      "https://github.com/hodge-computer/sextics/blob/08c60716ccb07da4936486772b73a5308090c139/discussions/index.json",
+      "https://github.com/hodge-computer/sextics/pull/349"
+    ]
+  },
+  "pullRequests": [
+    {
+      "number": 336,
+      "title": "Add six atlas targets and standardize atlas camera distances",
+      "author": "benediamond",
+      "url": "https://github.com/hodge-computer/sextics/pull/336",
+      "mergedAt": "2026-12-21T01:56:30Z",
+      "mergeCommit": "038e2c4096ada212f9dc6c1fa5d574efd3013b94"
+    },
+    {
+      "number": 343,
+      "title": "Connect atlas discussions 84–89 and give mathematical tables the full column width",
+      "author": "benediamond",
+      "url": "https://github.com/hodge-computer/sextics/pull/343",
+      "mergedAt": "2026-12-21T02:10:01Z",
+      "mergeCommit": "167de25aeb5212c6fa83177b48f2b9008d41a615"
+    },
+    {
+      "number": 349,
+      "title": "Consolidate holdout targets and use stable atlas IDs in Discord",
+      "author": "benediamond",
+      "url": "https://github.com/hodge-computer/sextics/pull/349",
+      "mergedAt": "2026-12-21T16:11:26Z",
+      "mergeCommit": "08c60716ccb07da4936486772b73a5308090c139"
+    }
+  ],
+  "newTargetDiscussionBindings": [
+    {
+      "instanceId": "short-power-five",
+      "currentDisplay": 75,
+      "discussionNumber": 337,
+      "nodeId": "D_kwDOVLOOJc4AsVLs",
+      "discussionUrl": "https://github.com/hodge-computer/sextics/discussions/337",
+      "provenanceSource": "https://github.com/hodge-computer/sextics/blob/08c60716ccb07da4936486772b73a5308090c139/data/short-power-five/provenance.json"
+    },
+    {
+      "instanceId": "reflection-k3-swap",
+      "currentDisplay": 76,
+      "discussionNumber": 338,
+      "nodeId": "D_kwDOVLOOJc4AsVLu",
+      "discussionUrl": "https://github.com/hodge-computer/sextics/discussions/338",
+      "provenanceSource": "https://github.com/hodge-computer/sextics/blob/08c60716ccb07da4936486772b73a5308090c139/data/reflection-k3-swap/provenance.json"
+    },
+    {
+      "instanceId": "triple-deck-k3",
+      "currentDisplay": 77,
+      "discussionNumber": 339,
+      "nodeId": "D_kwDOVLOOJc4AsVLw",
+      "discussionUrl": "https://github.com/hodge-computer/sextics/discussions/339",
+      "provenanceSource": "https://github.com/hodge-computer/sextics/blob/08c60716ccb07da4936486772b73a5308090c139/data/triple-deck-k3/provenance.json"
+    },
+    {
+      "instanceId": "cycle-hesse",
+      "currentDisplay": 78,
+      "discussionNumber": 340,
+      "nodeId": "D_kwDOVLOOJc4AsVLx",
+      "discussionUrl": "https://github.com/hodge-computer/sextics/discussions/340",
+      "provenanceSource": "https://github.com/hodge-computer/sextics/blob/08c60716ccb07da4936486772b73a5308090c139/data/cycle-hesse/provenance.json"
+    },
+    {
+      "instanceId": "fourth-conic",
+      "currentDisplay": 79,
+      "discussionNumber": 341,
+      "nodeId": "D_kwDOVLOOJc4AsVL1",
+      "discussionUrl": "https://github.com/hodge-computer/sextics/discussions/341",
+      "provenanceSource": "https://github.com/hodge-computer/sextics/blob/08c60716ccb07da4936486772b73a5308090c139/data/fourth-conic/provenance.json"
+    },
+    {
+      "instanceId": "klein-exchange-fixed",
+      "currentDisplay": 80,
+      "discussionNumber": 342,
+      "nodeId": "D_kwDOVLOOJc4AsVL3",
+      "discussionUrl": "https://github.com/hodge-computer/sextics/discussions/342",
+      "provenanceSource": "https://github.com/hodge-computer/sextics/blob/08c60716ccb07da4936486772b73a5308090c139/data/klein-exchange-fixed/provenance.json"
+    }
+  ],
+  "retiredTargetHistory": [
+    {
+      "instanceId": "holdout-p-y14",
+      "formerDisplay": 44,
+      "formerDiscussion": {
+        "number": 45,
+        "nodeId": "D_kwDOVLOOJc4AqE9H"
+      },
+      "acceptance": {
+        "schemaVersion": 2,
+        "githubLogin": "fqlx",
+        "acceptedAt": "2026-10-19T19:41:15Z",
+        "pullRequest": {
+          "number": 136,
+          "url": "https://github.com/hodge-computer/sextics/pull/136"
+        }
+      },
+      "oldAcceptanceSource": "https://github.com/hodge-computer/sextics/blob/3adac4a18d4a56afcaeabfce6debef19172195b7/data/holdout-p-y14/acceptance.json",
+      "oldDiscussionMappingSource": "https://github.com/hodge-computer/sextics/blob/3adac4a18d4a56afcaeabfce6debef19172195b7/discussions/index.json",
+      "disposition": "Retired from active catalogue by PR349 and consolidated into holdout; not evidence of acceptance withdrawal."
+    },
+    {
+      "instanceId": "holdout-p3",
+      "formerDisplay": 45,
+      "formerDiscussion": {
+        "number": 46,
+        "nodeId": "D_kwDOVLOOJc4AqE9I"
+      },
+      "acceptance": {
+        "schemaVersion": 2,
+        "githubLogin": "fqlx",
+        "acceptedAt": "2026-10-19T19:47:45Z",
+        "pullRequest": {
+          "number": 137,
+          "url": "https://github.com/hodge-computer/sextics/pull/137"
+        }
+      },
+      "oldAcceptanceSource": "https://github.com/hodge-computer/sextics/blob/3adac4a18d4a56afcaeabfce6debef19172195b7/data/holdout-p3/acceptance.json",
+      "oldDiscussionMappingSource": "https://github.com/hodge-computer/sextics/blob/3adac4a18d4a56afcaeabfce6debef19172195b7/discussions/index.json",
+      "disposition": "Retired from active catalogue by PR349 and consolidated into holdout; not evidence of acceptance withdrawal."
+    },
+    {
+      "instanceId": "holdout-x1-y04-y1",
+      "formerDisplay": 46,
+      "formerDiscussion": {
+        "number": 47,
+        "nodeId": "D_kwDOVLOOJc4AqE9J"
+      },
+      "acceptance": {
+        "schemaVersion": 2,
+        "githubLogin": "fqlx",
+        "acceptedAt": "2026-10-19T20:09:48Z",
+        "pullRequest": {
+          "number": 141,
+          "url": "https://github.com/hodge-computer/sextics/pull/141"
+        }
+      },
+      "oldAcceptanceSource": "https://github.com/hodge-computer/sextics/blob/3adac4a18d4a56afcaeabfce6debef19172195b7/data/holdout-x1-y04-y1/acceptance.json",
+      "oldDiscussionMappingSource": "https://github.com/hodge-computer/sextics/blob/3adac4a18d4a56afcaeabfce6debef19172195b7/discussions/index.json",
+      "disposition": "Retired from active catalogue by PR349 and consolidated into holdout; not evidence of acceptance withdrawal."
+    },
+    {
+      "instanceId": "holdout-x12-p-y02",
+      "formerDisplay": 47,
+      "formerDiscussion": {
+        "number": 48,
+        "nodeId": "D_kwDOVLOOJc4AqE9L"
+      },
+      "acceptance": {
+        "schemaVersion": 2,
+        "githubLogin": "fqlx",
+        "acceptedAt": "2026-10-19T20:17:19Z",
+        "pullRequest": {
+          "number": 142,
+          "url": "https://github.com/hodge-computer/sextics/pull/142"
+        }
+      },
+      "oldAcceptanceSource": "https://github.com/hodge-computer/sextics/blob/3adac4a18d4a56afcaeabfce6debef19172195b7/data/holdout-x12-p-y02/acceptance.json",
+      "oldDiscussionMappingSource": "https://github.com/hodge-computer/sextics/blob/3adac4a18d4a56afcaeabfce6debef19172195b7/discussions/index.json",
+      "disposition": "Retired from active catalogue by PR349 and consolidated into holdout; not evidence of acceptance withdrawal."
+    },
+    {
+      "instanceId": "holdout-x13-y13",
+      "formerDisplay": 48,
+      "formerDiscussion": {
+        "number": 49,
+        "nodeId": "D_kwDOVLOOJc4AqE9M"
+      },
+      "acceptance": {
+        "schemaVersion": 2,
+        "githubLogin": "fqlx",
+        "acceptedAt": "2026-10-19T20:22:50Z",
+        "pullRequest": {
+          "number": 143,
+          "url": "https://github.com/hodge-computer/sextics/pull/143"
+        }
+      },
+      "oldAcceptanceSource": "https://github.com/hodge-computer/sextics/blob/3adac4a18d4a56afcaeabfce6debef19172195b7/data/holdout-x13-y13/acceptance.json",
+      "oldDiscussionMappingSource": "https://github.com/hodge-computer/sextics/blob/3adac4a18d4a56afcaeabfce6debef19172195b7/discussions/index.json",
+      "disposition": "Retired from active catalogue by PR349 and consolidated into holdout; not evidence of acceptance withdrawal."
+    },
+    {
+      "instanceId": "holdout-x0-y03-y12",
+      "formerDisplay": 49,
+      "formerDiscussion": {
+        "number": 50,
+        "nodeId": "D_kwDOVLOOJc4AqE9N"
+      },
+      "acceptance": {
+        "schemaVersion": 2,
+        "githubLogin": "fqlx",
+        "acceptedAt": "2026-10-19T19:58:47Z",
+        "pullRequest": {
+          "number": 139,
+          "url": "https://github.com/hodge-computer/sextics/pull/139"
+        }
+      },
+      "oldAcceptanceSource": "https://github.com/hodge-computer/sextics/blob/3adac4a18d4a56afcaeabfce6debef19172195b7/data/holdout-x0-y03-y12/acceptance.json",
+      "oldDiscussionMappingSource": "https://github.com/hodge-computer/sextics/blob/3adac4a18d4a56afcaeabfce6debef19172195b7/discussions/index.json",
+      "disposition": "Retired from active catalogue by PR349 and consolidated into holdout; not evidence of acceptance withdrawal."
+    },
+    {
+      "instanceId": "holdout-all-six",
+      "formerDisplay": 50,
+      "formerDiscussion": {
+        "number": 51,
+        "nodeId": "D_kwDOVLOOJc4AqE9O"
+      },
+      "acceptance": {
+        "schemaVersion": 2,
+        "githubLogin": "fqlx",
+        "acceptedAt": "2026-10-19T19:28:05Z",
+        "pullRequest": {
+          "number": 135,
+          "url": "https://github.com/hodge-computer/sextics/pull/135"
+        }
+      },
+      "oldAcceptanceSource": "https://github.com/hodge-computer/sextics/blob/3adac4a18d4a56afcaeabfce6debef19172195b7/data/holdout-all-six/acceptance.json",
+      "oldDiscussionMappingSource": "https://github.com/hodge-computer/sextics/blob/3adac4a18d4a56afcaeabfce6debef19172195b7/discussions/index.json",
+      "disposition": "Retired from active catalogue by PR349 and consolidated into holdout; not evidence of acceptance withdrawal."
+    },
+    {
+      "instanceId": "holdout-x0-x14-y0",
+      "formerDisplay": 51,
+      "formerDiscussion": {
+        "number": 52,
+        "nodeId": "D_kwDOVLOOJc4AqE9P"
+      },
+      "acceptance": {
+        "schemaVersion": 2,
+        "githubLogin": "fqlx",
+        "acceptedAt": "2026-10-19T19:53:17Z",
+        "pullRequest": {
+          "number": 138,
+          "url": "https://github.com/hodge-computer/sextics/pull/138"
+        }
+      },
+      "oldAcceptanceSource": "https://github.com/hodge-computer/sextics/blob/3adac4a18d4a56afcaeabfce6debef19172195b7/data/holdout-x0-x14-y0/acceptance.json",
+      "oldDiscussionMappingSource": "https://github.com/hodge-computer/sextics/blob/3adac4a18d4a56afcaeabfce6debef19172195b7/discussions/index.json",
+      "disposition": "Retired from active catalogue by PR349 and consolidated into holdout; not evidence of acceptance withdrawal."
+    },
+    {
+      "instanceId": "holdout-x04-p",
+      "formerDisplay": 52,
+      "formerDiscussion": {
+        "number": 53,
+        "nodeId": "D_kwDOVLOOJc4AqE9Q"
+      },
+      "acceptance": {
+        "schemaVersion": 2,
+        "githubLogin": "fqlx",
+        "acceptedAt": "2026-10-19T20:04:48Z",
+        "pullRequest": {
+          "number": 140,
+          "url": "https://github.com/hodge-computer/sextics/pull/140"
+        }
+      },
+      "oldAcceptanceSource": "https://github.com/hodge-computer/sextics/blob/3adac4a18d4a56afcaeabfce6debef19172195b7/data/holdout-x04-p/acceptance.json",
+      "oldDiscussionMappingSource": "https://github.com/hodge-computer/sextics/blob/3adac4a18d4a56afcaeabfce6debef19172195b7/discussions/index.json",
+      "disposition": "Retired from active catalogue by PR349 and consolidated into holdout; not evidence of acceptance withdrawal."
+    }
+  ],
+  "historyAndCredit": {
+    "conclusion": "The nine retired targets were accepted historical specializations. Their active files and mappings are removed, their old acceptance records remain at the pinned old commit and are archived here, and the surviving explanation preserves named attribution. This does not show withdrawn or invalidated acceptances.",
+    "allNineOriginalContributor": "fqlx",
+    "originalPRNumbers": [
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143
+    ],
+    "survivingHoldoutAcceptanceUnchanged": true,
+    "retainedDistinctTargets": [
+      "holdout",
+      "holdout-q2",
+      "holdout-bundle"
+    ],
+    "attribution": [
+      {
+        "login": "fqlx",
+        "retainedCredit": "Certificates for all ten holdout targets; original cover and count.",
+        "source": "https://github.com/hodge-computer/sextics/blob/08c60716ccb07da4936486772b73a5308090c139/data/holdout/solution.md#L619"
+      },
+      {
+        "login": "fringewidth",
+        "retainedCredit": "Identification of the two characters, building on fqlx; Claude Code assistance disclosed.",
+        "source": "https://github.com/hodge-computer/sextics/blob/08c60716ccb07da4936486772b73a5308090c139/data/holdout/solution.md#L619"
+      },
+      {
+        "login": "DiamondJM",
+        "retainedCredit": "Nine companion sources and both identities; Claude Code assistance disclosed.",
+        "source": "https://github.com/hodge-computer/sextics/blob/08c60716ccb07da4936486772b73a5308090c139/data/holdout/solution.md#L619"
+      },
+      {
+        "login": "1337isnot1337",
+        "retainedCredit": "Reported bounded homogeneous-denominator exclusion and monomial-substitution obstruction for X0 X1^4 Y0, with OpenAI Codex assistance; not reverified in this review.",
+        "source": "https://github.com/hodge-computer/sextics/blob/08c60716ccb07da4936486772b73a5308090c139/data/holdout/solution.md#L623"
+      },
+      {
+        "login": "benediamond",
+        "retainedCredit": "Formal specializations and shared assembly prepared with OpenAI Codex assistance.",
+        "source": "https://github.com/hodge-computer/sextics/blob/08c60716ccb07da4936486772b73a5308090c139/data/holdout/solution.md#L619"
+      }
+    ],
+    "leaderboardMeaning": "MAINTAINING now counts each distinct accepted instance in the current catalogue; retirement therefore removes active points without rewriting historical acceptance attribution.",
+    "receiptBoundary": "Historical CI receipts and live Discord/S3 receipts were not queried. No assertion that a migration ran or that live receipts are unchanged. Acceptance records are attribution records, not stored workflow verification receipts. The unchanged retained record/proof blob comparison is supplied separately by root.",
+    "sources": [
+      "https://github.com/hodge-computer/sextics/blob/08c60716ccb07da4936486772b73a5308090c139/MAINTAINING.md#L45",
+      "https://github.com/hodge-computer/sextics/blob/08c60716ccb07da4936486772b73a5308090c139/MAINTAINING.md#L81",
+      "https://github.com/hodge-computer/sextics/blob/08c60716ccb07da4936486772b73a5308090c139/data/holdout/solution.md#L619"
+    ]
+  },
+  "provenanceChanges": [
+    {
+      "instanceId": "holdout",
+      "change": "Removed nine retired IDs from sameVarietyInstances; retains holdout-bundle and holdout-q2."
+    },
+    {
+      "instanceId": "holdout-q2",
+      "change": "Removed retired same-variety links; distinct higher-pole target remains."
+    },
+    {
+      "instanceId": "holdout-bundle",
+      "change": "Removed retired same-variety links; distinct bundle target remains."
+    },
+    {
+      "instanceId": "klein-conjugate-invariant",
+      "change": "Adds reciprocal sameVarietyInstances link to new klein-exchange-fixed; no other provenance field changed in old/new comparison."
+    }
+  ],
+  "operationalPolicy": {
+    "permanentIdentifiers": "Use instance IDs in proofs, discussion mappings, acceptance records, Discord and other persistent references; display numbers are catalogue positions.",
+    "retirement": "Preserve distinct results and credit in surviving explanation; remove redundant active references; content/dependency/release/leaderboard review and matching site/backend publication are maintainers operational instructions, not actions taken here.",
+    "threadDeletion": "Before any approved GitHub discussion deletion, verify original mapping, instance marker, comments and replies. Removing a mapping is not itself proof that a thread was deleted.",
+    "backend": "Static publication does not update Lambda mappings. Owner-operated backend deployment must use the matching catalogue/discussion index revision. Deployment success and live service state were not checked.",
+    "discordAlerts": "New instance, solve and mapped-discussion alerts use permanent IDs in titles.",
+    "discordMigration": "Temporary workflow is workflow_dispatch only on main; apply defaults false. It reads S3 comment delivery receipts and inventories historical messages against stable links and reviewed references. Only existing embed titles are changed; source descriptions/links/fields are retained. It re-reads before editing and verifies each edit afterward. Merge alone does not run it.",
+    "discordReceipts": "Delivery receipts prevent duplicate comment posts. Existing comment-deletion/reconciliation workflow can remove orphaned Discord messages and S3 receipts without tombstones. Static release retirement does not delete notification state. Keep announcement state on deploy/rollback. No receipt or migration mutation was performed.",
+    "sources": [
+      "https://github.com/hodge-computer/sextics/blob/08c60716ccb07da4936486772b73a5308090c139/MAINTAINING.md#L19",
+      "https://github.com/hodge-computer/sextics/blob/08c60716ccb07da4936486772b73a5308090c139/MAINTAINING.md#L37",
+      "https://github.com/hodge-computer/sextics/blob/08c60716ccb07da4936486772b73a5308090c139/.github/workflows/renumber-discord.yml",
+      "https://github.com/hodge-computer/sextics/blob/08c60716ccb07da4936486772b73a5308090c139/scripts/renumber-discord.py",
+      "https://github.com/hodge-computer/sextics/blob/08c60716ccb07da4936486772b73a5308090c139/scripts/discord-alerts.py",
+      "https://github.com/hodge-computer/sextics/blob/08c60716ccb07da4936486772b73a5308090c139/infra/aws/README.md#L44",
+      "https://github.com/hodge-computer/sextics/blob/08c60716ccb07da4936486772b73a5308090c139/infra/aws/README.md#L50"
+    ]
+  },
+  "limitations": [
+    "GitHub compare API response is capped at 300 files; it is not a complete diff. Root uses untruncated old/new recursive trees for the complete 307-file comparison.",
+    "No claims about mathematical correctness, deployment completion, discussion deletion or Discord migration completion arise from this review."
+  ],
+  "fetchFailures": {
+    "initialTLSFailures": [
+      {
+        "label": "new",
+        "path": "data/holdout/provenance.json",
+        "error": "Get \"https://api.github.com/repos/hodge-computer/sextics/contents/data/holdout/provenance.json?ref=08c60716ccb07da4936486772b73a5308090c139\": net/http: TLS handshake timeout\n",
+        "returncode": 1
+      },
+      {
+        "label": "new",
+        "path": "data/holdout/acceptance.json",
+        "error": "Get \"https://api.github.com/repos/hodge-computer/sextics/contents/data/holdout/acceptance.json?ref=08c60716ccb07da4936486772b73a5308090c139\": net/http: TLS handshake timeout\n",
+        "returncode": 1
+      },
+      {
+        "label": "new",
+        "path": "data/holdout/solution.md",
+        "error": "Get \"https://api.github.com/repos/hodge-computer/sextics/contents/data/holdout/solution.md?ref=08c60716ccb07da4936486772b73a5308090c139\": net/http: TLS handshake timeout\n",
+        "returncode": 1
+      },
+      {
+        "label": "old",
+        "path": "data/holdout-all-six/acceptance.json",
+        "error": "Get \"https://api.github.com/repos/hodge-computer/sextics/contents/data/holdout-all-six/acceptance.json?ref=3adac4a18d4a56afcaeabfce6debef19172195b7\": net/http: TLS handshake timeout\n",
+        "returncode": 1
+      }
+    ],
+    "allRecovered": true,
+    "supplementManifest": "catalogue/fetch-manifest-supplement.json",
+    "authFailures": [],
+    "localOutputFailure": "Initial summary printing raised UnicodeEncodeError in cp1252 for U+2264; fetched files were retained in UTF-8. Subsequent Python stdout was explicitly UTF-8."
+  },
+  "evidenceFiles": [
+    "catalogue/mapping-review.json",
+    "catalogue/compare.json",
+    "catalogue/pr336.json",
+    "catalogue/pr343.json",
+    "catalogue/pr349.json",
+    "catalogue/old/",
+    "catalogue/new/"
+  ]
+}

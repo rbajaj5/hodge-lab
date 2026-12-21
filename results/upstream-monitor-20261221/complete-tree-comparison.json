@@ -1,0 +1,1855 @@
+{
+  "old_head": "3adac4a18d4a56afcaeabfce6debef19172195b7",
+  "new_head": "08c60716ccb07da4936486772b73a5308090c139",
+  "complete_untruncated_trees": true,
+  "changed_files": 307,
+  "counts": {
+    "added": 129,
+    "removed": 72,
+    "modified": 106
+  },
+  "changes": [
+    {
+      "path": ".github/workflows/renumber-discord.yml",
+      "before": null,
+      "after": "fd53cd56c054429176dc3c4030d7fa50dab40b54",
+      "status": "added"
+    },
+    {
+      "path": "MAINTAINING.md",
+      "before": "172581b64ac8fd223140d1703c5433521e7a31b0",
+      "after": "e72c70c8fa309f74ac66b6b78298fe01f13cf37f",
+      "status": "modified"
+    },
+    {
+      "path": "assets/app.js",
+      "before": "f17eeb5b79fb601f76b5f07e05974f303bdeaea7",
+      "after": "93329be9ab66be2fc8fd88c2b36e80eecf9040be",
+      "status": "modified"
+    },
+    {
+      "path": "assets/atlas-presentation.json",
+      "before": "7a8d6201492cb164fb5d96f760544fb64a2c8084",
+      "after": "1897902d918bdb5825dde80c197bad63ce491b53",
+      "status": "modified"
+    },
+    {
+      "path": "assets/discussions.js",
+      "before": "9563f883de2d99488c21251548e871732362d894",
+      "after": "8e6a8c8db2ee06fcd53acda2adf95c7f46386a36",
+      "status": "modified"
+    },
+    {
+      "path": "assets/renderer.js",
+      "before": "1cfe8df32b35496863ec9d67dc4148640ac14f87",
+      "after": "d50e3d69ef7b476e875abc3e0767acae5152e4eb",
+      "status": "modified"
+    },
+    {
+      "path": "assets/style.css",
+      "before": "709d62e2c5754d75d9666b5e833f558f9631897a",
+      "after": "74fed6f3224970b86e7f87a2aac8eb6ba0b7ae4c",
+      "status": "modified"
+    },
+    {
+      "path": "data/catalogue.json",
+      "before": "ffbeee4b9b2e7f84cdd934e26d6cd6f5cbedf9fc",
+      "after": "00928522ee5be887b7c57d2bdc0e5fecaa6a56be",
+      "status": "modified"
+    },
+    {
+      "path": "data/cycle-hesse/checks.json",
+      "before": null,
+      "after": "e580cc6dfd99712d0c66afd47374949c143c2d61",
+      "status": "added"
+    },
+    {
+      "path": "data/cycle-hesse/instance.rec",
+      "before": null,
+      "after": "3f7a801bb6f10fd3f67087d761409424dcfbeb9f",
+      "status": "added"
+    },
+    {
+      "path": "data/cycle-hesse/provenance.json",
+      "before": null,
+      "after": "6631e6df504f99f21bd3b3b5a2f79afeb9230328",
+      "status": "added"
+    },
+    {
+      "path": "data/cycle-hesse/why.md",
+      "before": null,
+      "after": "392e64b8a68c419ad3566313a6998057ca4e4164",
+      "status": "added"
+    },
+    {
+      "path": "data/cyclic-triple-residual/why.md",
+      "before": "d0bfcd5159f4f7216973a227d06f144277c8cad6",
+      "after": "4008e7c7acef0dfa149323582454bc59f03bfb97",
+      "status": "modified"
+    },
+    {
+      "path": "data/fourth-conic/checks.json",
+      "before": null,
+      "after": "9c28fa78022851e10f22222d2d6bf4113c147fb2",
+      "status": "added"
+    },
+    {
+      "path": "data/fourth-conic/instance.rec",
+      "before": null,
+      "after": "2ef189a9e0af73dfc53ec6e5164c775904e35756",
+      "status": "added"
+    },
+    {
+      "path": "data/fourth-conic/provenance.json",
+      "before": null,
+      "after": "4113c63b60c24a9c61cc118ee701dde2965b7f28",
+      "status": "added"
+    },
+    {
+      "path": "data/fourth-conic/why.md",
+      "before": null,
+      "after": "7b66408aa5ff30d620cc93b03dc29fa4b0cefdf8",
+      "status": "added"
+    },
+    {
+      "path": "data/holdout-all-six/Solution.lean",
+      "before": "a6aed8a2dd8d011015d295de14c107cf5c595aa3",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-all-six/acceptance.json",
+      "before": "29404e26215632f42276e8f5de16cc9daa34052c",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-all-six/instance.rec",
+      "before": "1af6857cfcdf4b99d5a157e84d59a6bab6bafc4e",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-all-six/proof.json",
+      "before": "50f3a578f14dacbce109b8a00208dcbefd881f06",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-all-six/provenance.json",
+      "before": "e6896033ca1a185800c322b45ad4ca008190ebf5",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-all-six/solution.md",
+      "before": "43b9b34ff8dbf0e2d33261f8a530c2cfd36b24e4",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-all-six/why.md",
+      "before": "b002ade621ec5442bd9ab768cedaa98954559d63",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-bundle/provenance.json",
+      "before": "31aa13394f1004773a6b32444649f29ebd5ccf3f",
+      "after": "3e31c051b53bfa2a4aee1c7eda23e3cc826a89c3",
+      "status": "modified"
+    },
+    {
+      "path": "data/holdout-p-y14/Solution.lean",
+      "before": "f299f1331b51cc75bc16165ed32dceb446ef20ec",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-p-y14/acceptance.json",
+      "before": "3a58371f84556cc9b8e4fe2657d316069f42937c",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-p-y14/instance.rec",
+      "before": "65dc8454163b9459d8c3d582982940fcabfecb54",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-p-y14/proof.json",
+      "before": "f776e478d3e79329524e5a949ea4317d2f9c295b",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-p-y14/provenance.json",
+      "before": "825608b441a1925b66b242da97146409ff497879",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-p-y14/solution.md",
+      "before": "1e4f51065b8df93389ed540cfcaef3d4a52b1f17",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-p-y14/why.md",
+      "before": "e19d2b413254979ce3db695374727bce786a58b8",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-p3/Solution.lean",
+      "before": "3dfce9156aeb12f6e1639fe2979a2cba5b171815",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-p3/acceptance.json",
+      "before": "d432d54fc79016abaa8b597292083072ef85c8ad",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-p3/instance.rec",
+      "before": "e51e87d40e24a10d069739dde626f9261ccefe9b",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-p3/proof.json",
+      "before": "77f66f0c45265ce5aa98e498b11b58921673d5fc",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-p3/provenance.json",
+      "before": "af366a2caf7b76050295259240c1e12f01a701b7",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-p3/solution.md",
+      "before": "f5598a42b45484d9088753f73451509604c5c3c2",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-p3/why.md",
+      "before": "15d7497b1327ea73a527e435791b4f311745c679",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-q2/provenance.json",
+      "before": "3f5172bc0510ffd64923f3f13092e04b9ffa8141",
+      "after": "7721391c041613b953b96d107dcba3399e70a79e",
+      "status": "modified"
+    },
+    {
+      "path": "data/holdout-x0-x14-y0/Solution.lean",
+      "before": "ca0e49c6f1d86c0a2747e13f223c3370c198f181",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-x0-x14-y0/acceptance.json",
+      "before": "eff08b8a7a97c513e44eec02f9d74e75f787b921",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-x0-x14-y0/instance.rec",
+      "before": "8e395b118547066d174e6b97d208577ebcd470f1",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-x0-x14-y0/proof.json",
+      "before": "04d8f0c00e68543c5ce0ab6041d661dedd85abfb",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-x0-x14-y0/provenance.json",
+      "before": "85653e154be8ae1394e37e92594b819d3a4eb222",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-x0-x14-y0/solution.md",
+      "before": "5c29258ffe86bebd44a89995dfd9ec4995564249",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-x0-x14-y0/why.md",
+      "before": "3a6b2cf018cd5d2473b45a0fa51458469eb90c09",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-x0-y03-y12/Solution.lean",
+      "before": "b50ec560f0390d261e7cc52cad9982e77a37d3b5",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-x0-y03-y12/acceptance.json",
+      "before": "1f4dc19023c408255c8a509c1d205751e46408fa",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-x0-y03-y12/instance.rec",
+      "before": "d0aae106c1c141f93e6321bdd52f484ce66f9ab3",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-x0-y03-y12/proof.json",
+      "before": "cd4c38e3ed27313a7d7f7691d4d86c57a59a004d",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-x0-y03-y12/provenance.json",
+      "before": "0fb7bd7e0dbb404c942fbbd076f82504e46256ef",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-x0-y03-y12/solution.md",
+      "before": "7e2740a4c87aa9ff6fc5cbcd88a4dd5589833d0d",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-x0-y03-y12/why.md",
+      "before": "d8033dda6eb63eabb32f04c42b3932948327e839",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-x04-p/Solution.lean",
+      "before": "821c9e89e8ff337d4bc2794ff59efab0cbec9058",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-x04-p/acceptance.json",
+      "before": "7329072a5a94fb6a92b762a1269a796ae26381a8",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-x04-p/instance.rec",
+      "before": "d35a122288ecdc88d3a1bcabd96aef9663138622",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-x04-p/proof.json",
+      "before": "5742beddd6441a9c08406a062b6b7f416b2328fd",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-x04-p/provenance.json",
+      "before": "156c71fb24f26207b9080d17ed5022517ebd9f10",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-x04-p/solution.md",
+      "before": "b135b5fe1392b313869337e2af5cee1e699a70e1",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-x04-p/why.md",
+      "before": "9bf8c2edd7203a13cb64d48c166bee8fbd15a796",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-x1-y04-y1/Solution.lean",
+      "before": "3817dabe5edfe31120a11823482a83a2ddbb09d6",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-x1-y04-y1/acceptance.json",
+      "before": "668f097e03b9f88c289894d49b208c9ce317fa25",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-x1-y04-y1/instance.rec",
+      "before": "96a52ed0f00267671a277d60b123bd60a5827469",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-x1-y04-y1/proof.json",
+      "before": "be30549dd7bf870863fe0525ec9507a3d4657621",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-x1-y04-y1/provenance.json",
+      "before": "78c84d7629f7500d2b41be9f05965e918a0e3526",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-x1-y04-y1/solution.md",
+      "before": "c986ba7310f5e19c1e85f8f83d49bc81390e5d09",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-x1-y04-y1/why.md",
+      "before": "34a4a02fadb542bdd234442497e37bf2edfce3b0",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-x12-p-y02/Solution.lean",
+      "before": "9d7f3b2af26870efabb362ed80c6f66594acc9ff",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-x12-p-y02/acceptance.json",
+      "before": "cd661b724bf3dffe5fb4ec10a5028c617f3426b6",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-x12-p-y02/instance.rec",
+      "before": "fb33f5686e383da74f218339c42f5d7eb006c7b0",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-x12-p-y02/proof.json",
+      "before": "0ec4a0dea9ed7d4d176d527644cfc18d7cae2ae4",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-x12-p-y02/provenance.json",
+      "before": "60ac8a6b89d99c6a93cfb9cda08f46c0767a7881",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-x12-p-y02/solution.md",
+      "before": "cb99a01c7c7aa46bab07903a871b69630a3dbabc",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-x12-p-y02/why.md",
+      "before": "59ff08ef510fbc3bb744c4591f4358be71e06bcb",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-x13-y13/Solution.lean",
+      "before": "8484f25e9b56702a8ec1c7df242f5158100b12f5",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-x13-y13/acceptance.json",
+      "before": "b98bab3efa6f914f8eccb5ea0a91948b2063d301",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-x13-y13/instance.rec",
+      "before": "1a5abfc71add11af54e2701b36d6db6d1bc68d39",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-x13-y13/proof.json",
+      "before": "1ff3ffb85e98c2f329be41aa37c74bdfec3135ed",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-x13-y13/provenance.json",
+      "before": "f4e474a10c8bbf0dd7e3979763e8686a945b4168",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-x13-y13/solution.md",
+      "before": "a43bf4a05ec825f0ce36cd7174526a3f996c0764",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-x13-y13/why.md",
+      "before": "264293282ca3f631112bb6ee4e0e322a9c4cd05d",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout/provenance.json",
+      "before": "dfcc0c094365ee099175edd68ed09b1b14bf7bb3",
+      "after": "c9f40fe708a51795e66cbba27f56befe35ed6595",
+      "status": "modified"
+    },
+    {
+      "path": "data/holdout/solution.md",
+      "before": "1ca2b0b43335946d54e9edf238e457d48d4c3f74",
+      "after": "5d142e575f26f16652dd5f2da5c4c4a98aa15866",
+      "status": "modified"
+    },
+    {
+      "path": "data/klein-conjugate-invariant/provenance.json",
+      "before": "2725ba096471562cb49ab8bb52b6d3087eaca84a",
+      "after": "54a4b8c59f1ee86cfbc2849edffc3dc6ba6d02e6",
+      "status": "modified"
+    },
+    {
+      "path": "data/klein-coupled-character/why.md",
+      "before": "1553174a78223b58721e1bf2a43d62c49685d6cc",
+      "after": "397bd85450be9a250eabc7bcd0c866fd2a79d924",
+      "status": "modified"
+    },
+    {
+      "path": "data/klein-exchange-fixed/KleinAngular.lean",
+      "before": null,
+      "after": "ea903891ca1644b13c617af78b8e3d9d1b5e69de",
+      "status": "added"
+    },
+    {
+      "path": "data/klein-exchange-fixed/KleinBranch.lean",
+      "before": null,
+      "after": "92c7ac6f7630e9c8ee8307be998439371852affc",
+      "status": "added"
+    },
+    {
+      "path": "data/klein-exchange-fixed/KleinChart.lean",
+      "before": null,
+      "after": "d5dcbbcdbce015c01da3e8ee389fffd9ccafad66",
+      "status": "added"
+    },
+    {
+      "path": "data/klein-exchange-fixed/KleinCheck.lean",
+      "before": null,
+      "after": "91a2e55bbafa503a6d4ce25139810a5cbbf06dc7",
+      "status": "added"
+    },
+    {
+      "path": "data/klein-exchange-fixed/KleinCriterion.lean",
+      "before": null,
+      "after": "a7717bd9cc1253b972f838644509793c330dadd4",
+      "status": "added"
+    },
+    {
+      "path": "data/klein-exchange-fixed/KleinCross.lean",
+      "before": null,
+      "after": "d812e845f9edf948c001ab135866269c4f4ae642",
+      "status": "added"
+    },
+    {
+      "path": "data/klein-exchange-fixed/KleinInput.lean",
+      "before": null,
+      "after": "a1b11653b14f23e72e06fca167aa5aef56c78590",
+      "status": "added"
+    },
+    {
+      "path": "data/klein-exchange-fixed/KleinMatch.lean",
+      "before": null,
+      "after": "78997bbdce27b0ca7cb918e1a834beafd110a46c",
+      "status": "added"
+    },
+    {
+      "path": "data/klein-exchange-fixed/KleinOpen.lean",
+      "before": null,
+      "after": "2124121e3eabb9c7bba45bfb5f48f5413d3bfc56",
+      "status": "added"
+    },
+    {
+      "path": "data/klein-exchange-fixed/KleinRadial.lean",
+      "before": null,
+      "after": "513b690e7513ea43e23a7a990fd9e0e9d2bc87f0",
+      "status": "added"
+    },
+    {
+      "path": "data/klein-exchange-fixed/Solution.lean",
+      "before": null,
+      "after": "c727a6e29e105acac1fc2f229ccb78a1761e49c2",
+      "status": "added"
+    },
+    {
+      "path": "data/klein-exchange-fixed/acceptance.json",
+      "before": null,
+      "after": "c5674de30d941058b1f7e03b2c6dbd41e3e72da6",
+      "status": "added"
+    },
+    {
+      "path": "data/klein-exchange-fixed/checks.json",
+      "before": null,
+      "after": "78ca2f230eca2797b9fef1d89f56f60ce3b2ab98",
+      "status": "added"
+    },
+    {
+      "path": "data/klein-exchange-fixed/instance.rec",
+      "before": null,
+      "after": "db1b0f10f144ae8ade2defc586c37f97d90efd41",
+      "status": "added"
+    },
+    {
+      "path": "data/klein-exchange-fixed/proof.json",
+      "before": null,
+      "after": "196c8544da0641ee09791795f193683cf05de367",
+      "status": "added"
+    },
+    {
+      "path": "data/klein-exchange-fixed/provenance.json",
+      "before": null,
+      "after": "a8df90e28f79b509d8022c5e18590c6282ca10ff",
+      "status": "added"
+    },
+    {
+      "path": "data/klein-exchange-fixed/solution.md",
+      "before": null,
+      "after": "07c50c4a4550655eef7cf4b71f68e379ae2ecb07",
+      "status": "added"
+    },
+    {
+      "path": "data/klein-exchange-fixed/why.md",
+      "before": null,
+      "after": "3c39c452857310a96ca5de11d2ffa5e02863180c",
+      "status": "added"
+    },
+    {
+      "path": "data/mixed-polar/why.md",
+      "before": "39d6e535940a7c06822330ee75172c1580a1797e",
+      "after": "f2572ac6c34318e105d58dae2035305fad56af73",
+      "status": "modified"
+    },
+    {
+      "path": "data/one-reflection-skew/why.md",
+      "before": "0eec711048572c22a2b575c17c945919a4891e70",
+      "after": "7785adfd9e801cb1c1be58934bd7c11538a3c82f",
+      "status": "modified"
+    },
+    {
+      "path": "data/rank-one-biquartic/why.md",
+      "before": "a57b9abe66f65eb1b9db51ff7fa708bcd5a52146",
+      "after": "8f5c3a2f829a1441ade5b810162c689461aedd89",
+      "status": "modified"
+    },
+    {
+      "path": "data/reflection-coupled-residual/why.md",
+      "before": "aef815f3894f102c6417a75161c18688bf8fa8c6",
+      "after": "910e9e604acb48beaca745892cfac1fcba906112",
+      "status": "modified"
+    },
+    {
+      "path": "data/reflection-k3-swap/checks.json",
+      "before": null,
+      "after": "081fc00c1c5ff3d1292737ff569438ca25bc8f83",
+      "status": "added"
+    },
+    {
+      "path": "data/reflection-k3-swap/instance.rec",
+      "before": null,
+      "after": "6e11d4bc055929ea6a1cb0f751dc011e8a34dc1c",
+      "status": "added"
+    },
+    {
+      "path": "data/reflection-k3-swap/provenance.json",
+      "before": null,
+      "after": "2c977323cab90d651a4d853912f00e8327d27665",
+      "status": "added"
+    },
+    {
+      "path": "data/reflection-k3-swap/why.md",
+      "before": null,
+      "after": "5074bae498c5989f1ec7b9d9773e16432efaddc9",
+      "status": "added"
+    },
+    {
+      "path": "data/short-power-five/PowerAssembly.lean",
+      "before": null,
+      "after": "c896991cb0ebcdf90ea64eacfeba2ea4882a5a27",
+      "status": "added"
+    },
+    {
+      "path": "data/short-power-five/PowerBridge.lean",
+      "before": null,
+      "after": "28057cbc65f44e8b662b775681fa6cbe765e696e",
+      "status": "added"
+    },
+    {
+      "path": "data/short-power-five/PowerCarry.lean",
+      "before": null,
+      "after": "f48b7f86028a82acc992cfbd8932d35c62d72585",
+      "status": "added"
+    },
+    {
+      "path": "data/short-power-five/PowerCartier.lean",
+      "before": null,
+      "after": "c188ca8cd66cd523e080de3f9398a3e7311a4ba1",
+      "status": "added"
+    },
+    {
+      "path": "data/short-power-five/PowerCentre.lean",
+      "before": null,
+      "after": "d1e5ff0695721fd7cb7226ef626e160cdf67ccd7",
+      "status": "added"
+    },
+    {
+      "path": "data/short-power-five/PowerClosed.lean",
+      "before": null,
+      "after": "6711efefb221a66d5ef4fedaac3653a831b66d77",
+      "status": "added"
+    },
+    {
+      "path": "data/short-power-five/PowerContact.lean",
+      "before": null,
+      "after": "f23a402cd8cd3d3a5bd348b87c56b15b59c0ccc4",
+      "status": "added"
+    },
+    {
+      "path": "data/short-power-five/PowerContactCalculus.lean",
+      "before": null,
+      "after": "8f071ed1f79e537483f34c79d3ec3ae1350f844b",
+      "status": "added"
+    },
+    {
+      "path": "data/short-power-five/PowerCoordinates.lean",
+      "before": null,
+      "after": "c667dd496af55dde80ecd517daf3b443740bd3b6",
+      "status": "added"
+    },
+    {
+      "path": "data/short-power-five/PowerCurrent.lean",
+      "before": null,
+      "after": "f401257a265cded148017f211ade4008e464c72a",
+      "status": "added"
+    },
+    {
+      "path": "data/short-power-five/PowerCuts.lean",
+      "before": null,
+      "after": "a3be2a841ff163667f74c69a26af03e4d079f200",
+      "status": "added"
+    },
+    {
+      "path": "data/short-power-five/PowerDet.lean",
+      "before": null,
+      "after": "aadbaf53f54df141b452e0aa6caab5451232776d",
+      "status": "added"
+    },
+    {
+      "path": "data/short-power-five/PowerDetect.lean",
+      "before": null,
+      "after": "2681ffe55e43b793614a8fd1bef412f5fa8c392c",
+      "status": "added"
+    },
+    {
+      "path": "data/short-power-five/PowerEight.lean",
+      "before": null,
+      "after": "eec7f25e568a8d3e29fe8484a1b52c2854c1c313",
+      "status": "added"
+    },
+    {
+      "path": "data/short-power-five/PowerExtract.lean",
+      "before": null,
+      "after": "f34cc2116618ceadceac50c0f82a1bd9d1202093",
+      "status": "added"
+    },
+    {
+      "path": "data/short-power-five/PowerFrame.lean",
+      "before": null,
+      "after": "afb58923ebe43262bb92ee69cffd96f3165c3d46",
+      "status": "added"
+    },
+    {
+      "path": "data/short-power-five/PowerGauss.lean",
+      "before": null,
+      "after": "6bd1ae983e11dc9d2f8df472c324ca62913c6c77",
+      "status": "added"
+    },
+    {
+      "path": "data/short-power-five/PowerGrading.lean",
+      "before": null,
+      "after": "31820aaeb202a0536b705bcc2f3b6275d7ff9296",
+      "status": "added"
+    },
+    {
+      "path": "data/short-power-five/PowerGraph.lean",
+      "before": null,
+      "after": "eb298cc648af1e9031748229fcc7475a7f914818",
+      "status": "added"
+    },
+    {
+      "path": "data/short-power-five/PowerHasse.lean",
+      "before": null,
+      "after": "2bd16b2b15e3445290441bca36c7f87ed082577c",
+      "status": "added"
+    },
+    {
+      "path": "data/short-power-five/PowerInitial.lean",
+      "before": null,
+      "after": "3c4d4131eff4dc5f8093e70a9560344d230ab5df",
+      "status": "added"
+    },
+    {
+      "path": "data/short-power-five/PowerLinear.lean",
+      "before": null,
+      "after": "a6ee6af680d6b57a5f15c8f845da77f743a75abf",
+      "status": "added"
+    },
+    {
+      "path": "data/short-power-five/PowerNormal.lean",
+      "before": null,
+      "after": "3dda1b63604ed2859aa6a4aa6b5695228ac405ac",
+      "status": "added"
+    },
+    {
+      "path": "data/short-power-five/PowerPairs.lean",
+      "before": null,
+      "after": "aaa49c947489c5572d6fabffd885a4dac8712f8f",
+      "status": "added"
+    },
+    {
+      "path": "data/short-power-five/PowerPencil.lean",
+      "before": null,
+      "after": "888920ddb01add778f5326a02816c06082d872d1",
+      "status": "added"
+    },
+    {
+      "path": "data/short-power-five/PowerPresentation.lean",
+      "before": null,
+      "after": "e679527663adac9c4b9bdaf8bb779bfc81713110",
+      "status": "added"
+    },
+    {
+      "path": "data/short-power-five/PowerProjection.lean",
+      "before": null,
+      "after": "699affd69f03e46c01678729b76fd59974e9d146",
+      "status": "added"
+    },
+    {
+      "path": "data/short-power-five/PowerPropagation.lean",
+      "before": null,
+      "after": "5c0d96f6e38d2c9c2b85ae74d3b162757ee41b55",
+      "status": "added"
+    },
+    {
+      "path": "data/short-power-five/PowerReduction.lean",
+      "before": null,
+      "after": "6e084d62bfed1230770949428abbe6460a822c79",
+      "status": "added"
+    },
+    {
+      "path": "data/short-power-five/PowerRelations.lean",
+      "before": null,
+      "after": "666223b70ab391eed73ea4e0e9919af8b522c45b",
+      "status": "added"
+    },
+    {
+      "path": "data/short-power-five/PowerRows.lean",
+      "before": null,
+      "after": "f28893b651b778260130d1da5da5996d6eb6069b",
+      "status": "added"
+    },
+    {
+      "path": "data/short-power-five/PowerSample.lean",
+      "before": null,
+      "after": "3005f5961059f469dc09d2610ac2f4d8df423170",
+      "status": "added"
+    },
+    {
+      "path": "data/short-power-five/PowerSeed.lean",
+      "before": null,
+      "after": "afd6a28b6f89f4d44d51c7cc9e689b8233a6db13",
+      "status": "added"
+    },
+    {
+      "path": "data/short-power-five/PowerSextic.lean",
+      "before": null,
+      "after": "5003abdc1c34d958abe4da2333bb521cdf4431ce",
+      "status": "added"
+    },
+    {
+      "path": "data/short-power-five/PowerShifts.lean",
+      "before": null,
+      "after": "20f061ea0647d297e55f8b09e4b3b486e37d57be",
+      "status": "added"
+    },
+    {
+      "path": "data/short-power-five/PowerStable.lean",
+      "before": null,
+      "after": "90de38ad1dda5304003d45cd0c0687fa5e2f03f3",
+      "status": "added"
+    },
+    {
+      "path": "data/short-power-five/PowerSurface.lean",
+      "before": null,
+      "after": "500fe5ab5f6f1e6f62bad79d22f629928c894c78",
+      "status": "added"
+    },
+    {
+      "path": "data/short-power-five/PowerSurvival.lean",
+      "before": null,
+      "after": "376881822b647af002816ad86511a7ea35bf6dab",
+      "status": "added"
+    },
+    {
+      "path": "data/short-power-five/PowerTable.lean",
+      "before": null,
+      "after": "e168ae3a3cf5a1e64a5996e92d33e2191ddb7217",
+      "status": "added"
+    },
+    {
+      "path": "data/short-power-five/PowerTarget.lean",
+      "before": null,
+      "after": "3918d51387c4f14ff36e7c61a7e9b4c531811eff",
+      "status": "added"
+    },
+    {
+      "path": "data/short-power-five/PowerTaylor.lean",
+      "before": null,
+      "after": "13373d4dc8d93f0c2ac62ba019923cabc83bc3fa",
+      "status": "added"
+    },
+    {
+      "path": "data/short-power-five/PowerTwist.lean",
+      "before": null,
+      "after": "acb8c252382e52357ca6d137107016211eccfb54",
+      "status": "added"
+    },
+    {
+      "path": "data/short-power-five/PowerWeight.lean",
+      "before": null,
+      "after": "045c279f07a98459164a8d8c06f4c2f363335a33",
+      "status": "added"
+    },
+    {
+      "path": "data/short-power-five/Solution.lean",
+      "before": null,
+      "after": "37e696629c844d5e7fadf495d4f47c3f1bc4df87",
+      "status": "added"
+    },
+    {
+      "path": "data/short-power-five/acceptance.json",
+      "before": null,
+      "after": "10bb68a1ccca4dcc2e88cbad30ed87b55a3909d6",
+      "status": "added"
+    },
+    {
+      "path": "data/short-power-five/checks.json",
+      "before": null,
+      "after": "cfa0362c716ec4659691937af40291664267388e",
+      "status": "added"
+    },
+    {
+      "path": "data/short-power-five/instance.rec",
+      "before": null,
+      "after": "c79c0084a4d2053ade78541187ce657f03ca44ec",
+      "status": "added"
+    },
+    {
+      "path": "data/short-power-five/proof.json",
+      "before": null,
+      "after": "4f1f40a0087b6ac5a40bff947e495ce2a92dd218",
+      "status": "added"
+    },
+    {
+      "path": "data/short-power-five/provenance.json",
+      "before": null,
+      "after": "2bb34641533563b2c2bed227139695377d15affd",
+      "status": "added"
+    },
+    {
+      "path": "data/short-power-five/solution.md",
+      "before": null,
+      "after": "ffaba1c468424c67d99f76f270357a879c11ee7a",
+      "status": "added"
+    },
+    {
+      "path": "data/short-power-five/why.md",
+      "before": null,
+      "after": "883c76c6002cf6934950b194d1c3188af1c240d6",
+      "status": "added"
+    },
+    {
+      "path": "data/short-power-presentation/why.md",
+      "before": "25f22cad4a348fda0e52f698b0c765e9ea2d7f2d",
+      "after": "cda5286df42574a9463e27f2e997ac71df82ec47",
+      "status": "modified"
+    },
+    {
+      "path": "data/triple-deck-k3/DeckBridge.lean",
+      "before": null,
+      "after": "edaaf5c64601ca7f07318dff44e73e3370075b78",
+      "status": "added"
+    },
+    {
+      "path": "data/triple-deck-k3/DeckChart.lean",
+      "before": null,
+      "after": "b52950603025b7ade09e40954b663ac81bc10b82",
+      "status": "added"
+    },
+    {
+      "path": "data/triple-deck-k3/DeckCurrent.lean",
+      "before": null,
+      "after": "9fdbc5afec00489d1a56d7f81c25ec945121dfa8",
+      "status": "added"
+    },
+    {
+      "path": "data/triple-deck-k3/DeckData.lean",
+      "before": null,
+      "after": "b8e784e28a782722bac008057bad5963351b9711",
+      "status": "added"
+    },
+    {
+      "path": "data/triple-deck-k3/DeckDirections.lean",
+      "before": null,
+      "after": "01c153715c93c4b5cbeca7280f579ee7940eafae",
+      "status": "added"
+    },
+    {
+      "path": "data/triple-deck-k3/DeckFiber.lean",
+      "before": null,
+      "after": "ca81179973ac40cf4a7e958b288aef91970e729e",
+      "status": "added"
+    },
+    {
+      "path": "data/triple-deck-k3/DeckFrame.lean",
+      "before": null,
+      "after": "09690bf46bf8cda83f609ba570d1afa4c5657eff",
+      "status": "added"
+    },
+    {
+      "path": "data/triple-deck-k3/DeckGrading.lean",
+      "before": null,
+      "after": "11e79a274212b9c6e40a5b1f6b2418918a37b0c7",
+      "status": "added"
+    },
+    {
+      "path": "data/triple-deck-k3/DeckGraph.lean",
+      "before": null,
+      "after": "ef5e4c37f749514e966a200b193220445a1703a7",
+      "status": "added"
+    },
+    {
+      "path": "data/triple-deck-k3/DeckNormal.lean",
+      "before": null,
+      "after": "e235c4b9e1d907ad01dade32489decbed1a24556",
+      "status": "added"
+    },
+    {
+      "path": "data/triple-deck-k3/DeckPencil.lean",
+      "before": null,
+      "after": "f8048f97d323c432446d0166f812009bdc50eb9d",
+      "status": "added"
+    },
+    {
+      "path": "data/triple-deck-k3/DeckPresent.lean",
+      "before": null,
+      "after": "df7cee866f1d3316c404d32dc3c9831018df6bc2",
+      "status": "added"
+    },
+    {
+      "path": "data/triple-deck-k3/DeckPropagation.lean",
+      "before": null,
+      "after": "faddc4cd02b24b4546a981071bb6096c78f9105f",
+      "status": "added"
+    },
+    {
+      "path": "data/triple-deck-k3/DeckReduction.lean",
+      "before": null,
+      "after": "bb614ca568396f78b71f3bf9d6197d3086864192",
+      "status": "added"
+    },
+    {
+      "path": "data/triple-deck-k3/DeckRelations.lean",
+      "before": null,
+      "after": "8c6bebd13d3376ae350009250c408652e5de51d9",
+      "status": "added"
+    },
+    {
+      "path": "data/triple-deck-k3/DeckSample.lean",
+      "before": null,
+      "after": "bb097cac6905173c742549e2707e30f64982a230",
+      "status": "added"
+    },
+    {
+      "path": "data/triple-deck-k3/DeckSection.lean",
+      "before": null,
+      "after": "8fa770554e1bf7a37c6a624cd4e8300ee1960733",
+      "status": "added"
+    },
+    {
+      "path": "data/triple-deck-k3/DeckSeed.lean",
+      "before": null,
+      "after": "beab9da6111ad27865ad104e5f058acd736e4c48",
+      "status": "added"
+    },
+    {
+      "path": "data/triple-deck-k3/DeckSextic.lean",
+      "before": null,
+      "after": "49cc0cd6a6fa17462806784fc5a2d849be4997bc",
+      "status": "added"
+    },
+    {
+      "path": "data/triple-deck-k3/DeckShifts.lean",
+      "before": null,
+      "after": "fa9ac9e14c16bf92c17e414e5dfd99ebf2cb7083",
+      "status": "added"
+    },
+    {
+      "path": "data/triple-deck-k3/DeckSurvival.lean",
+      "before": null,
+      "after": "201d17c62fad7dbb111ee80909047845c0cf4e90",
+      "status": "added"
+    },
+    {
+      "path": "data/triple-deck-k3/DeckTarget.lean",
+      "before": null,
+      "after": "5b74382ee60f9e950909e3b922001f403123457b",
+      "status": "added"
+    },
+    {
+      "path": "data/triple-deck-k3/DeckTwist.lean",
+      "before": null,
+      "after": "d450b5a756a9ff334f1a6f66d3962f7ea39785ac",
+      "status": "added"
+    },
+    {
+      "path": "data/triple-deck-k3/Solution.lean",
+      "before": null,
+      "after": "17c4f794dbfa2fb32925aa7668230fb64336c4d1",
+      "status": "added"
+    },
+    {
+      "path": "data/triple-deck-k3/acceptance.json",
+      "before": null,
+      "after": "cb2af9c1a61dd8da664d1ebda265680feeb1281d",
+      "status": "added"
+    },
+    {
+      "path": "data/triple-deck-k3/checks.json",
+      "before": null,
+      "after": "0e2307fad8bf05eb3989a97e3c13c89f8d72a261",
+      "status": "added"
+    },
+    {
+      "path": "data/triple-deck-k3/instance.rec",
+      "before": null,
+      "after": "378a872d96cd06ff87a2caa9eece17b377646175",
+      "status": "added"
+    },
+    {
+      "path": "data/triple-deck-k3/proof.json",
+      "before": null,
+      "after": "aae2945d3627988ba8638d6ca3c0b7cf58fee447",
+      "status": "added"
+    },
+    {
+      "path": "data/triple-deck-k3/provenance.json",
+      "before": null,
+      "after": "e4963e9304ca6d3bf98e6be29adf1ac239f2345e",
+      "status": "added"
+    },
+    {
+      "path": "data/triple-deck-k3/solution.md",
+      "before": null,
+      "after": "f1aee6a030806da7f6f2520909b27ded2159cb38",
+      "status": "added"
+    },
+    {
+      "path": "data/triple-deck-k3/why.md",
+      "before": null,
+      "after": "eccab36085329c5fb7ddd8a959b8e47017583ffd",
+      "status": "added"
+    },
+    {
+      "path": "discussions/index.json",
+      "before": "02b8024897bf9cbce13116f72317952b14b62b84",
+      "after": "77079141826ee580a89caba5dd30266f75020821",
+      "status": "modified"
+    },
+    {
+      "path": "docs/01-certificates.md",
+      "before": "3991b7ada2512c4f731c523236efc5e90f9cdf32",
+      "after": "ec8cf04fed74bffaae760ad7d431e51e2b4c351b",
+      "status": "modified"
+    },
+    {
+      "path": "docs/03-geometric-support.md",
+      "before": "28311c11d609cf841090f241ba14cc1a89ff560a",
+      "after": "8c1278b98e893f1a0cda2aa156fdbdf20df8f197",
+      "status": "modified"
+    },
+    {
+      "path": "docs/03b-weighted-threefolds.md",
+      "before": "deba351aa5d7850ce6f5c795a8674dfe976a4a68",
+      "after": "8392f3ef1652d099f939c89ae6b768c3f20b5b8f",
+      "status": "modified"
+    },
+    {
+      "path": "docs/04-known-locus-and-frontier.md",
+      "before": "3164769f2be40b61c54e34e47bc69fe1a9c111a1",
+      "after": "709723b770a24be9a4c1c041ed88a37d0283ff94",
+      "status": "modified"
+    },
+    {
+      "path": "docs/README.md",
+      "before": "3bb67dabddc809234c0b13f3e0ec8565b5da453d",
+      "after": "591453ebc67075fc2ddc8425e82dc33299cef926",
+      "status": "modified"
+    },
+    {
+      "path": "docs/index.json",
+      "before": "ef06fa5376f86dd57cce5bf6aee05cfd66b63b2a",
+      "after": "db8d936eb6b25ff40b27b4daf24033a4ecb60809",
+      "status": "modified"
+    },
+    {
+      "path": "docs/overview.md",
+      "before": "43c43a8b599b89bbbdd7202d6458f8a12d9dc5bf",
+      "after": "1bd3586f085df8308b66e082865be9b6e73240ac",
+      "status": "modified"
+    },
+    {
+      "path": "formal/TECHNIQUES.md",
+      "before": "6fd553dda90d986f0d8b169a85f8c1b3cc79c7d1",
+      "after": "74d2b4baf194affd9f66232fa8236271b52f0222",
+      "status": "modified"
+    },
+    {
+      "path": "formal/lean/HodgeComputer/Constructions/DoubleOctic/FermatShifts.lean",
+      "before": null,
+      "after": "13a80a1e40e6d5f41defbe18352c691be26bd06d",
+      "status": "added"
+    },
+    {
+      "path": "formal/lean/HodgeComputer/Constructions/DoubleOctic/MovingLift.lean",
+      "before": null,
+      "after": "440955ee42e6de7ba31da2e217911dbbb5e2118e",
+      "status": "added"
+    },
+    {
+      "path": "formal/lean/HodgeComputer/Constructions/DoubleOctic/PivotTranslation.lean",
+      "before": null,
+      "after": "d67573e5bf6cf368f7cd1940ea4560083089e43e",
+      "status": "added"
+    },
+    {
+      "path": "formal/lean/HodgeComputer/Constructions/DoubleOctic/PoleReduction.lean",
+      "before": null,
+      "after": "7cedd1749d2adf16da94c916a572ff545db6efe6",
+      "status": "added"
+    },
+    {
+      "path": "formal/lean/HodgeComputer/Constructions/DoubleOctic/PrimeMoments.lean",
+      "before": null,
+      "after": "69063e71188ddf120f99811b401d54e66d33c70d",
+      "status": "added"
+    },
+    {
+      "path": "formal/lean/HodgeComputer/Constructions/DoubleOctic/README.md",
+      "before": "98bad14a6acb1c631393063a49bbc51b5e57eb90",
+      "after": "dc97b37b8e4b8fe07d97f18c99f0d51877d25519",
+      "status": "modified"
+    },
+    {
+      "path": "scripts/audit-atlas-boundaries.py",
+      "before": null,
+      "after": "ffd09749675c94740f9dd81ad7e09d0d53be350c",
+      "status": "added"
+    },
+    {
+      "path": "scripts/discord-alerts.py",
+      "before": "6245ac235ce460807646c379e4b7b801d8fd7425",
+      "after": "9d99400b62b663664bb596729cb83b3802c1bf00",
+      "status": "modified"
+    },
+    {
+      "path": "scripts/normalize-cameras.mjs",
+      "before": null,
+      "after": "435083b631275e7f5cd0c38dd98caaad19072566",
+      "status": "added"
+    },
+    {
+      "path": "scripts/reflection_k3_counts.py",
+      "before": null,
+      "after": "537d964275b864a8cbaf303e3d2456308702ef8c",
+      "status": "added"
+    },
+    {
+      "path": "scripts/renumber-discord.py",
+      "before": null,
+      "after": "36bd37cb6236f286b020b5dcdd3a2e5a8fef6c19",
+      "status": "added"
+    },
+    {
+      "path": "scripts/test-discord-alerts.py",
+      "before": "d3113f601b73d5cdfac15d4f2071856c0ebbcadf",
+      "after": "510d32fef0af4d41a133cf5263c153e45a82c8dd",
+      "status": "modified"
+    },
+    {
+      "path": "scripts/verify-fourth-conic.py",
+      "before": null,
+      "after": "838371d6a88595966148763c3eb06d7993a44609",
+      "status": "added"
+    },
+    {
+      "path": "slices/block-q2.json",
+      "before": "bd8d6005dfb66059bf99e7c342b8748efffe54a8",
+      "after": "3f35313132de0ad4011bd69c5f77e86b51116c80",
+      "status": "modified"
+    },
+    {
+      "path": "slices/cofactor-eight.json",
+      "before": "a28e992679d1c2341f56afaa5d40cffce93f7c3c",
+      "after": "ca278a665ef9361545a993eb3a85a37f7c2608a5",
+      "status": "modified"
+    },
+    {
+      "path": "slices/cofactor-mixed.json",
+      "before": "262568d16f05690f5a219e35bc30ebe1f28c1980",
+      "after": "34430433405214c32f02cf97ee1096ac82522567",
+      "status": "modified"
+    },
+    {
+      "path": "slices/collision-h3.json",
+      "before": "1a23176620aa84f24847eca1cbfbfb01affed55d",
+      "after": "a225bd16f6134544e9b004a6e03c86cecf057f71",
+      "status": "modified"
+    },
+    {
+      "path": "slices/completed-square-nambu-holdout.json",
+      "before": "5e124a18534a1d28d50a3bc6309a765de860f32e",
+      "after": "8d5b013071578be1a13b4e823ebea1288de6be2f",
+      "status": "modified"
+    },
+    {
+      "path": "slices/cone-ladder-linear.json",
+      "before": "cf77901287292dcb782390b4b61269aef33ffb65",
+      "after": "fbfbe3d98e23f8e3fac06706a50a7ca2e4dd6506",
+      "status": "modified"
+    },
+    {
+      "path": "slices/contact46006.json",
+      "before": "81d4e0ef8bed704a9af4b32f68f377fcb35dfbab",
+      "after": "a04cee6bd51c77f7f94eba2b62d0ff484ef65737",
+      "status": "modified"
+    },
+    {
+      "path": "slices/coupled-pair-rational-d4-strict.json",
+      "before": "ff7f8b6053f784b1f230e92594fbc4c8c758250a",
+      "after": "7c498ef61e75e56fa6dae11717873769aac89acd",
+      "status": "modified"
+    },
+    {
+      "path": "slices/crossed-ternary-asymmetric.json",
+      "before": "4542423e6dd45bb01a7a6aba73a5273efa5b1f8a",
+      "after": "21a40ccced476b726641f4af01910caf38061d47",
+      "status": "modified"
+    },
+    {
+      "path": "slices/curation.md",
+      "before": "857036028ca337002ab9b4be6bdeaad24e2e0b03",
+      "after": "ab84496c7d399de601e3eabb336e2d3964680a43",
+      "status": "modified"
+    },
+    {
+      "path": "slices/cycle-hesse.json",
+      "before": null,
+      "after": "6faf7b9d8231924d21298d0a2e2ee9f076838a93",
+      "status": "added"
+    },
+    {
+      "path": "slices/cycle-q2.json",
+      "before": "a0acca2aa80f58a526d1fbfed62a998e233587f0",
+      "after": "706e85b7f528eba4d5f2a920c6e8c5dcd759dc69",
+      "status": "modified"
+    },
+    {
+      "path": "slices/cycle-three.json",
+      "before": "a0acca2aa80f58a526d1fbfed62a998e233587f0",
+      "after": "706e85b7f528eba4d5f2a920c6e8c5dcd759dc69",
+      "status": "modified"
+    },
+    {
+      "path": "slices/cyclic-triple-fano.json",
+      "before": "a47b138c6629b32cec1129a169196bfeac24fbdb",
+      "after": "b40f61023661bf9c228f8f02db246560231d3bfd",
+      "status": "modified"
+    },
+    {
+      "path": "slices/cyclic-triple-residual.json",
+      "before": "a47b138c6629b32cec1129a169196bfeac24fbdb",
+      "after": "b40f61023661bf9c228f8f02db246560231d3bfd",
+      "status": "modified"
+    },
+    {
+      "path": "slices/dense-rational.json",
+      "before": "5d0af793618ef810f2da9c376a600813d2791599",
+      "after": "c9e59ccfb89bffed606f51b88fbe07c3e4e2a06f",
+      "status": "modified"
+    },
+    {
+      "path": "slices/diagonal-permutation.json",
+      "before": "312c124578c130827c00cf411481a73cc7dac407",
+      "after": "49953f9369816d6024bc9e34a7f8d56b9baca8b4",
+      "status": "modified"
+    },
+    {
+      "path": "slices/eight-plane-configuration.json",
+      "before": "7ef13a69bf6d0e5b8de4dea75002556b609035e1",
+      "after": "7847197c212e67cbe52181efa1e13fc1608a0add",
+      "status": "modified"
+    },
+    {
+      "path": "slices/f3-block-x0-quartic-strict.json",
+      "before": "2e8a9720680e169112963c1a86fabb96bc224fb2",
+      "after": "ac581e91099d31b3b3aa83760d3acb1121f19883",
+      "status": "modified"
+    },
+    {
+      "path": "slices/family-block-cube.json",
+      "before": "5247b6f10f989d2043df7e2de61f21e2d09af449",
+      "after": "c37ea29d891df03053780f071305d102c04461af",
+      "status": "modified"
+    },
+    {
+      "path": "slices/family-hesse-web.json",
+      "before": "b9cb8c72ff5ec232d91b341b9d0ae2f145ffd022",
+      "after": "5e738dc1d204584852f03554fe7184faf1cf9a4a",
+      "status": "modified"
+    },
+    {
+      "path": "slices/family-passive-contact.json",
+      "before": "d9137cb21f892176185b152147203f7c07b32943",
+      "after": "c83304b48570824ba3c1041cea854838bbf0285a",
+      "status": "modified"
+    },
+    {
+      "path": "slices/family-root-cube.json",
+      "before": "9a42ab3d2224d2ab277e83fd4b83fd02af9ceada",
+      "after": "8328d38587e0c076736768432b4d41fe88f48748",
+      "status": "modified"
+    },
+    {
+      "path": "slices/family-shear.json",
+      "before": "2f58568287f3bd9bc9fc871de05ccb5d30eda737",
+      "after": "6593f1bb9b0f9f21cc829163ade622eede926289",
+      "status": "modified"
+    },
+    {
+      "path": "slices/family-sylvester-norm.json",
+      "before": "d8f6d71756854dff02682a3f47d26ade6bac7f7a",
+      "after": "d7ba159fdc07babd784738e3cf74ad913f70fe5b",
+      "status": "modified"
+    },
+    {
+      "path": "slices/family-trace-zero.json",
+      "before": "abe94b8e05ee27537670f83d6401b59659804147",
+      "after": "9b4093b916da70de9d4e419022dd8a0e302cfa27",
+      "status": "modified"
+    },
+    {
+      "path": "slices/fermat-pair-rational-d4-strict.json",
+      "before": "1d2362d2fa365dc8b8199fadcb1f4e49b07b2904",
+      "after": "6a3421f3c9532ade7be0586a4b159c7c4bf044c5",
+      "status": "modified"
+    },
+    {
+      "path": "slices/fermat-q2.json",
+      "before": "1d2362d2fa365dc8b8199fadcb1f4e49b07b2904",
+      "after": "6a3421f3c9532ade7be0586a4b159c7c4bf044c5",
+      "status": "modified"
+    },
+    {
+      "path": "slices/fixed-witness-hesse-cofactor-d4-rational.json",
+      "before": "40c2adff82b02f9aa665fae644b12c65c5f934ad",
+      "after": "396240fde628b28e66db00388f0d15f8e356e7be",
+      "status": "modified"
+    },
+    {
+      "path": "slices/four-plus-two-residual.json",
+      "before": "8408047566be06de2fa03a902e6517d7acfeb14b",
+      "after": "02f7685f4fb02976953865c6d338350b3257166e",
+      "status": "modified"
+    },
+    {
+      "path": "slices/fourth-conic.json",
+      "before": null,
+      "after": "2f82e769ac10784309e7f9f1aa67092ba6948bdb",
+      "status": "added"
+    },
+    {
+      "path": "slices/hesse-radial-hesse-cofactor-d4-rational.json",
+      "before": "13613c0fb75611132fbb69c4ccb200d7cfd9be0b",
+      "after": "c7591642e1cf045ba9763e3a3eb2cc704a30b31c",
+      "status": "modified"
+    },
+    {
+      "path": "slices/hesse-triangle.json",
+      "before": "b06c551052590d1ab50ece1cefa8e96291352990",
+      "after": "25fb97fa722986491653b580fb0b5dcb7979cf7c",
+      "status": "modified"
+    },
+    {
+      "path": "slices/holdout-all-six.json",
+      "before": "ff8a9882c93e0225b861b373fc7487352776fc33",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "slices/holdout-bundle.json",
+      "before": "ff8a9882c93e0225b861b373fc7487352776fc33",
+      "after": "a33e9d5cbd28e5ecc8a6f140c2b22a4a5c605c7a",
+      "status": "modified"
+    },
+    {
+      "path": "slices/holdout-moving-branch.json",
+      "before": "8e7efffa65770a0b76c2a24183f2229286d6fb10",
+      "after": "9eb92713fa9e43de9d09fe444211d0708b28f248",
+      "status": "modified"
+    },
+    {
+      "path": "slices/holdout-p-y14.json",
+      "before": "ff8a9882c93e0225b861b373fc7487352776fc33",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "slices/holdout-p3.json",
+      "before": "ff8a9882c93e0225b861b373fc7487352776fc33",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "slices/holdout-q2.json",
+      "before": "ff8a9882c93e0225b861b373fc7487352776fc33",
+      "after": "a33e9d5cbd28e5ecc8a6f140c2b22a4a5c605c7a",
+      "status": "modified"
+    },
+    {
+      "path": "slices/holdout-ternary-deformation.json",
+      "before": "a4b5ffa88db2be9fcfe8315025ed1203294fe947",
+      "after": "4876f1c5cfd5a774719c7ef6a85b46c807d16f46",
+      "status": "modified"
+    },
+    {
+      "path": "slices/holdout-x0-x14-y0.json",
+      "before": "ff8a9882c93e0225b861b373fc7487352776fc33",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "slices/holdout-x0-y03-y12.json",
+      "before": "ff8a9882c93e0225b861b373fc7487352776fc33",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "slices/holdout-x04-p.json",
+      "before": "ff8a9882c93e0225b861b373fc7487352776fc33",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "slices/holdout-x1-y04-y1.json",
+      "before": "ff8a9882c93e0225b861b373fc7487352776fc33",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "slices/holdout-x12-p-y02.json",
+      "before": "ff8a9882c93e0225b861b373fc7487352776fc33",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "slices/holdout-x13-y13.json",
+      "before": "ff8a9882c93e0225b861b373fc7487352776fc33",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "slices/holdout.json",
+      "before": "ff8a9882c93e0225b861b373fc7487352776fc33",
+      "after": "a33e9d5cbd28e5ecc8a6f140c2b22a4a5c605c7a",
+      "status": "modified"
+    },
+    {
+      "path": "slices/klein-conjugate-invariant.json",
+      "before": "54001e211e50307246f7d8eb67435b28398a6270",
+      "after": "f7c061355f3886825bcd0ac42df8afdb69eb2461",
+      "status": "modified"
+    },
+    {
+      "path": "slices/klein-coupled-character.json",
+      "before": "1bda8a078e598a5517e6d50602dea2ee67dbf37b",
+      "after": "9325aeef56019fbdf2d69c3ac13e5f03bc43af87",
+      "status": "modified"
+    },
+    {
+      "path": "slices/klein-exchange-fixed.json",
+      "before": null,
+      "after": "f7c061355f3886825bcd0ac42df8afdb69eb2461",
+      "status": "added"
+    },
+    {
+      "path": "slices/klein-hesse.json",
+      "before": "7a6ae8ae8c7baa5d332fb6228dc3ba0da43fbe2b",
+      "after": "81765a78d89eea0e73b2cbcd94806929e8503666",
+      "status": "modified"
+    },
+    {
+      "path": "slices/klein-rational.json",
+      "before": "373f03bab3259fa05369933dbc5c435ad295aa2c",
+      "after": "3d00cfb60eee78d0d592ce16867ec934bb3fdda4",
+      "status": "modified"
+    },
+    {
+      "path": "slices/m3-coupled.json",
+      "before": "a2d61c50e52b9c7d0eedf29e143c15277cbf3042",
+      "after": "be15d3655b22566edd125d80e785707c7a975190",
+      "status": "modified"
+    },
+    {
+      "path": "slices/mixed-biweight.json",
+      "before": "b51b342b2a5990b4cf7cf18dcdf3397e8a4611fe",
+      "after": "0eaa7a56f51d937b347fa42bf7f842c54c038636",
+      "status": "modified"
+    },
+    {
+      "path": "slices/mixed-polar.json",
+      "before": "f1561aa4c10163487eaa80e2be42cb3a052c2ff1",
+      "after": "76d6aabb14d48bcecc132f8a8212910d5174e5b8",
+      "status": "modified"
+    },
+    {
+      "path": "slices/off-paired.json",
+      "before": "9c7ca58cbf2446a738f6ffb289b75be387ab9f58",
+      "after": "a82696170ad7bb6d134019fea9d994068aa80eae",
+      "status": "modified"
+    },
+    {
+      "path": "slices/one-reflection-skew.json",
+      "before": "98bfe443d6adfe9a92936cb72c710864bca19989",
+      "after": "db7107b2ae31b809a2ef1fe7f988846217b8a902",
+      "status": "modified"
+    },
+    {
+      "path": "slices/one-reflection-y2-sector.json",
+      "before": "e2ea9c8edeabef53118e54872822a198520a91cf",
+      "after": "b2ac2e834e2d7d1e2884cdb4782011538cb23cb8",
+      "status": "modified"
+    },
+    {
+      "path": "slices/one-reflection.json",
+      "before": "b2d556916459fea49a1ae9bd250c246a23b488f8",
+      "after": "2f4700d8cec59b7816eaceca4dab2da686c74867",
+      "status": "modified"
+    },
+    {
+      "path": "slices/passive-quadratic-d4-strict-rational.json",
+      "before": "10ca898b61eff7e3920a5507b83075730ba750a8",
+      "after": "6fd145b2fd7c6e2b5357f1175783bfa24d1f69c8",
+      "status": "modified"
+    },
+    {
+      "path": "slices/polarized-contact-coupled-d2.json",
+      "before": "f302929f036e4d02f2d4389e168292c61faa8dc1",
+      "after": "7022f80f334146e3a8c65d4a96dedcacfd8714da",
+      "status": "modified"
+    },
+    {
+      "path": "slices/polarized-contact-deformation-d2.json",
+      "before": "af2a81c2188fd144fc1a0d5fb14ea212eedf4403",
+      "after": "6c03094a536208e4e186b2f77eead48209ef98bd",
+      "status": "modified"
+    },
+    {
+      "path": "slices/polarized-k3-remainder.json",
+      "before": "0eaaeab0c4ed5092d2326e113c1e03e6804feb10",
+      "after": "1b19418774b10c92c059820fc820b2de84462556",
+      "status": "modified"
+    },
+    {
+      "path": "slices/quadratic-cubic-pullback.json",
+      "before": "3e309c81ade297831c7006e87e86a30eff9d91ea",
+      "after": "59d6c5a6c1faa9724b32d9c102fd4a9de4a2b432",
+      "status": "modified"
+    },
+    {
+      "path": "slices/quadric-contact-broken.json",
+      "before": "937a0ebf1984708c2fe16f14598faa8f405364f9",
+      "after": "bd2b272941821d10acdcd5d15dfa1d4502035454",
+      "status": "modified"
+    },
+    {
+      "path": "slices/quadric-contact-residual.json",
+      "before": "937a0ebf1984708c2fe16f14598faa8f405364f9",
+      "after": "bd2b272941821d10acdcd5d15dfa1d4502035454",
+      "status": "modified"
+    },
+    {
+      "path": "slices/rank-one-biquartic.json",
+      "before": "57e5575d9afe0d639467dc2d94bb7e83966f17e0",
+      "after": "f5befab223d7fa4bbc7b4725be790067ba035aa1",
+      "status": "modified"
+    },
+    {
+      "path": "slices/reflection-coupled-fano.json",
+      "before": "f2152ffa7b0e53cc52a34a4d183846b37f82b303",
+      "after": "b0e9d1c9b033d5a71838b6c386ab6e19c2809f1e",
+      "status": "modified"
+    },
+    {
+      "path": "slices/reflection-coupled-residual.json",
+      "before": "f2152ffa7b0e53cc52a34a4d183846b37f82b303",
+      "after": "b0e9d1c9b033d5a71838b6c386ab6e19c2809f1e",
+      "status": "modified"
+    },
+    {
+      "path": "slices/reflection-k3-swap.json",
+      "before": null,
+      "after": "882a33daa6cc6d84cd418841b39bf095b5dd2d3d",
+      "status": "added"
+    },
+    {
+      "path": "slices/short-power-five.json",
+      "before": null,
+      "after": "a0547bbe968dac0d140c6289facf945f19f32978",
+      "status": "added"
+    },
+    {
+      "path": "slices/short-power-presentation.json",
+      "before": "648b0d3dd8663d0bca85a5bc07cccad2c71a583f",
+      "after": "1286a855b943d75c756e74951ab5caaa7fb37724",
+      "status": "modified"
+    },
+    {
+      "path": "slices/split-ternary-q2.json",
+      "before": "4991c9bbbdcaf207aadd46c73f81263a6645785a",
+      "after": "3f4c0d4acc0b4df689a068a16fe8b95020bf6b97",
+      "status": "modified"
+    },
+    {
+      "path": "slices/symmetric-sextic-residual.json",
+      "before": "4eeb52a4fe4650ecc7acd0e3ff098d2948e2ef47",
+      "after": "7fae1f01fca01299dc268a27c9b692e04d2d6be8",
+      "status": "modified"
+    },
+    {
+      "path": "slices/ternary-collision-cb-d2.json",
+      "before": "68e4a9a09ce422958e3f583cf30b6fbdc99329c6",
+      "after": "e5fbd770e9e6efd8b8013c98e0c02b8d79d16ea0",
+      "status": "modified"
+    },
+    {
+      "path": "slices/ternary-collision-cbp-d2.json",
+      "before": "cfdb113336ad019241154ee72cca80c0280cab1b",
+      "after": "5af9a2c75531c1b274230e485bf4a132e9baf671",
+      "status": "modified"
+    },
+    {
+      "path": "slices/ternary-tangent-residual-h2-d2.json",
+      "before": "25389011f67373c69a33575beed5f65deb21378a",
+      "after": "892046b1eb7e7857685c793f2bfc9fe53156f221",
+      "status": "modified"
+    },
+    {
+      "path": "slices/three-block-rational-d4-strict.json",
+      "before": "7133874d1dc18746b78bf3bc1a5f011209ec8360",
+      "after": "bfde5ec0b62ccfeefa5bfa536259d79c643a15f8",
+      "status": "modified"
+    },
+    {
+      "path": "slices/tie-offblock-ytype-d4-strict-rational.json",
+      "before": "75ffe60212f1dfc9745a79590ef4e92f0dac8fb0",
+      "after": "7454c527f02ef0bb0ea821c3a9e336fcdb6b1f7d",
+      "status": "modified"
+    },
+    {
+      "path": "slices/tie-singleton-3odd-strict.json",
+      "before": "dd8d307add0240fd75a380de583852039fbf28f6",
+      "after": "fd3820384219565f61eb50884d5e76b82d15b2f3",
+      "status": "modified"
+    },
+    {
+      "path": "slices/triple-deck-k3.json",
+      "before": null,
+      "after": "ac819940658b089fb7433564c3dbdb1a0f754a78",
+      "status": "added"
+    },
+    {
+      "path": "slices/two-reflection-cubic-surface-d2.json",
+      "before": "f4e927906359e6a46eee78b331e24fde1a45b14f",
+      "after": "0267e1eb3f5071fc39ca550bdbe1ad289fc4337d",
+      "status": "modified"
+    },
+    {
+      "path": "slices/two-ternary-dense-two-odd-hessian-d48.json",
+      "before": "2a547e22e5c3b8b1899241405e739097faec8f22",
+      "after": "00a462f6ef56baa79a7874ce43fa801124f4d964",
+      "status": "modified"
+    },
+    {
+      "path": "slices/twoblock-cubic.json",
+      "before": "f34372205571f2dca221d7332a042ef0beb1abea",
+      "after": "97c879eb07847a1fd16ae8f13a33457fcfada301",
+      "status": "modified"
+    },
+    {
+      "path": "slices/twoties-crossblock-hesse-cofactor-d4-rational.json",
+      "before": "8a6ec4b3f1f7d7565cf7203c189f2e9ba92223ee",
+      "after": "5e52c63e19bd13ce4cad5bc79c4606cc7a25eeb4",
+      "status": "modified"
+    },
+    {
+      "path": "slices/twoties-tie2-x2-quartic-strict.json",
+      "before": "97b2a4f7d0909392f39ed6a4db0b7a2584731143",
+      "after": "8cefad4510b16a7540dca3b81011cd1e11e0abe1",
+      "status": "modified"
+    },
+    {
+      "path": "slices/xtype-sparse-rational-1m142.json",
+      "before": "8040a23433be1dc38cfa530bb9acae1e3f2c8b5a",
+      "after": "cc839b4b642015d88207a9dfb3e6b3d23b2a2e5a",
+      "status": "modified"
+    },
+    {
+      "path": "slices/xtype-strict-rational-113.json",
+      "before": "9cc592620f64f30059e40ac49019643757ec27dc",
+      "after": "35f049e736b0f56ac51ea65083ffd81c7a2cd828",
+      "status": "modified"
+    },
+    {
+      "path": "slices/ytype-companion-231-d4-strict-rational.json",
+      "before": "520480407f3b0b385f15280b55937999e5609f99",
+      "after": "a7c842e4cb89a22b321e765169b7e5e34a9bd490",
+      "status": "modified"
+    },
+    {
+      "path": "slices/ytype-companion-fiberA-d4-strict-rational.json",
+      "before": "04b9958378aa4d0bdeb6d9a9ac16cddea06ffb7e",
+      "after": "c432bddaa465725bf2a17ea03ccb87526f3fe16c",
+      "status": "modified"
+    }
+  ]
+}

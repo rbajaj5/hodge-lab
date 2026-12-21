@@ -1,0 +1,222 @@
+{
+  "scope": "Bounded monitoring and notebook maintenance; no mathematical replay",
+  "observed_utc": "2026-12-21T16:20:25Z",
+  "upstream_before": "3adac4a18d4a56afcaeabfce6debef19172195b7",
+  "upstream_head": "08c60716ccb07da4936486772b73a5308090c139",
+  "notebook_parent": "8c48dc3c7d24a0ba6b05ca33467b0325ae6da763",
+  "counts": {
+    "targets": 80,
+    "published_acceptances": 66,
+    "without_acceptance": 14,
+    "added_targets": 6,
+    "retired_accepted_targets": 9,
+    "new_acceptances": 3
+  },
+  "contribution_tally": {
+    "discussion_contributions": 30,
+    "closed_maintenance_prs": 1,
+    "accepted_authored_solves": 0
+  },
+  "changes": {
+    "commits": 29,
+    "files": 307,
+    "added": 129,
+    "removed": 72,
+    "modified": 106,
+    "retained_target_blobs_changed": 0,
+    "retained_acceptance_blobs_changed": 0,
+    "retained_proof_manifest_blobs_changed": 0
+  },
+  "discussion_coverage": {
+    "before_directory": "C:\\Users\\anaxe\\Documents\\Codex\\2026-10-16\\what-is-hodge-theory-by-the\\work\\discussion-monitor\\20261219T224625Z",
+    "current_directory": "C:\\Users\\anaxe\\Documents\\Codex\\2026-10-16\\what-is-hodge-theory-by-the\\work\\discussion-monitor\\20261221T162025Z",
+    "threads": 14,
+    "comments": 70,
+    "replies": 31,
+    "complete_pagination": true,
+    "ids_timestamps_authors_urls_body_hashes_parent_thread_identity_unchanged": true,
+    "thread_metadata_and_bodies_unchanged": true
+  },
+  "baseline_files": {
+    "heads_before": "repository-baseline-before-20261221T162025Z.json",
+    "heads_current": "repository-heads-20261221T162026Z.json",
+    "discussions_before": "baseline-before-20261221T162025Z.json",
+    "discussion_snapshot": "20261221T162025Z",
+    "policy_before": "repository-policy-baseline-before-20261221T162025Z.json"
+  },
+  "review_handoffs_consumed": [
+    "acceptances-review.json",
+    "catalogue-review.json",
+    "maintenance-review.json"
+  ],
+  "receipt_scope": "Original source-bound protected reports, later maintenance CI, owner merge and acceptance publication remain distinct. No local proof validation.",
+  "access_limitations": {
+    "initialTLSFailures": [
+      {
+        "label": "new",
+        "path": "data/holdout/provenance.json",
+        "error": "Get \"https://api.github.com/repos/hodge-computer/sextics/contents/data/holdout/provenance.json?ref=08c60716ccb07da4936486772b73a5308090c139\": net/http: TLS handshake timeout\n",
+        "returncode": 1
+      },
+      {
+        "label": "new",
+        "path": "data/holdout/acceptance.json",
+        "error": "Get \"https://api.github.com/repos/hodge-computer/sextics/contents/data/holdout/acceptance.json?ref=08c60716ccb07da4936486772b73a5308090c139\": net/http: TLS handshake timeout\n",
+        "returncode": 1
+      },
+      {
+        "label": "new",
+        "path": "data/holdout/solution.md",
+        "error": "Get \"https://api.github.com/repos/hodge-computer/sextics/contents/data/holdout/solution.md?ref=08c60716ccb07da4936486772b73a5308090c139\": net/http: TLS handshake timeout\n",
+        "returncode": 1
+      },
+      {
+        "label": "old",
+        "path": "data/holdout-all-six/acceptance.json",
+        "error": "Get \"https://api.github.com/repos/hodge-computer/sextics/contents/data/holdout-all-six/acceptance.json?ref=3adac4a18d4a56afcaeabfce6debef19172195b7\": net/http: TLS handshake timeout\n",
+        "returncode": 1
+      }
+    ],
+    "allRecovered": true,
+    "supplementManifest": "catalogue/fetch-manifest-supplement.json",
+    "authFailures": [],
+    "localOutputFailure": "Initial summary printing raised UnicodeEncodeError in cp1252 for U+2264; fetched files were retained in UTF-8. Subsequent Python stdout was explicitly UTF-8."
+  },
+  "publication_scope": "Hodge Lab only; commit and remote readback recorded separately after normal push",
+  "files": [
+    {
+      "path": "acceptances-review.json",
+      "sha256": "4db8034dcc203ed3426d872e22859cab9de4a99991868d9e1aeca6b917fee411",
+      "source": "work\\discussion-monitor\\context-20261221T162025Z\\acceptances-review.json",
+      "source_sha256": "a1fc1dd4af6b66070d51c43019d07bc746e3461eb966b3431b923222fb511502",
+      "normalization": "UTF-8 CRLF to LF only"
+    },
+    {
+      "path": "catalogue-review.json",
+      "sha256": "34955f9b8f72e4390815523b1db8fcb456197ba138741cc8aec2889edf35ee54",
+      "source": "work\\discussion-monitor\\context-20261221T162025Z\\catalogue-review.json",
+      "source_sha256": "804a816ae2fc2efd163d958bab19226b977049c1297333c946c1c5c64d9e4849",
+      "normalization": "UTF-8 CRLF to LF only"
+    },
+    {
+      "path": "maintenance-review.json",
+      "sha256": "f0cb84710a5f3363e0d1c2e7fc3392511997316dfffcb48258d08888d61cb357",
+      "source": "work\\discussion-monitor\\context-20261221T162025Z\\maintenance-review.json"
+    },
+    {
+      "path": "complete-tree-comparison.json",
+      "sha256": "db253cbe9e7fd0ec72526e31df8d2b2a4023d989044103239b8b8af159f9508e",
+      "source": "work\\discussion-monitor\\context-20261221T162025Z\\complete-tree-comparison.json"
+    },
+    {
+      "path": "discussion-identity-check.json",
+      "sha256": "9b2df43f621f767eebd6ee5ab283717fa74cc7d30bcd9a25a25f555f380f7884",
+      "source": "work\\discussion-monitor\\context-20261221T162025Z\\discussion-identity-check.json"
+    },
+    {
+      "path": "receipts/pr-345-report.json",
+      "sha256": "6007e0c93cdc49f9a7d8e7c3133d29a387efe9d9f4d3a64dce946947f74f14b4",
+      "source": "work\\discussion-monitor\\context-20261221T162025Z\\acceptances\\pr-345-report-text\\report.json"
+    },
+    {
+      "path": "acceptances/klein-exchange-fixed.json",
+      "sha256": "9c41443444d79d29976956f093d2750c99fb8ea671a18d636f571d2840c28df6",
+      "source": "work\\discussion-monitor\\context-20261221T162025Z\\acceptances\\klein-exchange-fixed-current-acceptance.json"
+    },
+    {
+      "path": "receipts/pr-346-report.json",
+      "sha256": "a0af4d4a019f3a927230bb3f20d88e0905e5b6bb09e3128c6ab81bc84d4a8b4d",
+      "source": "work\\discussion-monitor\\context-20261221T162025Z\\acceptances\\pr-346-report-text\\report.json"
+    },
+    {
+      "path": "acceptances/triple-deck-k3.json",
+      "sha256": "6823a91afc74483fcbe1343e6452e9d44b6335e7e4a5e6b8ba976f1ac8aa0a66",
+      "source": "work\\discussion-monitor\\context-20261221T162025Z\\acceptances\\triple-deck-k3-current-acceptance.json"
+    },
+    {
+      "path": "receipts/pr-347-report.json",
+      "sha256": "d37e0636c535ad60b3451b6008c7442a9eba1bd365037a870ed026d14d80c6e9",
+      "source": "work\\discussion-monitor\\context-20261221T162025Z\\acceptances\\pr-347-report-text\\report.json"
+    },
+    {
+      "path": "acceptances/short-power-five.json",
+      "sha256": "8c6381f1c40139d1cbbaa6bcd678acc19f5094a20c30b9b315c154f6381337a1",
+      "source": "work\\discussion-monitor\\context-20261221T162025Z\\acceptances\\short-power-five-current-acceptance.json"
+    },
+    {
+      "path": "retired-acceptances/holdout-all-six.json",
+      "sha256": "bce1ba0c2555f1a611f78dc3c894182fef474b3f4de03deb5218dc02c8c1a0c1",
+      "source": "work\\discussion-monitor\\context-20261221T162025Z\\catalogue\\old\\data\\holdout-all-six\\acceptance.json",
+      "source_sha256": "7575fa9a3d54cd571e312c52f8ca817baf1747e394bb774af8f87d33600d6139",
+      "normalization": "UTF-8 CRLF to LF only"
+    },
+    {
+      "path": "retired-acceptances/holdout-p-y14.json",
+      "sha256": "bfe84f15b34a95d9e06990c2f5f83ad58b780db216b9b276514ba8c5831a9de2",
+      "source": "work\\discussion-monitor\\context-20261221T162025Z\\catalogue\\old\\data\\holdout-p-y14\\acceptance.json",
+      "source_sha256": "e0322602062f18bd06aa06d4fee925e034c7de04094917369c1ea489ea195158",
+      "normalization": "UTF-8 CRLF to LF only"
+    },
+    {
+      "path": "retired-acceptances/holdout-p3.json",
+      "sha256": "10be3378c597ba5b04fc0587272bf5011adc532425831c20fef432157248e03b",
+      "source": "work\\discussion-monitor\\context-20261221T162025Z\\catalogue\\old\\data\\holdout-p3\\acceptance.json",
+      "source_sha256": "7bf2c0a183b3174c97de753e48884277e92c212d62a2bde289464f69870fb34d",
+      "normalization": "UTF-8 CRLF to LF only"
+    },
+    {
+      "path": "retired-acceptances/holdout-x0-x14-y0.json",
+      "sha256": "bd3eafba838ba8a6b863c0d4355c340db8744b40b6485053f047c146280aac6e",
+      "source": "work\\discussion-monitor\\context-20261221T162025Z\\catalogue\\old\\data\\holdout-x0-x14-y0\\acceptance.json",
+      "source_sha256": "e2214c31259da37fc21853a596dbe474d9dc03a1981b971491060db1a6e2674e",
+      "normalization": "UTF-8 CRLF to LF only"
+    },
+    {
+      "path": "retired-acceptances/holdout-x0-y03-y12.json",
+      "sha256": "2005c0b413c8c8459b3f0f121a7704feb21c2e48d896c4a9b950abfe43ccc1d4",
+      "source": "work\\discussion-monitor\\context-20261221T162025Z\\catalogue\\old\\data\\holdout-x0-y03-y12\\acceptance.json",
+      "source_sha256": "b5d718dd3de096e20bd5049115bc49f90863d64ab0cb7d42ec06c1429c535e4c",
+      "normalization": "UTF-8 CRLF to LF only"
+    },
+    {
+      "path": "retired-acceptances/holdout-x04-p.json",
+      "sha256": "2f07209f76560f364212399d0ffd9c5ee45e8a26f552f8ca5e4deb9c3b03480b",
+      "source": "work\\discussion-monitor\\context-20261221T162025Z\\catalogue\\old\\data\\holdout-x04-p\\acceptance.json",
+      "source_sha256": "e961d5366d83948e8089404d564e693bafafdab4fec2d5544270180967d426d6",
+      "normalization": "UTF-8 CRLF to LF only"
+    },
+    {
+      "path": "retired-acceptances/holdout-x1-y04-y1.json",
+      "sha256": "c354e2fbe66c3ff9f39bc9792bc897d418a4b5a13c46763c0ed6f74a4ef88c92",
+      "source": "work\\discussion-monitor\\context-20261221T162025Z\\catalogue\\old\\data\\holdout-x1-y04-y1\\acceptance.json",
+      "source_sha256": "97648c145f4c335686e528495d25bcb3f93ba682c0634f8cb361c4a766b573e1",
+      "normalization": "UTF-8 CRLF to LF only"
+    },
+    {
+      "path": "retired-acceptances/holdout-x12-p-y02.json",
+      "sha256": "161cc3003bf388202bda697a15325db9cb6ec7c3b5cb7936faa9a622d9a69834",
+      "source": "work\\discussion-monitor\\context-20261221T162025Z\\catalogue\\old\\data\\holdout-x12-p-y02\\acceptance.json",
+      "source_sha256": "506f31e24551ab8c852e3b117a4dc6a8d59c1819a3c4026a4414fd6f563c8cb4",
+      "normalization": "UTF-8 CRLF to LF only"
+    },
+    {
+      "path": "retired-acceptances/holdout-x13-y13.json",
+      "sha256": "6ce45a9095b312a2b3389892a5a32c2b79bd2519d3aecf2a151f83b4c4c86ab5",
+      "source": "work\\discussion-monitor\\context-20261221T162025Z\\catalogue\\old\\data\\holdout-x13-y13\\acceptance.json",
+      "source_sha256": "dd966bf3092df2ccc500ddbbc61e42036d97c5119955cced4ac09aa70f3b27bd",
+      "normalization": "UTF-8 CRLF to LF only"
+    },
+    {
+      "path": "artifact-digest-verification.json",
+      "sha256": "cb008b27f3ef29071262b2081ef62df4a0602d2286a6657600cb48406ae58564",
+      "source": "work\\discussion-monitor\\context-20261221T162025Z\\acceptances\\artifact-digest-verification.json",
+      "source_sha256": "fdf47226ca751c0f77e62cdf3e771b49a8981a3f6717f1e4ba48f033910ac0fc",
+      "normalization": "UTF-8 CRLF to LF only"
+    },
+    {
+      "path": "policy-pins.json",
+      "sha256": "2db0bb5e379942ac6ee4d6f55c034597456eba3f7f930f691da7121747df278a",
+      "source": "work\\discussion-monitor\\repository-policy-20261221T162025Z.json"
+    }
+  ]
+}

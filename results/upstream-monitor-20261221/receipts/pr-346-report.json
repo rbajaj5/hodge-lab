@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 2,
+  "mode": "live",
+  "instanceId": "triple-deck-k3",
+  "pullRequest": 346,
+  "githubLogin": "kejace",
+  "baseCommit": "c04ff1ecd8fc8a45ce32322077954d95c0d442b9",
+  "headCommit": "3b101a260c62acd8f8af7ef2f59d654c094e9ee5",
+  "checkedAt": "2026-12-21T04:21:50.778995+00:00",
+  "companionFiles": [
+    "formal/lean/HodgeComputer/Constructions/DoubleOctic/PoleReduction.lean"
+  ],
+  "libraryModules": [
+    "HodgeComputer.Constructions.DoubleOctic.PoleReduction"
+  ],
+  "leanVersion": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "kernelReplay": true,
+  "axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "witnessChecked": false,
+  "theorem": "Submission.certificate",
+  "sandbox": "docker-no-network",
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "result": "lean-checked-awaiting-owner"
+}

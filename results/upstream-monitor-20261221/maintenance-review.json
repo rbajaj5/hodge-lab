@@ -1,0 +1,502 @@
+{
+  "kind": "bounded maintenance status review",
+  "repository": "hodge-computer/sextics",
+  "base": "3adac4a18d4a56afcaeabfce6debef19172195b7",
+  "head": "08c60716ccb07da4936486772b73a5308090c139",
+  "scope": "PR335/344/348 and seven open-target motivation changes; source/metadata monitoring only",
+  "limits": [
+    "No repository code, verifier, build or Lean execution; no mathematical proof checking or new research.",
+    "No notebook edits, upstream writes, or messages to upstream contributors.",
+    "New target catalogue and original acceptance review delegated elsewhere."
+  ],
+  "findings": [
+    {
+      "id": "relative-exactness",
+      "pr": 335,
+      "attribution": "benediamond; prepared with ChatGPT assistance",
+      "classification": "new book claims; not independently verified",
+      "summary": "Adds iterated coefficient-extraction and bottom-Hodge/Jacobian tests of relative exactness on hypersurface pencils, allowing arbitrary poles and bad reduction of a putative primitive.",
+      "qualifications": [
+        "The parameter is held fixed; relative nonexactness does not exclude a derivative along the base.",
+        "The all-pencils conclusion requires both displayed maps invertible under the stated reduction hypotheses; a successful hyperplane also yields a very-general-hyperplane conclusion.",
+        "Parity already forces the necessary valuation growth on the original even-sextic chart independently of exactness, so that growth is not itself a certificate or an obstruction."
+      ],
+      "sources": [
+        {
+          "path": "docs/01-certificates.md",
+          "commit": "08c60716ccb07da4936486772b73a5308090c139",
+          "blob_sha": "ec8cf04fed74bffaae760ad7d431e51e2b4c351b",
+          "line_start": 581,
+          "line_end": 648,
+          "url": "https://github.com/hodge-computer/sextics/blob/08c60716ccb07da4936486772b73a5308090c139/docs/01-certificates.md#L581-L648"
+        }
+      ]
+    },
+    {
+      "id": "klein-existence-status-transition",
+      "pr": 344,
+      "attribution": "benediamond; OpenAI Codex assistance; builds on fqlx's dihedral coordinates and accepted conjugate-Klein construction",
+      "classification": "observed documented status transition, with unverified book theorem",
+      "summary": "Replaces the earlier degree-ten-chart limitation as the endpoint: a complementary ratio-of-sums pencil supplies an octic for the invariant character. The PR set existenceKnown=true and changed provenance to certificate existence for klein-exchange-fixed.",
+      "qualifications": [
+        "At PR344 merge the formal problem was explicitly still open. The later accepted Klein proof belongs to PR345/346/347 review and must not be confused with PR344's existence-only change.",
+        "The book theorem assumes a smooth sextic invariant under the specified dihedral g,j,tau actions and covers the 21-coefficient system. Its all-invariant conclusion combines both pencils with paired signs.",
+        "The old degree-ten presentation still falls outside the degree-eight theorem; the new construction changes the presentation rather than claiming that degree ten was covered."
+      ],
+      "sources": [
+        {
+          "path": "docs/03b-weighted-threefolds.md",
+          "commit": "08c60716ccb07da4936486772b73a5308090c139",
+          "blob_sha": "8392f3ef1652d099f939c89ae6b768c3f20b5b8f",
+          "line_start": 634,
+          "line_end": 651,
+          "url": "https://github.com/hodge-computer/sextics/blob/08c60716ccb07da4936486772b73a5308090c139/docs/03b-weighted-threefolds.md#L634-L651"
+        },
+        {
+          "url": "https://github.com/hodge-computer/sextics/pull/344",
+          "head": "be410126978db36539bc28b40006df786b0a8533",
+          "local_evidence": "maintenance/pr-344.json and maintenance/pr-344-patch.json"
+        }
+      ]
+    },
+    {
+      "id": "fixed-fourfold-support-bound",
+      "pr": 344,
+      "attribution": "benediamond; OpenAI Codex assistance",
+      "classification": "book necessary-condition claims; not independently verified",
+      "summary": "Adds a divided-Frobenius orbit bound for the amount of (3,1) cohomology carried by a specified divisor supporting one pole-two residue on a fixed smooth even sextic fourfold.",
+      "qualifications": [
+        "Coefficients may lie in a finitely generated field over Q; the selected p-adic embedding must preserve their algebraic relations and give good reduction of the equation, with p>=7.",
+        "No reduction hypothesis on the divisor is imposed.",
+        "Bounds on disjoint character spaces may be added; bounds on the same space only give their maximum.",
+        "Even an orbit filling the top filtered space may leave an orthogonal (2,2) part.",
+        "These are lower bounds conditional on support existing; they neither construct support nor prove certificate nonexistence."
+      ],
+      "applications": [
+        {
+          "target": "fourth-conic",
+          "bound": 208,
+          "source": {
+            "path": "data/fourth-conic/why.md",
+            "commit": "08c60716ccb07da4936486772b73a5308090c139",
+            "blob_sha": "7b66408aa5ff30d620cc93b03dc29fa4b0cefdf8",
+            "line_start": 38,
+            "line_end": 42,
+            "url": "https://github.com/hodge-computer/sextics/blob/08c60716ccb07da4936486772b73a5308090c139/data/fourth-conic/why.md#L38-L42"
+          }
+        },
+        {
+          "target": "cycle-hesse",
+          "bound": 12,
+          "source": {
+            "path": "data/cycle-hesse/why.md",
+            "commit": "08c60716ccb07da4936486772b73a5308090c139",
+            "blob_sha": "392e64b8a68c419ad3566313a6998057ca4e4164",
+            "line_start": 16,
+            "line_end": 18,
+            "url": "https://github.com/hodge-computer/sextics/blob/08c60716ccb07da4936486772b73a5308090c139/data/cycle-hesse/why.md#L16-L18"
+          }
+        },
+        {
+          "target": "cyclic-triple-residual",
+          "bound": 67,
+          "source": {
+            "path": "data/cyclic-triple-residual/why.md",
+            "commit": "08c60716ccb07da4936486772b73a5308090c139",
+            "blob_sha": "4008e7c7acef0dfa149323582454bc59f03bfb97",
+            "line_start": 24,
+            "line_end": 29,
+            "url": "https://github.com/hodge-computer/sextics/blob/08c60716ccb07da4936486772b73a5308090c139/data/cyclic-triple-residual/why.md#L24-L29"
+          }
+        },
+        {
+          "target": "reflection-coupled-residual",
+          "bound": 126,
+          "source": {
+            "path": "data/reflection-coupled-residual/why.md",
+            "commit": "08c60716ccb07da4936486772b73a5308090c139",
+            "blob_sha": "910e9e604acb48beaca745892cfac1fcba906112",
+            "line_start": 20,
+            "line_end": 20,
+            "url": "https://github.com/hodge-computer/sextics/blob/08c60716ccb07da4936486772b73a5308090c139/data/reflection-coupled-residual/why.md#L20-L20"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "path": "docs/03-geometric-support.md",
+          "commit": "08c60716ccb07da4936486772b73a5308090c139",
+          "blob_sha": "8c1278b98e893f1a0cda2aa156fdbdf20df8f197",
+          "line_start": 413,
+          "line_end": 447,
+          "url": "https://github.com/hodge-computer/sextics/blob/08c60716ccb07da4936486772b73a5308090c139/docs/03-geometric-support.md#L413-L447"
+        },
+        {
+          "path": "docs/03-geometric-support.md",
+          "commit": "08c60716ccb07da4936486772b73a5308090c139",
+          "blob_sha": "8c1278b98e893f1a0cda2aa156fdbdf20df8f197",
+          "line_start": 481,
+          "line_end": 487,
+          "url": "https://github.com/hodge-computer/sextics/blob/08c60716ccb07da4936486772b73a5308090c139/docs/03-geometric-support.md#L481-L487"
+        }
+      ]
+    },
+    {
+      "id": "reflection-k3-spin-scope",
+      "pr": 344,
+      "attribution": "benediamond; OpenAI Codex assistance",
+      "classification": "correspondence-source restriction claimed in motivation",
+      "summary": "For the specified adjoint Hodge structure, a product-of-curves source is claimed to require both Jacobians to contain the same simple 32-dimensional spin abelian factor; an H2 abelian source requires two copies.",
+      "qualifications": [
+        "The text explicitly says this places no genus bound on arbitrary supporting divisors.",
+        "Algebraic realization of the adjoint inclusion is presented as sufficient, not supplied as a certificate for this target."
+      ],
+      "sources": [
+        {
+          "path": "data/reflection-k3-swap/why.md",
+          "commit": "08c60716ccb07da4936486772b73a5308090c139",
+          "blob_sha": "5074bae498c5989f1ec7b9d9773e16432efaddc9",
+          "line_start": 34,
+          "line_end": 40,
+          "url": "https://github.com/hodge-computer/sextics/blob/08c60716ccb07da4936486772b73a5308090c139/data/reflection-k3-swap/why.md#L34-L40"
+        }
+      ]
+    },
+    {
+      "id": "shared-formal-maintenance",
+      "pr": 348,
+      "attribution": "benediamond; OpenAI Codex assistance; consolidates kejace's three accepted proofs, using the earlier strategy of fqlx and prior work of benediamond and other credited contributors",
+      "classification": "observed changed-file and CI scope; no proof verification",
+      "summary": "Extracts PrimeMoments, FermatShifts, PivotTranslation and MovingLift, refactors the three maintained applications, and indexes the existing PoleReduction theorem.",
+      "qualifications": [
+        "The three protected targets and acceptance records are said to be unchanged by this PR; root separately checked retained target/acceptance/proof equality.",
+        "The broad family theorems and higher-dimensional arguments are book claims, not an inference from these Lean CI jobs.",
+        "Original acceptance receipts bind their original submitted heads and trusted base. PR348 CI is maintenance evidence at a4d602ea7024b04149ccd923cf7032ec87c8be69 only."
+      ],
+      "sources": [
+        {
+          "url": "https://github.com/hodge-computer/sextics/pull/348",
+          "head": "a4d602ea7024b04149ccd923cf7032ec87c8be69",
+          "local_evidence": "maintenance/pr-348.json; maintenance/pr-348-patch.json"
+        }
+      ]
+    },
+    {
+      "id": "new-family-scope",
+      "pr": 348,
+      "attribution": "benediamond; OpenAI Codex assistance; building on kejace/fqlx work as credited in PR348",
+      "classification": "new book claims; not independently verified",
+      "summary": "Adds pole reduction from an arbitrary rational divergence for prime F and positive q, connected-frame propagation across any number of pole levels, normal-derivative treatment for a moving octic numerator, multiparameter determinant/homotopy and Cartier tests, and three-deck/common-quadratic family theorems.",
+      "qualifications": [
+        "A nonzero relation must be shown in the polynomial/formal frame before rational realization; the two notions are explicitly distinguished.",
+        "Higher-dimensional parameter projection must kill all parameter derivatives; its determinant criterion includes the stated codimension condition.",
+        "The weaker product-kernel D0 hypothesis serves only its invariant sector; three independent cubic decks serve all tau-invariant cohomology on smooth members.",
+        "The common-quadratic theorem assumes the displayed family with an even sextic A(X,u), even quadratic T(X,u), and binary B2,B4,B6; its all-target support claim is for smooth complex members.",
+        "Projective/quotient dimensions claimed are 43/26 for three independent decks and 74/57 for the common-quadratic family. The D0-only locus is 51/34 and serves a specified sector."
+      ],
+      "sources": [
+        {
+          "path": "docs/01-certificates.md",
+          "commit": "08c60716ccb07da4936486772b73a5308090c139",
+          "blob_sha": "ec8cf04fed74bffaae760ad7d431e51e2b4c351b",
+          "line_start": 394,
+          "line_end": 415,
+          "url": "https://github.com/hodge-computer/sextics/blob/08c60716ccb07da4936486772b73a5308090c139/docs/01-certificates.md#L394-L415"
+        },
+        {
+          "path": "docs/03b-weighted-threefolds.md",
+          "commit": "08c60716ccb07da4936486772b73a5308090c139",
+          "blob_sha": "8392f3ef1652d099f939c89ae6b768c3f20b5b8f",
+          "line_start": 539,
+          "line_end": 550,
+          "url": "https://github.com/hodge-computer/sextics/blob/08c60716ccb07da4936486772b73a5308090c139/docs/03b-weighted-threefolds.md#L539-L550"
+        },
+        {
+          "path": "docs/03b-weighted-threefolds.md",
+          "commit": "08c60716ccb07da4936486772b73a5308090c139",
+          "blob_sha": "8392f3ef1652d099f939c89ae6b768c3f20b5b8f",
+          "line_start": 571,
+          "line_end": 629,
+          "url": "https://github.com/hodge-computer/sextics/blob/08c60716ccb07da4936486772b73a5308090c139/docs/03b-weighted-threefolds.md#L571-L629"
+        },
+        {
+          "path": "docs/03b-weighted-threefolds.md",
+          "commit": "08c60716ccb07da4936486772b73a5308090c139",
+          "blob_sha": "8392f3ef1652d099f939c89ae6b768c3f20b5b8f",
+          "line_start": 929,
+          "line_end": 947,
+          "url": "https://github.com/hodge-computer/sextics/blob/08c60716ccb07da4936486772b73a5308090c139/docs/03b-weighted-threefolds.md#L929-L947"
+        },
+        {
+          "path": "docs/03b-weighted-threefolds.md",
+          "commit": "08c60716ccb07da4936486772b73a5308090c139",
+          "blob_sha": "8392f3ef1652d099f939c89ae6b768c3f20b5b8f",
+          "line_start": 977,
+          "line_end": 983,
+          "url": "https://github.com/hodge-computer/sextics/blob/08c60716ccb07da4936486772b73a5308090c139/docs/03b-weighted-threefolds.md#L977-L983"
+        },
+        {
+          "path": "docs/03b-weighted-threefolds.md",
+          "commit": "08c60716ccb07da4936486772b73a5308090c139",
+          "blob_sha": "8392f3ef1652d099f939c89ae6b768c3f20b5b8f",
+          "line_start": 1022,
+          "line_end": 1031,
+          "url": "https://github.com/hodge-computer/sextics/blob/08c60716ccb07da4936486772b73a5308090c139/docs/03b-weighted-threefolds.md#L1022-L1031"
+        },
+        {
+          "path": "docs/03b-weighted-threefolds.md",
+          "commit": "08c60716ccb07da4936486772b73a5308090c139",
+          "blob_sha": "8392f3ef1652d099f939c89ae6b768c3f20b5b8f",
+          "line_start": 1096,
+          "line_end": 1105,
+          "url": "https://github.com/hodge-computer/sextics/blob/08c60716ccb07da4936486772b73a5308090c139/docs/03b-weighted-threefolds.md#L1096-L1105"
+        },
+        {
+          "path": "docs/04-known-locus-and-frontier.md",
+          "commit": "08c60716ccb07da4936486772b73a5308090c139",
+          "blob_sha": "709723b770a24be9a4c1c041ed88a37d0283ff94",
+          "line_start": 35,
+          "line_end": 50,
+          "url": "https://github.com/hodge-computer/sextics/blob/08c60716ccb07da4936486772b73a5308090c139/docs/04-known-locus-and-frontier.md#L35-L50"
+        },
+        {
+          "path": "docs/04-known-locus-and-frontier.md",
+          "commit": "08c60716ccb07da4936486772b73a5308090c139",
+          "blob_sha": "709723b770a24be9a4c1c041ed88a37d0283ff94",
+          "line_start": 94,
+          "line_end": 94,
+          "url": "https://github.com/hodge-computer/sextics/blob/08c60716ccb07da4936486772b73a5308090c139/docs/04-known-locus-and-frontier.md#L94-L94"
+        }
+      ]
+    }
+  ],
+  "open_target_boundaries": [
+    {
+      "target": "cycle-hesse",
+      "summary": "The order-three eigenvalue multiplicities exclude the three-deck product-kernel hypothesis, alongside the earlier pencil exclusions.",
+      "source": {
+        "path": "data/cycle-hesse/why.md",
+        "commit": "08c60716ccb07da4936486772b73a5308090c139",
+        "blob_sha": "392e64b8a68c419ad3566313a6998057ca4e4164",
+        "line_start": 63,
+        "line_end": 63,
+        "url": "https://github.com/hodge-computer/sextics/blob/08c60716ccb07da4936486772b73a5308090c139/data/cycle-hesse/why.md#L63-L63"
+      },
+      "classification": "author-stated method boundary, not an impossibility theorem"
+    },
+    {
+      "target": "cyclic-triple-residual",
+      "summary": "The two-dimensional quadratic coefficient spaces have common factors, excluding the product-kernel hypothesis in either block orientation.",
+      "source": {
+        "path": "data/cyclic-triple-residual/why.md",
+        "commit": "08c60716ccb07da4936486772b73a5308090c139",
+        "blob_sha": "4008e7c7acef0dfa149323582454bc59f03bfb97",
+        "line_start": 15,
+        "line_end": 20,
+        "url": "https://github.com/hodge-computer/sextics/blob/08c60716ccb07da4936486772b73a5308090c139/data/cyclic-triple-residual/why.md#L15-L20"
+      },
+      "classification": "author-stated method boundary, not an impossibility theorem"
+    },
+    {
+      "target": "klein-coupled-character",
+      "summary": "The required single-block order-three symmetry is excluded by the mixed quadratic dimension and quartic factors, in either orientation.",
+      "source": {
+        "path": "data/klein-coupled-character/why.md",
+        "commit": "08c60716ccb07da4936486772b73a5308090c139",
+        "blob_sha": "397bd85450be9a250eabc7bcd0c866fd2a79d924",
+        "line_start": 17,
+        "line_end": 17,
+        "url": "https://github.com/hodge-computer/sextics/blob/08c60716ccb07da4936486772b73a5308090c139/data/klein-coupled-character/why.md#L17-L17"
+      },
+      "classification": "author-stated method boundary, not an impossibility theorem"
+    },
+    {
+      "target": "one-reflection-skew",
+      "summary": "The mixed tensor's rank and nonsquare quartic factor exclude the common-quadratic shape after arbitrary block changes, in both orientations.",
+      "source": {
+        "path": "data/one-reflection-skew/why.md",
+        "commit": "08c60716ccb07da4936486772b73a5308090c139",
+        "blob_sha": "7785adfd9e801cb1c1be58934bd7c11538a3c82f",
+        "line_start": 16,
+        "line_end": 21,
+        "url": "https://github.com/hodge-computer/sextics/blob/08c60716ccb07da4936486772b73a5308090c139/data/one-reflection-skew/why.md#L16-L21"
+      },
+      "classification": "author-stated method boundary, not an impossibility theorem"
+    },
+    {
+      "target": "rank-one-biquartic",
+      "summary": "Specifies the simultaneous decomposition needed for the common-quadratic construction; the recovered automorphism groups exclude the necessary reflection.",
+      "source": {
+        "path": "data/rank-one-biquartic/why.md",
+        "commit": "08c60716ccb07da4936486772b73a5308090c139",
+        "blob_sha": "8f5c3a2f829a1441ade5b810162c689461aedd89",
+        "line_start": 27,
+        "line_end": 27,
+        "url": "https://github.com/hodge-computer/sextics/blob/08c60716ccb07da4936486772b73a5308090c139/data/rank-one-biquartic/why.md#L27-L27"
+      },
+      "classification": "author-stated method boundary, not an impossibility theorem"
+    },
+    {
+      "target": "reflection-coupled-residual",
+      "summary": "The quadratic coefficient spaces and nonsquare quartic exclude the common-quadratic family in both orientations, leaving the complementary target open.",
+      "source": {
+        "path": "data/reflection-coupled-residual/why.md",
+        "commit": "08c60716ccb07da4936486772b73a5308090c139",
+        "blob_sha": "910e9e604acb48beaca745892cfac1fcba906112",
+        "line_start": 5,
+        "line_end": 10,
+        "url": "https://github.com/hodge-computer/sextics/blob/08c60716ccb07da4936486772b73a5308090c139/data/reflection-coupled-residual/why.md#L5-L10"
+      },
+      "classification": "author-stated method boundary, not an impossibility theorem"
+    },
+    {
+      "target": "short-power-presentation",
+      "summary": "Contrasts the served short-power-five specialization obtained by dropping 5Y2 with the retained target, whose symmetry group excludes the required reflection.",
+      "source": {
+        "path": "data/short-power-presentation/why.md",
+        "commit": "08c60716ccb07da4936486772b73a5308090c139",
+        "blob_sha": "cda5286df42574a9463e27f2e997ac71df82ec47",
+        "line_start": 13,
+        "line_end": 15,
+        "url": "https://github.com/hodge-computer/sextics/blob/08c60716ccb07da4936486772b73a5308090c139/data/short-power-presentation/why.md#L13-L15"
+      },
+      "classification": "author-stated method boundary, not an impossibility theorem"
+    }
+  ],
+  "ci": [
+    {
+      "pr": 335,
+      "head_sha": "49de9a71d74e536ff2658b11a12d0d9b79e0140c",
+      "run_id": 50694234319,
+      "url": "https://github.com/hodge-computer/sextics/actions/runs/50694234319",
+      "event": "pull_request",
+      "conclusion": "success",
+      "head_binding": "raw GitHub run metadata independently confirms head_sha; saved ci-run-335.json",
+      "jobs": [
+        {
+          "id": 156428215548,
+          "name": "build",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 156428630691,
+          "name": "Lean / ${{ (matrix.instance || 'shared library') }}",
+          "status": "completed",
+          "conclusion": "skipped"
+        },
+        {
+          "id": 156428630878,
+          "name": "Build shared Lean library",
+          "status": "completed",
+          "conclusion": "skipped"
+        }
+      ],
+      "scope": "Observed repository build and book finite-witness step success; Lean matrix and shared Lean library jobs skipped. Build success is not verification of all new book arguments.",
+      "author_claimed_checks": "\n\nPassed locally against `403e1cc` with only `docs/01-certificates.md` changed.\n\n- `git diff --check`\n- `python3 scripts/build-content.py`\n- `python3 scripts/validate-records.py` (83 records)\n- `python3 scripts/check-content.py` (14,538 formulas and 169 HTML files)\n\nNo target, proof, or verifier changes."
+    },
+    {
+      "pr": 344,
+      "head_sha": "be410126978db36539bc28b40006df786b0a8533",
+      "run_id": 50719497857,
+      "url": "https://github.com/hodge-computer/sextics/actions/runs/50719497857",
+      "event": "pull_request",
+      "conclusion": "success",
+      "head_binding": "raw GitHub run metadata independently confirms head_sha; saved ci-run-344.json",
+      "jobs": [
+        {
+          "id": 156508208212,
+          "name": "build",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 156508618702,
+          "name": "Build shared Lean library",
+          "status": "completed",
+          "conclusion": "skipped"
+        },
+        {
+          "id": 156508619051,
+          "name": "Lean / ${{ (matrix.instance || 'shared library') }}",
+          "status": "completed",
+          "conclusion": "skipped"
+        }
+      ],
+      "scope": "Observed repository build and book finite-witness step success; Lean matrix and shared Lean library jobs skipped. Build success is not verification of all new book arguments.",
+      "author_claimed_checks": ".** Ran `python3 scripts/build-content.py`, `python3 scripts/validate-records.py`, `python3 scripts/check-content.py`, and `git diff --check`. The build covers 89 instances and 12 chapters. All 15,303 formulas and the local links in 175 HTML files passed. Checked the generated index and instance record for the existence flag and unproved status. Verified the signed cofactors and equivariant dimensions of both pencils and the stated arithmetic ranks."
+    },
+    {
+      "pr": 348,
+      "head_sha": "a4d602ea7024b04149ccd923cf7032ec87c8be69",
+      "run_id": 50790768032,
+      "url": "https://github.com/hodge-computer/sextics/actions/runs/50790768032",
+      "event": "pull_request",
+      "conclusion": "success",
+      "head_binding": "raw GitHub run metadata independently confirms head_sha; saved ci-run-348.json",
+      "jobs": [
+        {
+          "id": 156740155358,
+          "name": "build",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 156740953823,
+          "name": "Build shared Lean library",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 156744030845,
+          "name": "Lean / shared library",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 156744030896,
+          "name": "Lean / short-power-five",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 156744030949,
+          "name": "Lean / klein-exchange-fixed",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 156744031026,
+          "name": "Lean / triple-deck-k3",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "scope": "Observed successful build/shared dependency build/shared-library recheck and the three maintained application rechecks. No local replay and no review of emitted proof terms.",
+      "author_claimed_checks": "\n\n* Built the content, validated 89 records (75 accepted, 14 open) and checked 16,258 rendered formulas and the local links.\n* Checked Lean style across 1,914 files and inspected the dependency plan. It selects the four shared modules and all three maintained applications for CI.\n* Independently checked the angular identity, the two determinant coefficients, the rank witness in characteristic seven, the deck character counts and both translation graphs. Removing the extra direction in the sextic graph leaves three components of 248 vertices.\n* `git diff --check` passed. Compilation and kernel replay of the refactor run in repository CI."
+    }
+  ],
+  "authorship": {
+    "maintenance_author": "benediamond",
+    "accepted_proof_author_credited": "kejace",
+    "earlier_work_credited": [
+      "fqlx",
+      "benediamond",
+      "other contributors credited in solution notes"
+    ],
+    "assistance": "PR335: ChatGPT assistance; PR344 and PR348: OpenAI Codex assistance"
+  },
+  "failures": [
+    {
+      "operation": "initial read-only shell invocation",
+      "error": "CreateProcessWithLogonW failed: 1920",
+      "resolution": "retried once with purpose-bound require_escalated; succeeded",
+      "impact": "no missing evidence; no authentication retry"
+    }
+  ],
+  "source_notes": [
+    "Primary file contents saved at the exact repository head with Git blob SHAs; patches and PR metadata saved alongside.",
+    "PR comments endpoint returned an empty array for all three PRs at this fetch.",
+    "No change to original acceptance status inferred from maintenance-only documentation or CI."
+  ]
+}

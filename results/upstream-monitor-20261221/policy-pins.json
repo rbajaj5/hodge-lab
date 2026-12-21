@@ -1,0 +1,37 @@
+{
+  "repository": "hodge-computer/sextics",
+  "head": "08c60716ccb07da4936486772b73a5308090c139",
+  "retrieved_utc": "2026-12-21T16:25:40.391749+00:00",
+  "previous_head": "3adac4a18d4a56afcaeabfce6debef19172195b7",
+  "source": "context-20261221T162025Z/tree-current.json",
+  "method": "Complete untruncated Git tree blob comparison; operational Discord pins added without executing workflow.",
+  "pins": {
+    ".github/solve-policy.json": "717e405b641fddca56db8f4f3e932d139019565d",
+    ".github/workflows/solve-proposal.yml": "bbaade7016fb73e46b33458fb95b21ad65eadb75",
+    ".github/workflows/repository-build.yml": "bb8b9cdca9c49f28b812f7eb25e8d8b47d2afeae",
+    "scripts/proposals/sandbox.py": "d9bb29e5e23bd285703039338e16eda6f9d12f1e",
+    "scripts/check-library.py": "1a953ae5c7dde2801be1c28a9e93e64e46c0270a",
+    "formal/LEAN_GUIDELINES.md": "8fc4ae6fa4d9f7081144aca4d074dca4cfda6177",
+    "formal/TECHNIQUES.md": "74d2b4baf194affd9f66232fa8236271b52f0222",
+    ".github/workflows/large-recheck.yml": "3bc7751a80302d3c8279edae0c4957b369f49645",
+    ".github/scripts/ec2-runner.py": "a34e348b4a242930a57c58677b8d94ec1591f8e2",
+    "infra/aws/README.md": "3af05f5112bf369c677a243b24fdf308f8c1b030",
+    "MAINTAINING.md": "e72c70c8fa309f74ac66b6b78298fe01f13cf37f",
+    ".github/workflows/renumber-discord.yml": "fd53cd56c054429176dc3c4030d7fa50dab40b54",
+    "scripts/renumber-discord.py": "36bd37cb6236f286b020b5dcdd3a2e5a8fef6c19",
+    "scripts/discord-alerts.py": "9d99400b62b663664bb596729cb83b3802c1bf00"
+  },
+  "changes": [
+    {
+      "path": "formal/TECHNIQUES.md",
+      "before": "6fd553dda90d986f0d8b169a85f8c1b3cc79c7d1",
+      "after": "74d2b4baf194affd9f66232fa8236271b52f0222"
+    }
+  ],
+  "new_monitoring_pins": {
+    "MAINTAINING.md": "e72c70c8fa309f74ac66b6b78298fe01f13cf37f",
+    ".github/workflows/renumber-discord.yml": "fd53cd56c054429176dc3c4030d7fa50dab40b54",
+    "scripts/renumber-discord.py": "36bd37cb6236f286b020b5dcdd3a2e5a8fef6c19",
+    "scripts/discord-alerts.py": "9d99400b62b663664bb596729cb83b3802c1bf00"
+  }
+}

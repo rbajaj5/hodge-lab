@@ -1,0 +1,871 @@
+{
+  "review_kind": "bounded read-only acceptance and receipt evidence review; no proof research or local proof validation",
+  "created_utc": "2026-12-21T16:28:04.051790+00:00",
+  "repository": "hodge-computer/sextics",
+  "baseline": "3adac4a18d4a56afcaeabfce6debef19172195b7",
+  "current": "08c60716ccb07da4936486772b73a5308090c139",
+  "evidence_directory": "C:\\Users\\anaxe\\Documents\\Codex\\2026-10-16\\what-is-hodge-theory-by-the\\work\\discussion-monitor\\context-20261221T162025Z\\acceptances",
+  "tree_truncated": {
+    "baseline": false,
+    "current": false
+  },
+  "common_scope": {
+    "protected_theorem": "Submission.certificate : HodgeComputer.HasCertificate HodgeSubmission.F HodgeSubmission.q HodgeSubmission.A",
+    "scope_basis": "PR descriptions and original submitted solution.md; downloaded reports identify exact theorem and source commits",
+    "pole_parameter": 1,
+    "witness": "Existential certificates. No optional JSON witness submitted; witnessChecked=false in all three exact protected-job reports.",
+    "degree": "Existence of nonzero homogeneous D coprime to F and six homogeneous N_i of degree deg(D)+1; denominator degree unspecified. No fixed-degree witness is exported.",
+    "rational": "Rational vector fields/divergence primitives appear in the explanations. This review does not establish an exported rational-coefficient polynomial witness or a uniform supporting divisor.",
+    "correction": "The certificate identity permits a nonzero correction quotient Q: AD^2-DN(F)+F(D div N-N(D))=F^2 Q. Do not report Q=0 or vanishing correction.",
+    "validation_boundary": "Downloaded receipt evidence and observed GitHub job metadata, not a locally rerun Lean/verifier/kernel proof check."
+  },
+  "maintenance_boundary": {
+    "pr": 348,
+    "url": "https://github.com/hodge-computer/sextics/pull/348",
+    "author": "benediamond",
+    "submitted_head": "a4d602ea7024b04149ccd923cf7032ec87c8be69",
+    "merge_commit": "858782d9a36bbe73f52ad4e106b92fcf0134fcdc",
+    "merged_at": "2026-12-21T13:20:57Z",
+    "description": "Later maintenance and book consolidation; the current three solution.md files differ from the original submitted explanations. Original solve receipts apply only to their recorded source heads and trusted base.",
+    "observed_target_paths_changed": [
+      "data/klein-exchange-fixed/KleinCriterion.lean",
+      "data/klein-exchange-fixed/solution.md",
+      "data/short-power-five/PowerFrame.lean",
+      "data/short-power-five/PowerPropagation.lean",
+      "data/short-power-five/PowerShifts.lean",
+      "data/short-power-five/solution.md",
+      "data/triple-deck-k3/DeckFrame.lean",
+      "data/triple-deck-k3/DeckPencil.lean",
+      "data/triple-deck-k3/DeckPropagation.lean",
+      "data/triple-deck-k3/DeckShifts.lean",
+      "data/triple-deck-k3/solution.md"
+    ],
+    "acceptance_or_proof_files_changed_in_pr348": [],
+    "broader_family_claims": "PR348 distinguishes book mathematics from Lean maintenance of the three original protected targets. This review does not assess those broader proofs.",
+    "maintenance_ci": "Reviewed separately by parent task; original solve receipts below must not substitute for exact maintenance-head CI."
+  },
+  "targets": [
+    {
+      "instance": "klein-exchange-fixed",
+      "pr": 345,
+      "pr_url": "https://github.com/hodge-computer/sextics/pull/345",
+      "author": "kejace",
+      "accepted_attribution": "kejace",
+      "source_pins": [
+        {
+          "state": "submitted",
+          "path": "data/klein-exchange-fixed/proof.json",
+          "ref": "8dbddc04cebe93fe8930fcc006df6306d6faa94d",
+          "git_blob": "196c8544da0641ee09791795f193683cf05de367",
+          "sha256": "dc82fe51f8c7f77701ca5ba06ed7ebc91ea10d126855bbacb2c07cd36fc7e62c",
+          "url": "https://github.com/hodge-computer/sextics/blob/8dbddc04cebe93fe8930fcc006df6306d6faa94d/data/klein-exchange-fixed/proof.json",
+          "file": "C:\\Users\\anaxe\\Documents\\Codex\\2026-10-16\\what-is-hodge-theory-by-the\\work\\discussion-monitor\\context-20261221T162025Z\\acceptances\\klein-exchange-fixed-submitted-proof.json"
+        },
+        {
+          "state": "submitted",
+          "path": "data/klein-exchange-fixed/solution.md",
+          "ref": "8dbddc04cebe93fe8930fcc006df6306d6faa94d",
+          "git_blob": "a583c2d3e857239abf184a48a6b01efccffa234e",
+          "sha256": "a0c4c34e75f6d254992c873f9c9391721425bff1a530e68a54f4e7609a4aaad5",
+          "url": "https://github.com/hodge-computer/sextics/blob/8dbddc04cebe93fe8930fcc006df6306d6faa94d/data/klein-exchange-fixed/solution.md",
+          "file": "C:\\Users\\anaxe\\Documents\\Codex\\2026-10-16\\what-is-hodge-theory-by-the\\work\\discussion-monitor\\context-20261221T162025Z\\acceptances\\klein-exchange-fixed-submitted-solution.md"
+        },
+        {
+          "state": "current",
+          "path": "data/klein-exchange-fixed/acceptance.json",
+          "ref": "08c60716ccb07da4936486772b73a5308090c139",
+          "git_blob": "c5674de30d941058b1f7e03b2c6dbd41e3e72da6",
+          "sha256": "9c41443444d79d29976956f093d2750c99fb8ea671a18d636f571d2840c28df6",
+          "url": "https://github.com/hodge-computer/sextics/blob/08c60716ccb07da4936486772b73a5308090c139/data/klein-exchange-fixed/acceptance.json",
+          "file": "C:\\Users\\anaxe\\Documents\\Codex\\2026-10-16\\what-is-hodge-theory-by-the\\work\\discussion-monitor\\context-20261221T162025Z\\acceptances\\klein-exchange-fixed-current-acceptance.json"
+        },
+        {
+          "state": "current",
+          "path": "data/klein-exchange-fixed/proof.json",
+          "ref": "08c60716ccb07da4936486772b73a5308090c139",
+          "git_blob": "196c8544da0641ee09791795f193683cf05de367",
+          "sha256": "dc82fe51f8c7f77701ca5ba06ed7ebc91ea10d126855bbacb2c07cd36fc7e62c",
+          "url": "https://github.com/hodge-computer/sextics/blob/08c60716ccb07da4936486772b73a5308090c139/data/klein-exchange-fixed/proof.json",
+          "file": "C:\\Users\\anaxe\\Documents\\Codex\\2026-10-16\\what-is-hodge-theory-by-the\\work\\discussion-monitor\\context-20261221T162025Z\\acceptances\\klein-exchange-fixed-current-proof.json"
+        },
+        {
+          "state": "current",
+          "path": "data/klein-exchange-fixed/solution.md",
+          "ref": "08c60716ccb07da4936486772b73a5308090c139",
+          "git_blob": "07c50c4a4550655eef7cf4b71f68e379ae2ecb07",
+          "sha256": "aeae2e649e4f028a008f952d4483853326ba46ba00afae17bcbfcfbb65008a8d",
+          "url": "https://github.com/hodge-computer/sextics/blob/08c60716ccb07da4936486772b73a5308090c139/data/klein-exchange-fixed/solution.md",
+          "file": "C:\\Users\\anaxe\\Documents\\Codex\\2026-10-16\\what-is-hodge-theory-by-the\\work\\discussion-monitor\\context-20261221T162025Z\\acceptances\\klein-exchange-fixed-current-solution.md"
+        }
+      ],
+      "submitted_head": "8dbddc04cebe93fe8930fcc006df6306d6faa94d",
+      "trusted_base": "c04ff1ecd8fc8a45ce32322077954d95c0d442b9",
+      "report_head_matches_pr_head": true,
+      "report_base_matches_pr_base": true,
+      "acceptance_absent_at_baseline": true,
+      "merge": {
+        "sha": "dee21d5557bd7fa945dee0e07970f23a3da31837",
+        "merged_at": "2026-12-21T11:13:25Z",
+        "commit_time": "2026-12-21T11:13:25Z",
+        "url": "https://github.com/hodge-computer/sextics/commit/dee21d5557bd7fa945dee0e07970f23a3da31837"
+      },
+      "published_acceptance": {
+        "record": {
+          "schemaVersion": 2,
+          "githubLogin": "kejace",
+          "acceptedAt": "2026-12-21T11:13:25Z",
+          "pullRequest": {
+            "number": 345,
+            "url": "https://github.com/hodge-computer/sextics/pull/345"
+          }
+        },
+        "record_file": "C:\\Users\\anaxe\\Documents\\Codex\\2026-10-16\\what-is-hodge-theory-by-the\\work\\discussion-monitor\\context-20261221T162025Z\\acceptances\\klein-exchange-fixed-current-acceptance.json",
+        "commit": "f2670fedae666a305fd6c8a3bcc804de0dc222c9",
+        "commit_time": "2026-12-21T11:13:51Z",
+        "url": "https://github.com/hodge-computer/sextics/commit/f2670fedae666a305fd6c8a3bcc804de0dc222c9",
+        "git_blob": "c5674de30d941058b1f7e03b2c6dbd41e3e72da6",
+        "blob_matches_current": true
+      },
+      "proof_manifest": {
+        "schemaVersion": 2,
+        "instanceId": "klein-exchange-fixed",
+        "theorem": "Submission.certificate"
+      },
+      "proof_manifest_unchanged_since_submitted": true,
+      "explanation_changed_since_submitted": true,
+      "explanation_diff_file": "C:\\Users\\anaxe\\Documents\\Codex\\2026-10-16\\what-is-hodge-theory-by-the\\work\\discussion-monitor\\context-20261221T162025Z\\acceptances\\klein-exchange-fixed-submitted-to-current-explanation.diff",
+      "scope_summary": "Complementary sum-ratio double-octic pencil with moving numerator and its normal-derivative contribution. Original proof uses local regularity and normalization; later maintenance extracts MovingLift.",
+      "attribution_and_credits": [
+        "kejace (accepted submission)",
+        "benediamond (complementary pencil, normal derivative, prior propagation)",
+        "fqlx (conjugate Klein coordinates/checks and prior propagation)",
+        "OpenAI Codex assistance, disclosed by submitter"
+      ],
+      "author_reported_local_checks": {
+        "source": "C:\\Users\\anaxe\\Documents\\Codex\\2026-10-16\\what-is-hodge-theory-by-the\\work\\discussion-monitor\\context-20261221T162025Z\\acceptances\\pr-345.json",
+        "description": "PR body reports Docker sandbox verification with Lean 4.36.0, kernel replay, allowed axioms, Lean style, explanation check, git diff check and proposal reader. These are author claims, separate from the observed CI evidence below."
+      },
+      "observed_protected_ci": {
+        "run_id": 50726627007,
+        "run_url": "https://github.com/hodge-computer/sextics/actions/runs/50726627007",
+        "name": "Solve proposal",
+        "event": "pull_request_target",
+        "path": ".github/workflows/solve-proposal.yml",
+        "head_sha": "8dbddc04cebe93fe8930fcc006df6306d6faa94d",
+        "attempt": 1,
+        "conclusion": "success",
+        "job_id": 156531134556,
+        "job_url": "https://github.com/hodge-computer/sextics/actions/runs/50726627007/job/156531134556",
+        "job_name": "Protected proposal verification",
+        "job_conclusion": "success",
+        "started_at": "2026-12-21T04:15:14Z",
+        "completed_at": "2026-12-21T04:27:26Z",
+        "steps": [
+          {
+            "name": "Set up job",
+            "conclusion": "success"
+          },
+          {
+            "name": "Confirm PR and base are still current",
+            "conclusion": "success"
+          },
+          {
+            "name": "Check out the trusted base",
+            "conclusion": "success"
+          },
+          {
+            "name": "Fetch immutable proposal commit",
+            "conclusion": "success"
+          },
+          {
+            "name": "Prepare Python",
+            "conclusion": "success"
+          },
+          {
+            "name": "Install trusted Python dependencies",
+            "conclusion": "success"
+          },
+          {
+            "name": "Install pinned Lean toolchain",
+            "conclusion": "success"
+          },
+          {
+            "name": "Reuse pinned protected Lean dependencies",
+            "conclusion": "success"
+          },
+          {
+            "name": "Prepare protected dependencies",
+            "conclusion": "success"
+          },
+          {
+            "name": "Cache sandbox base image",
+            "conclusion": "success"
+          },
+          {
+            "name": "Load or export native Ubuntu sandbox image",
+            "conclusion": "success"
+          },
+          {
+            "name": "Verify exact statement, kernel replay, and axioms",
+            "conclusion": "success"
+          },
+          {
+            "name": "Preserve check receipts",
+            "conclusion": "success"
+          },
+          {
+            "name": "Reject a result for a superseded PR or base",
+            "conclusion": "success"
+          },
+          {
+            "name": "Explain a failed check",
+            "conclusion": "skipped"
+          },
+          {
+            "name": "Record result on the submitted commit",
+            "conclusion": "success"
+          },
+          {
+            "name": "Post Cache sandbox base image",
+            "conclusion": "success"
+          },
+          {
+            "name": "Post Reuse pinned protected Lean dependencies",
+            "conclusion": "success"
+          },
+          {
+            "name": "Post Prepare Python",
+            "conclusion": "success"
+          },
+          {
+            "name": "Post Check out the trusted base",
+            "conclusion": "success"
+          },
+          {
+            "name": "Complete job",
+            "conclusion": "success"
+          }
+        ],
+        "metadata_files": [
+          "C:\\Users\\anaxe\\Documents\\Codex\\2026-10-16\\what-is-hodge-theory-by-the\\work\\discussion-monitor\\context-20261221T162025Z\\acceptances\\pr-345-checks.json",
+          "C:\\Users\\anaxe\\Documents\\Codex\\2026-10-16\\what-is-hodge-theory-by-the\\work\\discussion-monitor\\context-20261221T162025Z\\acceptances\\pr-345-run.json",
+          "C:\\Users\\anaxe\\Documents\\Codex\\2026-10-16\\what-is-hodge-theory-by-the\\work\\discussion-monitor\\context-20261221T162025Z\\acceptances\\pr-345-jobs.json",
+          "C:\\Users\\anaxe\\Documents\\Codex\\2026-10-16\\what-is-hodge-theory-by-the\\work\\discussion-monitor\\context-20261221T162025Z\\acceptances\\pr-345-artifacts.json"
+        ]
+      },
+      "downloaded_receipt": {
+        "artifact": {
+          "id": 17406349030,
+          "node_id": "MDg6QXJ0aWZhY3QxNzQwNjM0OTAzMA==",
+          "name": "solve-345-8dbddc04cebe93fe8930fcc006df6306d6faa94d",
+          "size_in_bytes": 4801,
+          "url": "https://api.github.com/repos/hodge-computer/sextics/actions/artifacts/17406349030",
+          "archive_download_url": "https://api.github.com/repos/hodge-computer/sextics/actions/artifacts/17406349030/zip",
+          "expired": false,
+          "digest": "sha256:1a519d7f992dda9899ed0432138ba8f4382feb9379096f4fbeccbafa687d2bf7",
+          "created_at": "2026-12-21T04:26:39Z",
+          "updated_at": "2026-12-21T04:26:39Z",
+          "expires_at": "2027-01-20T04:26:39Z",
+          "workflow_run": {
+            "id": 50726627007,
+            "repository_id": 1421053477,
+            "head_repository_id": 1442308480,
+            "head_branch": "solve/klein-exchange-fixed",
+            "head_sha": "8dbddc04cebe93fe8930fcc006df6306d6faa94d"
+          }
+        },
+        "download_and_sha256": {
+          "pr": 345,
+          "id": 17406349030,
+          "file": "C:\\Users\\anaxe\\Documents\\Codex\\2026-10-16\\what-is-hodge-theory-by-the\\work\\discussion-monitor\\context-20261221T162025Z\\acceptances\\artifact-17406349030.bin",
+          "expected": "sha256:1a519d7f992dda9899ed0432138ba8f4382feb9379096f4fbeccbafa687d2bf7",
+          "actual": "sha256:1a519d7f992dda9899ed0432138ba8f4382feb9379096f4fbeccbafa687d2bf7",
+          "match": true,
+          "size": 4801
+        },
+        "report_file": "C:\\Users\\anaxe\\Documents\\Codex\\2026-10-16\\what-is-hodge-theory-by-the\\work\\discussion-monitor\\context-20261221T162025Z\\acceptances\\pr-345-report-text\\report.json",
+        "report": {
+          "schemaVersion": 2,
+          "mode": "live",
+          "instanceId": "klein-exchange-fixed",
+          "pullRequest": 345,
+          "githubLogin": "kejace",
+          "baseCommit": "c04ff1ecd8fc8a45ce32322077954d95c0d442b9",
+          "headCommit": "8dbddc04cebe93fe8930fcc006df6306d6faa94d",
+          "checkedAt": "2026-12-21T04:17:20.576857+00:00",
+          "leanVersion": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+          "kernelReplay": true,
+          "axioms": [
+            "propext",
+            "Quot.sound",
+            "Classical.choice"
+          ],
+          "witnessChecked": false,
+          "theorem": "Submission.certificate",
+          "sandbox": "docker-no-network",
+          "toolchain": "leanprover/lean4:v4.36.0",
+          "result": "lean-checked-awaiting-owner"
+        },
+        "report_stage": "Pre-merge protected verification awaiting owner; published acceptance established separately above."
+      },
+      "receipt_gaps": []
+    },
+    {
+      "instance": "triple-deck-k3",
+      "pr": 346,
+      "pr_url": "https://github.com/hodge-computer/sextics/pull/346",
+      "author": "kejace",
+      "accepted_attribution": "kejace",
+      "source_pins": [
+        {
+          "state": "submitted",
+          "path": "data/triple-deck-k3/proof.json",
+          "ref": "3b101a260c62acd8f8af7ef2f59d654c094e9ee5",
+          "git_blob": "aae2945d3627988ba8638d6ca3c0b7cf58fee447",
+          "sha256": "73b5df3d06549408fe6d05630136c9c45e7a068c149e37a7c5212067c4d4327c",
+          "url": "https://github.com/hodge-computer/sextics/blob/3b101a260c62acd8f8af7ef2f59d654c094e9ee5/data/triple-deck-k3/proof.json",
+          "file": "C:\\Users\\anaxe\\Documents\\Codex\\2026-10-16\\what-is-hodge-theory-by-the\\work\\discussion-monitor\\context-20261221T162025Z\\acceptances\\triple-deck-k3-submitted-proof.json"
+        },
+        {
+          "state": "submitted",
+          "path": "data/triple-deck-k3/solution.md",
+          "ref": "3b101a260c62acd8f8af7ef2f59d654c094e9ee5",
+          "git_blob": "b91cfd67ede546eff15e94b2d81128582b3947d9",
+          "sha256": "5c2cacba6afd6206c800968473ea6dca0486fff440d103af2e8c57c66c6752e4",
+          "url": "https://github.com/hodge-computer/sextics/blob/3b101a260c62acd8f8af7ef2f59d654c094e9ee5/data/triple-deck-k3/solution.md",
+          "file": "C:\\Users\\anaxe\\Documents\\Codex\\2026-10-16\\what-is-hodge-theory-by-the\\work\\discussion-monitor\\context-20261221T162025Z\\acceptances\\triple-deck-k3-submitted-solution.md"
+        },
+        {
+          "state": "current",
+          "path": "data/triple-deck-k3/acceptance.json",
+          "ref": "08c60716ccb07da4936486772b73a5308090c139",
+          "git_blob": "cb2af9c1a61dd8da664d1ebda265680feeb1281d",
+          "sha256": "6823a91afc74483fcbe1343e6452e9d44b6335e7e4a5e6b8ba976f1ac8aa0a66",
+          "url": "https://github.com/hodge-computer/sextics/blob/08c60716ccb07da4936486772b73a5308090c139/data/triple-deck-k3/acceptance.json",
+          "file": "C:\\Users\\anaxe\\Documents\\Codex\\2026-10-16\\what-is-hodge-theory-by-the\\work\\discussion-monitor\\context-20261221T162025Z\\acceptances\\triple-deck-k3-current-acceptance.json"
+        },
+        {
+          "state": "current",
+          "path": "data/triple-deck-k3/proof.json",
+          "ref": "08c60716ccb07da4936486772b73a5308090c139",
+          "git_blob": "aae2945d3627988ba8638d6ca3c0b7cf58fee447",
+          "sha256": "73b5df3d06549408fe6d05630136c9c45e7a068c149e37a7c5212067c4d4327c",
+          "url": "https://github.com/hodge-computer/sextics/blob/08c60716ccb07da4936486772b73a5308090c139/data/triple-deck-k3/proof.json",
+          "file": "C:\\Users\\anaxe\\Documents\\Codex\\2026-10-16\\what-is-hodge-theory-by-the\\work\\discussion-monitor\\context-20261221T162025Z\\acceptances\\triple-deck-k3-current-proof.json"
+        },
+        {
+          "state": "current",
+          "path": "data/triple-deck-k3/solution.md",
+          "ref": "08c60716ccb07da4936486772b73a5308090c139",
+          "git_blob": "f1aee6a030806da7f6f2520909b27ded2159cb38",
+          "sha256": "ee2c634b4de0d28113612d0b0223d81c2dd8ea2a7548ec7733ade1b62d13c607",
+          "url": "https://github.com/hodge-computer/sextics/blob/08c60716ccb07da4936486772b73a5308090c139/data/triple-deck-k3/solution.md",
+          "file": "C:\\Users\\anaxe\\Documents\\Codex\\2026-10-16\\what-is-hodge-theory-by-the\\work\\discussion-monitor\\context-20261221T162025Z\\acceptances\\triple-deck-k3-current-solution.md"
+        }
+      ],
+      "submitted_head": "3b101a260c62acd8f8af7ef2f59d654c094e9ee5",
+      "trusted_base": "c04ff1ecd8fc8a45ce32322077954d95c0d442b9",
+      "report_head_matches_pr_head": true,
+      "report_base_matches_pr_base": true,
+      "acceptance_absent_at_baseline": true,
+      "merge": {
+        "sha": "f8ad1d9ea36db9ed8374fa9b3089bcd1477b3553",
+        "merged_at": "2026-12-21T11:15:24Z",
+        "commit_time": "2026-12-21T11:15:24Z",
+        "url": "https://github.com/hodge-computer/sextics/commit/f8ad1d9ea36db9ed8374fa9b3089bcd1477b3553"
+      },
+      "published_acceptance": {
+        "record": {
+          "schemaVersion": 2,
+          "githubLogin": "kejace",
+          "acceptedAt": "2026-12-21T11:15:24Z",
+          "pullRequest": {
+            "number": 346,
+            "url": "https://github.com/hodge-computer/sextics/pull/346"
+          }
+        },
+        "record_file": "C:\\Users\\anaxe\\Documents\\Codex\\2026-10-16\\what-is-hodge-theory-by-the\\work\\discussion-monitor\\context-20261221T162025Z\\acceptances\\triple-deck-k3-current-acceptance.json",
+        "commit": "78e7a1d8be4fa350133e12fea9ba62e02426cd77",
+        "commit_time": "2026-12-21T11:15:47Z",
+        "url": "https://github.com/hodge-computer/sextics/commit/78e7a1d8be4fa350133e12fea9ba62e02426cd77",
+        "git_blob": "cb2af9c1a61dd8da664d1ebda265680feeb1281d",
+        "blob_matches_current": true
+      },
+      "proof_manifest": {
+        "schemaVersion": 2,
+        "instanceId": "triple-deck-k3",
+        "theorem": "Submission.certificate"
+      },
+      "proof_manifest_unchanged_since_submitted": true,
+      "explanation_changed_since_submitted": true,
+      "explanation_diff_file": "C:\\Users\\anaxe\\Documents\\Codex\\2026-10-16\\what-is-hodge-theory-by-the\\work\\discussion-monitor\\context-20261221T162025Z\\acceptances\\triple-deck-k3-submitted-to-current-explanation.diff",
+      "scope_summary": "Degree-twelve pencil fixing the deck-coordinate ratio qr/p^2, five-variable rational divergence, 48-coordinate propagation, specialization and pole reduction. This is the exact posted target, not a formal certificate for every broader family in the later book.",
+      "attribution_and_credits": [
+        "kejace (accepted submission)",
+        "benediamond and project contributors (instance/deck-sector analysis)",
+        "fqlx and benediamond (prior constructions/propagation)",
+        "shared library contributors",
+        "OpenAI Codex assistance, disclosed by submitter"
+      ],
+      "author_reported_local_checks": {
+        "source": "C:\\Users\\anaxe\\Documents\\Codex\\2026-10-16\\what-is-hodge-theory-by-the\\work\\discussion-monitor\\context-20261221T162025Z\\acceptances\\pr-346.json",
+        "description": "PR body reports Docker sandbox verification with Lean 4.36.0, kernel replay, allowed axioms, Lean style, explanation check, git diff check and proposal reader. These are author claims, separate from the observed CI evidence below."
+      },
+      "observed_protected_ci": {
+        "run_id": 50727217740,
+        "run_url": "https://github.com/hodge-computer/sextics/actions/runs/50727217740",
+        "name": "Solve proposal",
+        "event": "pull_request_target",
+        "path": ".github/workflows/solve-proposal.yml",
+        "head_sha": "3b101a260c62acd8f8af7ef2f59d654c094e9ee5",
+        "attempt": 1,
+        "conclusion": "success",
+        "job_id": 156532980631,
+        "job_url": "https://github.com/hodge-computer/sextics/actions/runs/50727217740/job/156532980631",
+        "job_name": "Protected proposal verification",
+        "job_conclusion": "success",
+        "started_at": "2026-12-21T04:20:01Z",
+        "completed_at": "2026-12-21T04:30:08Z",
+        "steps": [
+          {
+            "name": "Set up job",
+            "conclusion": "success"
+          },
+          {
+            "name": "Confirm PR and base are still current",
+            "conclusion": "success"
+          },
+          {
+            "name": "Check out the trusted base",
+            "conclusion": "success"
+          },
+          {
+            "name": "Fetch immutable proposal commit",
+            "conclusion": "success"
+          },
+          {
+            "name": "Prepare Python",
+            "conclusion": "success"
+          },
+          {
+            "name": "Install trusted Python dependencies",
+            "conclusion": "success"
+          },
+          {
+            "name": "Install pinned Lean toolchain",
+            "conclusion": "success"
+          },
+          {
+            "name": "Reuse pinned protected Lean dependencies",
+            "conclusion": "success"
+          },
+          {
+            "name": "Prepare protected dependencies",
+            "conclusion": "success"
+          },
+          {
+            "name": "Cache sandbox base image",
+            "conclusion": "success"
+          },
+          {
+            "name": "Load or export native Ubuntu sandbox image",
+            "conclusion": "success"
+          },
+          {
+            "name": "Verify exact statement, kernel replay, and axioms",
+            "conclusion": "success"
+          },
+          {
+            "name": "Preserve check receipts",
+            "conclusion": "success"
+          },
+          {
+            "name": "Reject a result for a superseded PR or base",
+            "conclusion": "success"
+          },
+          {
+            "name": "Explain a failed check",
+            "conclusion": "skipped"
+          },
+          {
+            "name": "Record result on the submitted commit",
+            "conclusion": "success"
+          },
+          {
+            "name": "Post Cache sandbox base image",
+            "conclusion": "success"
+          },
+          {
+            "name": "Post Reuse pinned protected Lean dependencies",
+            "conclusion": "success"
+          },
+          {
+            "name": "Post Prepare Python",
+            "conclusion": "success"
+          },
+          {
+            "name": "Post Check out the trusted base",
+            "conclusion": "success"
+          },
+          {
+            "name": "Complete job",
+            "conclusion": "success"
+          }
+        ],
+        "metadata_files": [
+          "C:\\Users\\anaxe\\Documents\\Codex\\2026-10-16\\what-is-hodge-theory-by-the\\work\\discussion-monitor\\context-20261221T162025Z\\acceptances\\pr-346-checks.json",
+          "C:\\Users\\anaxe\\Documents\\Codex\\2026-10-16\\what-is-hodge-theory-by-the\\work\\discussion-monitor\\context-20261221T162025Z\\acceptances\\pr-346-run.json",
+          "C:\\Users\\anaxe\\Documents\\Codex\\2026-10-16\\what-is-hodge-theory-by-the\\work\\discussion-monitor\\context-20261221T162025Z\\acceptances\\pr-346-jobs.json",
+          "C:\\Users\\anaxe\\Documents\\Codex\\2026-10-16\\what-is-hodge-theory-by-the\\work\\discussion-monitor\\context-20261221T162025Z\\acceptances\\pr-346-artifacts.json"
+        ]
+      },
+      "downloaded_receipt": {
+        "artifact": {
+          "id": 17407790290,
+          "node_id": "MDg6QXJ0aWZhY3QxNzQwNzc5MDI5MA==",
+          "name": "solve-346-3b101a260c62acd8f8af7ef2f59d654c094e9ee5",
+          "size_in_bytes": 9378,
+          "url": "https://api.github.com/repos/hodge-computer/sextics/actions/artifacts/17407790290",
+          "archive_download_url": "https://api.github.com/repos/hodge-computer/sextics/actions/artifacts/17407790290/zip",
+          "expired": false,
+          "digest": "sha256:693a0795e91439864683a0c0b93ae56e7840af9c289e0d9795c82c66841646a4",
+          "created_at": "2026-12-21T04:29:36Z",
+          "updated_at": "2026-12-21T04:29:36Z",
+          "expires_at": "2027-01-20T04:29:35Z",
+          "workflow_run": {
+            "id": 50727217740,
+            "repository_id": 1421053477,
+            "head_repository_id": 1442308480,
+            "head_branch": "solve/triple-deck-k3",
+            "head_sha": "3b101a260c62acd8f8af7ef2f59d654c094e9ee5"
+          }
+        },
+        "download_and_sha256": {
+          "pr": 346,
+          "id": 17407790290,
+          "file": "C:\\Users\\anaxe\\Documents\\Codex\\2026-10-16\\what-is-hodge-theory-by-the\\work\\discussion-monitor\\context-20261221T162025Z\\acceptances\\artifact-17407790290.bin",
+          "expected": "sha256:693a0795e91439864683a0c0b93ae56e7840af9c289e0d9795c82c66841646a4",
+          "actual": "sha256:693a0795e91439864683a0c0b93ae56e7840af9c289e0d9795c82c66841646a4",
+          "match": true,
+          "size": 9378
+        },
+        "report_file": "C:\\Users\\anaxe\\Documents\\Codex\\2026-10-16\\what-is-hodge-theory-by-the\\work\\discussion-monitor\\context-20261221T162025Z\\acceptances\\pr-346-report-text\\report.json",
+        "report": {
+          "schemaVersion": 2,
+          "mode": "live",
+          "instanceId": "triple-deck-k3",
+          "pullRequest": 346,
+          "githubLogin": "kejace",
+          "baseCommit": "c04ff1ecd8fc8a45ce32322077954d95c0d442b9",
+          "headCommit": "3b101a260c62acd8f8af7ef2f59d654c094e9ee5",
+          "checkedAt": "2026-12-21T04:21:50.778995+00:00",
+          "companionFiles": [
+            "formal/lean/HodgeComputer/Constructions/DoubleOctic/PoleReduction.lean"
+          ],
+          "libraryModules": [
+            "HodgeComputer.Constructions.DoubleOctic.PoleReduction"
+          ],
+          "leanVersion": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+          "kernelReplay": true,
+          "axioms": [
+            "propext",
+            "Quot.sound",
+            "Classical.choice"
+          ],
+          "witnessChecked": false,
+          "theorem": "Submission.certificate",
+          "sandbox": "docker-no-network",
+          "toolchain": "leanprover/lean4:v4.36.0",
+          "result": "lean-checked-awaiting-owner"
+        },
+        "report_stage": "Pre-merge protected verification awaiting owner; published acceptance established separately above."
+      },
+      "receipt_gaps": []
+    },
+    {
+      "instance": "short-power-five",
+      "pr": 347,
+      "pr_url": "https://github.com/hodge-computer/sextics/pull/347",
+      "author": "kejace",
+      "accepted_attribution": "kejace",
+      "source_pins": [
+        {
+          "state": "submitted",
+          "path": "data/short-power-five/proof.json",
+          "ref": "5c16a73a7ca874e6e1d8a18bfd3b0273868fe66f",
+          "git_blob": "4f1f40a0087b6ac5a40bff947e495ce2a92dd218",
+          "sha256": "e984e6b86aeb7f99faf0f13c08ea54ff01ffe73e88c5ae5d1410061240dde1a2",
+          "url": "https://github.com/hodge-computer/sextics/blob/5c16a73a7ca874e6e1d8a18bfd3b0273868fe66f/data/short-power-five/proof.json",
+          "file": "C:\\Users\\anaxe\\Documents\\Codex\\2026-10-16\\what-is-hodge-theory-by-the\\work\\discussion-monitor\\context-20261221T162025Z\\acceptances\\short-power-five-submitted-proof.json"
+        },
+        {
+          "state": "submitted",
+          "path": "data/short-power-five/solution.md",
+          "ref": "5c16a73a7ca874e6e1d8a18bfd3b0273868fe66f",
+          "git_blob": "6ec700316e5bd232c8f26dd0bb1ed39dcb362116",
+          "sha256": "ecd9575eb23494e6d5a0a94ba0258862907e20dfa3f9c5635b47c7cfdc1dae77",
+          "url": "https://github.com/hodge-computer/sextics/blob/5c16a73a7ca874e6e1d8a18bfd3b0273868fe66f/data/short-power-five/solution.md",
+          "file": "C:\\Users\\anaxe\\Documents\\Codex\\2026-10-16\\what-is-hodge-theory-by-the\\work\\discussion-monitor\\context-20261221T162025Z\\acceptances\\short-power-five-submitted-solution.md"
+        },
+        {
+          "state": "current",
+          "path": "data/short-power-five/acceptance.json",
+          "ref": "08c60716ccb07da4936486772b73a5308090c139",
+          "git_blob": "10bb68a1ccca4dcc2e88cbad30ed87b55a3909d6",
+          "sha256": "8c6381f1c40139d1cbbaa6bcd678acc19f5094a20c30b9b315c154f6381337a1",
+          "url": "https://github.com/hodge-computer/sextics/blob/08c60716ccb07da4936486772b73a5308090c139/data/short-power-five/acceptance.json",
+          "file": "C:\\Users\\anaxe\\Documents\\Codex\\2026-10-16\\what-is-hodge-theory-by-the\\work\\discussion-monitor\\context-20261221T162025Z\\acceptances\\short-power-five-current-acceptance.json"
+        },
+        {
+          "state": "current",
+          "path": "data/short-power-five/proof.json",
+          "ref": "08c60716ccb07da4936486772b73a5308090c139",
+          "git_blob": "4f1f40a0087b6ac5a40bff947e495ce2a92dd218",
+          "sha256": "e984e6b86aeb7f99faf0f13c08ea54ff01ffe73e88c5ae5d1410061240dde1a2",
+          "url": "https://github.com/hodge-computer/sextics/blob/08c60716ccb07da4936486772b73a5308090c139/data/short-power-five/proof.json",
+          "file": "C:\\Users\\anaxe\\Documents\\Codex\\2026-10-16\\what-is-hodge-theory-by-the\\work\\discussion-monitor\\context-20261221T162025Z\\acceptances\\short-power-five-current-proof.json"
+        },
+        {
+          "state": "current",
+          "path": "data/short-power-five/solution.md",
+          "ref": "08c60716ccb07da4936486772b73a5308090c139",
+          "git_blob": "ffaba1c468424c67d99f76f270357a879c11ee7a",
+          "sha256": "063f7a24a7ffc3e1a8a3e105c71d632a889621fcf98acaaa1c7bc72c96201d6c",
+          "url": "https://github.com/hodge-computer/sextics/blob/08c60716ccb07da4936486772b73a5308090c139/data/short-power-five/solution.md",
+          "file": "C:\\Users\\anaxe\\Documents\\Codex\\2026-10-16\\what-is-hodge-theory-by-the\\work\\discussion-monitor\\context-20261221T162025Z\\acceptances\\short-power-five-current-solution.md"
+        }
+      ],
+      "submitted_head": "5c16a73a7ca874e6e1d8a18bfd3b0273868fe66f",
+      "trusted_base": "c04ff1ecd8fc8a45ce32322077954d95c0d442b9",
+      "report_head_matches_pr_head": true,
+      "report_base_matches_pr_base": true,
+      "acceptance_absent_at_baseline": true,
+      "merge": {
+        "sha": "c85323a77d0f981de204e721c0641c870b4922e4",
+        "merged_at": "2026-12-21T11:16:02Z",
+        "commit_time": "2026-12-21T11:16:01Z",
+        "url": "https://github.com/hodge-computer/sextics/commit/c85323a77d0f981de204e721c0641c870b4922e4"
+      },
+      "published_acceptance": {
+        "record": {
+          "schemaVersion": 2,
+          "githubLogin": "kejace",
+          "acceptedAt": "2026-12-21T11:16:02Z",
+          "pullRequest": {
+            "number": 347,
+            "url": "https://github.com/hodge-computer/sextics/pull/347"
+          }
+        },
+        "record_file": "C:\\Users\\anaxe\\Documents\\Codex\\2026-10-16\\what-is-hodge-theory-by-the\\work\\discussion-monitor\\context-20261221T162025Z\\acceptances\\short-power-five-current-acceptance.json",
+        "commit": "e013b6831c6d2c59629d8e956a2d54032aee6ea2",
+        "commit_time": "2026-12-21T11:16:23Z",
+        "url": "https://github.com/hodge-computer/sextics/commit/e013b6831c6d2c59629d8e956a2d54032aee6ea2",
+        "git_blob": "10bb68a1ccca4dcc2e88cbad30ed87b55a3909d6",
+        "blob_matches_current": true
+      },
+      "proof_manifest": {
+        "schemaVersion": 2,
+        "instanceId": "short-power-five",
+        "theorem": "Submission.certificate"
+      },
+      "proof_manifest_unchanged_since_submitted": true,
+      "explanation_changed_since_submitted": true,
+      "explanation_diff_file": "C:\\Users\\anaxe\\Documents\\Codex\\2026-10-16\\what-is-hodge-theory-by-the\\work\\discussion-monitor\\context-20261221T162025Z\\acceptances\\short-power-five-submitted-to-current-explanation.diff",
+      "scope_summary": "Two-parameter construction in a larger sextic family with an extra x^4 p^2 direction, 744-coordinate propagation, specialization back to the posted target, and pole reduction. Explanation expressly does not specify a uniform supporting divisor.",
+      "attribution_and_credits": [
+        "kejace (accepted submission)",
+        "benediamond and project contributors (instance/deck characters)",
+        "fqlx and benediamond (prior constructions/propagation)",
+        "shared library contributors",
+        "CASPAR, FLINT and SymPy for author-reported exploration",
+        "OpenAI Codex assistance, disclosed by submitter"
+      ],
+      "author_reported_local_checks": {
+        "source": "C:\\Users\\anaxe\\Documents\\Codex\\2026-10-16\\what-is-hodge-theory-by-the\\work\\discussion-monitor\\context-20261221T162025Z\\acceptances\\pr-347.json",
+        "description": "PR body reports Docker sandbox verification with Lean 4.36.0, kernel replay, allowed axioms, Lean style, explanation check, git diff check and proposal reader. These are author claims, separate from the observed CI evidence below."
+      },
+      "observed_protected_ci": {
+        "run_id": 50733104838,
+        "run_url": "https://github.com/hodge-computer/sextics/actions/runs/50733104838",
+        "name": "Solve proposal",
+        "event": "pull_request_target",
+        "path": ".github/workflows/solve-proposal.yml",
+        "head_sha": "5c16a73a7ca874e6e1d8a18bfd3b0273868fe66f",
+        "attempt": 1,
+        "conclusion": "success",
+        "job_id": 156551645571,
+        "job_url": "https://github.com/hodge-computer/sextics/actions/runs/50733104838/job/156551645571",
+        "job_name": "Protected proposal verification",
+        "job_conclusion": "success",
+        "started_at": "2026-12-21T05:10:43Z",
+        "completed_at": "2026-12-21T05:20:35Z",
+        "steps": [
+          {
+            "name": "Set up job",
+            "conclusion": "success"
+          },
+          {
+            "name": "Confirm PR and base are still current",
+            "conclusion": "success"
+          },
+          {
+            "name": "Check out the trusted base",
+            "conclusion": "success"
+          },
+          {
+            "name": "Fetch immutable proposal commit",
+            "conclusion": "success"
+          },
+          {
+            "name": "Prepare Python",
+            "conclusion": "success"
+          },
+          {
+            "name": "Install trusted Python dependencies",
+            "conclusion": "success"
+          },
+          {
+            "name": "Install pinned Lean toolchain",
+            "conclusion": "success"
+          },
+          {
+            "name": "Reuse pinned protected Lean dependencies",
+            "conclusion": "success"
+          },
+          {
+            "name": "Prepare protected dependencies",
+            "conclusion": "success"
+          },
+          {
+            "name": "Cache sandbox base image",
+            "conclusion": "success"
+          },
+          {
+            "name": "Load or export native Ubuntu sandbox image",
+            "conclusion": "success"
+          },
+          {
+            "name": "Verify exact statement, kernel replay, and axioms",
+            "conclusion": "success"
+          },
+          {
+            "name": "Preserve check receipts",
+            "conclusion": "success"
+          },
+          {
+            "name": "Reject a result for a superseded PR or base",
+            "conclusion": "success"
+          },
+          {
+            "name": "Explain a failed check",
+            "conclusion": "skipped"
+          },
+          {
+            "name": "Record result on the submitted commit",
+            "conclusion": "success"
+          },
+          {
+            "name": "Post Cache sandbox base image",
+            "conclusion": "success"
+          },
+          {
+            "name": "Post Reuse pinned protected Lean dependencies",
+            "conclusion": "success"
+          },
+          {
+            "name": "Post Prepare Python",
+            "conclusion": "success"
+          },
+          {
+            "name": "Post Check out the trusted base",
+            "conclusion": "success"
+          },
+          {
+            "name": "Complete job",
+            "conclusion": "success"
+          }
+        ],
+        "metadata_files": [
+          "C:\\Users\\anaxe\\Documents\\Codex\\2026-10-16\\what-is-hodge-theory-by-the\\work\\discussion-monitor\\context-20261221T162025Z\\acceptances\\pr-347-checks.json",
+          "C:\\Users\\anaxe\\Documents\\Codex\\2026-10-16\\what-is-hodge-theory-by-the\\work\\discussion-monitor\\context-20261221T162025Z\\acceptances\\pr-347-run.json",
+          "C:\\Users\\anaxe\\Documents\\Codex\\2026-10-16\\what-is-hodge-theory-by-the\\work\\discussion-monitor\\context-20261221T162025Z\\acceptances\\pr-347-jobs.json",
+          "C:\\Users\\anaxe\\Documents\\Codex\\2026-10-16\\what-is-hodge-theory-by-the\\work\\discussion-monitor\\context-20261221T162025Z\\acceptances\\pr-347-artifacts.json"
+        ]
+      },
+      "downloaded_receipt": {
+        "artifact": {
+          "id": 17408804985,
+          "node_id": "MDg6QXJ0aWZhY3QxNzQwODgwNDk4NQ==",
+          "name": "solve-347-5c16a73a7ca874e6e1d8a18bfd3b0273868fe66f",
+          "size_in_bytes": 15753,
+          "url": "https://api.github.com/repos/hodge-computer/sextics/actions/artifacts/17408804985",
+          "archive_download_url": "https://api.github.com/repos/hodge-computer/sextics/actions/artifacts/17408804985/zip",
+          "expired": false,
+          "digest": "sha256:e4c114db8565ad01c66c69834a162cea2a9bb09b651a01d24820d44c0f5055ab",
+          "created_at": "2026-12-21T05:20:07Z",
+          "updated_at": "2026-12-21T05:20:07Z",
+          "expires_at": "2027-01-20T05:20:06Z",
+          "workflow_run": {
+            "id": 50733104838,
+            "repository_id": 1421053477,
+            "head_repository_id": 1442308480,
+            "head_branch": "solve/short-power-five",
+            "head_sha": "5c16a73a7ca874e6e1d8a18bfd3b0273868fe66f"
+          }
+        },
+        "download_and_sha256": {
+          "pr": 347,
+          "id": 17408804985,
+          "file": "C:\\Users\\anaxe\\Documents\\Codex\\2026-10-16\\what-is-hodge-theory-by-the\\work\\discussion-monitor\\context-20261221T162025Z\\acceptances\\artifact-17408804985.bin",
+          "expected": "sha256:e4c114db8565ad01c66c69834a162cea2a9bb09b651a01d24820d44c0f5055ab",
+          "actual": "sha256:e4c114db8565ad01c66c69834a162cea2a9bb09b651a01d24820d44c0f5055ab",
+          "match": true,
+          "size": 15753
+        },
+        "report_file": "C:\\Users\\anaxe\\Documents\\Codex\\2026-10-16\\what-is-hodge-theory-by-the\\work\\discussion-monitor\\context-20261221T162025Z\\acceptances\\pr-347-report-text\\report.json",
+        "report": {
+          "schemaVersion": 2,
+          "mode": "live",
+          "instanceId": "short-power-five",
+          "pullRequest": 347,
+          "githubLogin": "kejace",
+          "baseCommit": "c04ff1ecd8fc8a45ce32322077954d95c0d442b9",
+          "headCommit": "5c16a73a7ca874e6e1d8a18bfd3b0273868fe66f",
+          "checkedAt": "2026-12-21T05:12:35.327183+00:00",
+          "companionFiles": [
+            "formal/lean/HodgeComputer/Constructions/DoubleOctic/PoleReduction.lean"
+          ],
+          "libraryModules": [
+            "HodgeComputer.Constructions.DoubleOctic.PoleReduction"
+          ],
+          "leanVersion": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+          "kernelReplay": true,
+          "axioms": [
+            "propext",
+            "Quot.sound",
+            "Classical.choice"
+          ],
+          "witnessChecked": false,
+          "theorem": "Submission.certificate",
+          "sandbox": "docker-no-network",
+          "toolchain": "leanprover/lean4:v4.36.0",
+          "result": "lean-checked-awaiting-owner"
+        },
+        "report_stage": "Pre-merge protected verification awaiting owner; published acceptance established separately above."
+      },
+      "receipt_gaps": []
+    }
+  ],
+  "limits": [
+    "No repository proof code, Lean, verifier, build, research calculation, or artifact content was executed.",
+    "Archives were retained as inert bytes, SHA256 checked against GitHub metadata, and report.json read as UTF-8 data.",
+    "Report result lean-checked-awaiting-owner precedes owner merge and separate acceptance publication; those are distinct evidence stages.",
+    "PR author local-check claims remain labeled as author reports; the observed protected jobs and downloaded reports provide separate evidence.",
+    "No upstream writes, notebook-checkout modifications, authentication loops, retries, or repeated polling."
+  ],
+  "request_errors": [],
+  "environment_errors": [
+    "Initial sandbox exec failed: CreateProcess { message: \"Rejected(\\\"Failed to create unified exec process: CreateProcessWithLogonW failed: 1920\\\")\" }",
+    "Initial escalated directory read: Cannot find path C:\\Users\\anaxe\\Documents\\Codex\\2026-10-16\\what-is-hodge-theory-by-the\\work\\discussion-monitor\\context-20261221T162025Z because it does not exist. Authorized evidence directory subsequently created."
+  ]
+}
