@@ -1,0 +1,170 @@
+{
+  "reviewed_utc": "2026-12-22T16:35:28.243Z",
+  "status": "completed_source_status_review_only",
+  "repository": "hodge-computer/sextics",
+  "base": "01cd2296eebc946420c022f054fc415988ab4e65",
+  "head": "b8fd25ccfc88b23496da06bbf4873e782c598306",
+  "scope": "PR 353/354/355 metadata and changed prose, final-head display/maintenance documentation, and six supplementary solution explanations. No mathematical validity, proof, or certificate verification.",
+  "actions": {
+    "network": "Six read-only GitHub connector calls: metadata and changed filenames for PRs 353, 354, 355; no upstream writes or communications.",
+    "local": "Read notebook AGENTS.md and saved repository comparison; extracted source patches and wrote only this review and its book-display evidence directory.",
+    "not_performed": [
+      "Research or mathematical verification",
+      "Build, Lean, kernel replay, algebra, verifier, or rendering scripts",
+      "Browser or UI execution",
+      "Notebook edits",
+      "Upstream publication"
+    ]
+  },
+  "evidence": [
+    "book-display/pr-metadata.json",
+    "book-display/pr-changed-filenames.json",
+    "book-display/cached-prose-patches.json",
+    "../latest-repository-heads.json"
+  ],
+  "pull_requests": [
+    {
+      "number": 353,
+      "title": "Refresh the atlas views and add the double-plane construction to Chapter 2",
+      "url": "https://github.com/hodge-computer/sextics/pull/353",
+      "author": "benediamond",
+      "merged": true,
+      "merged_at": "2026-12-21T22:30:50Z",
+      "merge_commit_sha": "b022ae919ec8f3fbdb2cbf97271ce22962efe91d"
+    },
+    {
+      "number": 354,
+      "title": "Trace atlas divisors locally and illustrate double planes on the homepage",
+      "url": "https://github.com/hodge-computer/sextics/pull/354",
+      "author": "benediamond",
+      "merged": true,
+      "merged_at": "2026-12-22T00:15:14Z",
+      "merge_commit_sha": "bd827514c37c7055f2b1e4fa84a4ae150195cecd"
+    },
+    {
+      "number": 355,
+      "title": "Construct fields from line and bitangent resultants and simplify homogeneous extraction",
+      "url": "https://github.com/hodge-computer/sextics/pull/355",
+      "author": "benediamond",
+      "merged": true,
+      "merged_at": "2026-12-22T16:01:09Z",
+      "merge_commit_sha": "2b70fa224c0c63d65ff3effaaead09a275e1181e"
+    }
+  ],
+  "historical_boundary": "PR 353 and 354 statements that the transverse target has no display and the existing accepted proof is unchanged apply at those PR merges. PR 355's mathematical alternatives likewise predate PR 356. The final monitored head includes PR 356; its proof replacements and three new certificate displays are delegated to the separate certificate review.",
+  "book_claims": [
+    {
+      "topic": "Double planes and 28 bitangents",
+      "source": "https://github.com/hodge-computer/sextics/blob/b8fd25ccfc88b23496da06bbf4873e782c598306/docs/02-explicit-constructions.md#24a-double-planes-and-the-28-bitangents",
+      "classification": "Author-written mathematical construction, not independently verified in this review",
+      "summary": "Chapter 2 adds a smooth ternary-quartic, characteristic-zero double-plane construction. The text claims the bitangent product suffices at all pole orders and a polynomial numerator in quartic coefficients at q=1; PR 355 revises the explanation around coefficient differentiation and Euler correction. The statement that no separate discriminant factor is needed is scoped to the described polynomial normalization and surviving denominator."
+    },
+    {
+      "topic": "Cubic lines, index-one hypersurfaces, and passive parameters",
+      "source": "https://github.com/hodge-computer/sextics/blob/b8fd25ccfc88b23496da06bbf4873e782c598306/docs/02-explicit-constructions.md",
+      "classification": "Author-written mathematical construction with stated hypotheses",
+      "summary": "The added projected-line section describes a degree-nine equation for cubic lines and the product of their projected planes, with passive coefficient clearing kept separate. Section 2.4B treats smooth degree-d hypersurfaces in P^d over characteristic zero; PR 355 expressly calls the dimension assumption essential. Keeping one coordinate fixed is described as giving degree bounds 42 for quadric-contact-broken and 84 across two holdout-q2 endpoints. At PR 355 these were described as alternatives to the existing finite-algebra proofs; final-head proof status belongs to the PR 356 review."
+    },
+    {
+      "topic": "Homogeneous extraction",
+      "sources": [
+        "https://github.com/hodge-computer/sextics/blob/b8fd25ccfc88b23496da06bbf4873e782c598306/docs/02-explicit-constructions.md",
+        "https://github.com/hodge-computer/sextics/blob/b8fd25ccfc88b23496da06bbf4873e782c598306/data/holdout/solution.md"
+      ],
+      "classification": "Reported proof simplification and prose update; not checked here",
+      "summary": "PR 355 says a product-rule error-term identity replaces a cancellation argument in ResidueCalculus while preserving the extraction theorem, witnesses, and callers. Section 2.7 separately describes lower multiplicities for residue representatives without changing reduced support. The holdout explanation uses the same finite homogeneous-degree formulation and continues to disclaim a minimal or optimized degree."
+    }
+  ],
+  "corrections": [
+    {
+      "path": "data/symmetric-sextic-residual/solution.md",
+      "source": "https://github.com/hodge-computer/sextics/blob/b8fd25ccfc88b23496da06bbf4873e782c598306/data/symmetric-sextic-residual/solution.md",
+      "material": true,
+      "observed_changes": [
+        "Title and account now describe moving lines on a two-parameter family of cubic surfaces, rather than presenting the auxiliary object simply as a cubic threefold. Chapter 3B clarifies the fixed-parameter affine cone/projective cubic surface distinction.",
+        "Quotient description adds block signs; residue character and normalized weight expressions are corrected.",
+        "Seven-term calculation is renamed Poisson identity: only the last bracket is vertical; six mix base and fiber coordinates.",
+        "Norm account replaces the earlier Q5^3 factor claim. New text gives a norm proportional to U^15 times the twelfth power of the monic pivot quadratic times P34; Q5 is the quadratic leading coefficient, is coprime to the full norm, and appears in a subsequent reduction denominator.",
+        "Specialization is corrected from (2,1,5) to (2,3,5) over F_1009, with lifted Bezout identities described.",
+        "The previous claim that expanded certificates necessarily reach high hundreds/thousands in degree is removed. The text now describes cancellation before summing, eliminating separate norms of det M and U V, and leaves further cancellations, chart boundaries and physical-lift denominators relevant to an expanded certificate."
+      ],
+      "limit": "These are observed changes in source assertions, not independent confirmation of the algebra or formal proof."
+    },
+    {
+      "path": "docs/03b-weighted-threefolds.md",
+      "source": "https://github.com/hodge-computer/sextics/blob/b8fd25ccfc88b23496da06bbf4873e782c598306/docs/03b-weighted-threefolds.md",
+      "material": true,
+      "observed_changes": [
+        "Recasts vertical Poisson elimination as source-dependent candidate construction rather than claiming it absorbs every fiber-dependent source automatically.",
+        "Requires isolation of the squarefree branch factor and nondegenerate chart recovery instead of identifying all resultant norm roots directly with moving-line sheets.",
+        "Adds the stated Jacobian cancellation before summing, and distinguishes the actual pole set from resultant factors.",
+        "Separates normalized-trace descent from an ordinary trace when sheet fields are rational in their branch root."
+      ],
+      "limit": "Book explanation scope only; no validation of these arguments."
+    }
+  ],
+  "supplementary_solution_scope": [
+    {
+      "path": "data/cycle-q2/solution.md",
+      "change": "Adds a claimed forced derivative factor modulo F for every clearing of this particular field.",
+      "limit": "Field-specific lower constraint; not a complete denominator or support description."
+    },
+    {
+      "path": "data/cycle-three/solution.md",
+      "change": "Explains apparent-denominator cancellation between two corrections.",
+      "limit": "Explicitly confined to those corrections; transported Jacobian primitive may have other poles."
+    },
+    {
+      "path": "data/holdout/solution.md",
+      "change": "Updates homogeneous extraction to the shared product-rule identity.",
+      "limit": "No minimal or optimized degree is claimed."
+    },
+    {
+      "path": "data/klein-hesse/solution.md",
+      "change": "Explains the denominator as a triangle over a cubic coefficient field and describes the existing field in triangle coordinates.",
+      "limit": "Geometric explanation of the specified denominator; no broader theorem or acceptance change established by this review."
+    },
+    {
+      "path": "data/split-ternary-q2/solution.md",
+      "change": "Adds a claimed forced factor/ideal membership for every clearing of this chosen field.",
+      "limit": "Still states existential construction without expanded denominator or six exported witnesses; no complete support follows from the new factor statement."
+    }
+  ],
+  "display_and_runtime": {
+    "sources": [
+      "https://github.com/hodge-computer/sextics/blob/b8fd25ccfc88b23496da06bbf4873e782c598306/MAINTAINING.md",
+      "https://github.com/hodge-computer/sextics/pull/353",
+      "https://github.com/hodge-computer/sextics/pull/354"
+    ],
+    "observed_documentation_changes": [
+      "PR 353 aligns the two reflection views and adjusts selected camera distances; author reports normalization of all 71 distinct views.",
+      "Every surface is generated in-browser. Atlas divisors are traced locally from factor programs and reused through camera changes; final-head documentation places tracing in a separate worker, presents the surface before tracing finishes, and isolates late replies by per-trace ports.",
+      "Homepage uses the One reflection section with its own crop, ships precomputed curves, and assigns different colors to bitangents, branch locus and coordinate sections. Documentation explicitly labels these layers decorative and independent of either atlas target's accepted denominator.",
+      "The five factored displays introduced in PR 354 are completed-square-nambu-holdout, klein-hesse, collision-h3, cofactor-mixed, and family-shear. The author says builder identities are exact before worker rounding; Klein uses a cubic coefficient field and the shear identity is modulo F.",
+      "Final-head documentation adds quadratic-norm display-program and branch-sampling descriptions, which concern numerical tracing and do not upgrade its evidence status."
+    ],
+    "exact_vs_numeric": "Source-bound denominator programs and author-reported exact builder checks are distinct from rounded worker inputs, sampled curves and shader highlights. A mesh cannot establish smoothness, topology or certificate validity; finite sampling can miss loops or tangencies, and nearby sheets can share highlights.",
+    "historical_benchmarks": "PR 354's 43 finite traces, 59 ms median/246 ms maximum cached tracing times, recovered lengths, transfer-size and generation-time figures are explicitly author/device/mesh-specific diagnostics, not correctness guarantees or measurements performed by this reviewer."
+  },
+  "maintenance_policy": {
+    "sources": [
+      "https://github.com/hodge-computer/sextics/blob/b8fd25ccfc88b23496da06bbf4873e782c598306/MAINTAINING.md",
+      "https://github.com/hodge-computer/sextics/blob/b8fd25ccfc88b23496da06bbf4873e782c598306/infra/aws/README.md"
+    ],
+    "substantive_presentation_rule": "An atlas highlight must represent the complete reduced zero set of one specified certificate denominator on the chosen real section, including factors contributing only isolated real points. Repeated multiplicities are omitted. Alternative charts/certificates are separate constructions; partial support remains unavailable.",
+    "continuing_boundary": "The document still separates formalStatus from divisor availability and says an existential proof can earn credit without witness.json. A presentation file must cite relevant definitions and provide an exact program; it does not modify accepted proof, record, witness or credit and must not identify an arbitrary geometric curve with the certificate divisor.",
+    "operating_vs_rendering": "The inspected changes update visualization architecture, evidence/display rules and packaged assets. They are not evidence of changed publication authorization, protected target contracts, acceptance rules or attribution ownership.",
+    "packaging": "infra/aws/README changes from selected surface meshes/buffers to only the selected homepage curve file under assets/meshes; extra files fail packaging. Symlink refusal and exclusions for repository internals, credentials, server sources, dependencies and caches remain in the shown context."
+  },
+  "attribution": {
+    "pr_authorship": "All three PRs are authored by benediamond.",
+    "observed": "PR 353 explicitly attributes the then-accepted Fermat-cover proof to DiamondJM and says its explanation/attribution are unchanged at that merge. PR 355 says Prepared with OpenAI ChatGPT. The final accepted-proof replacement attribution belongs to the separate PR 356 review.",
+    "limit": "No claim is made here that the final-head source attribution is exhaustively audited."
+  },
+  "limitations": [
+    "No independent mathematical, symbolic, numerical, Lean or kernel checks performed.",
+    "PR verification sections are author reports; CI corroboration is assigned to another reviewer.",
+    "Cached combined patches include PR 356 changes and are not individually assigned to PR 353/354/355 unless supported by PR metadata or changed filename lists.",
+    "Full protected-record identity and policy-pin accounting are handled by the parent reviewer."
+  ]
+}

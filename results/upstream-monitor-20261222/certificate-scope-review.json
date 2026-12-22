@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "reviewed_at": "2026-12-22T16:35:10.071Z",
+  "repository": "hodge-computer/sextics",
+  "old_ref": "01cd2296eebc946420c022f054fc415988ab4e65",
+  "new_ref": "b8fd25ccfc88b23496da06bbf4873e782c598306",
+  "scope": "Bounded source/status monitoring. Author prose, target/acceptance metadata and declaration interfaces only; no mathematical correctness or proof-logic review.",
+  "limits": {
+    "proofs_checked": false,
+    "lean_run": false,
+    "verifiers_run": false,
+    "builds_run": false,
+    "archives_downloaded": false,
+    "upstream_writes": false,
+    "ci_status": "Separate CI agent; no observed-job result asserted here.",
+    "fetch_method": "GitHub connector read-only requests; no gh calls or authentication retries."
+  },
+  "pr": {
+    "url": "https://github.com/hodge-computer/sextics/pull/356",
+    "number": 356,
+    "state": "closed",
+    "merged": true,
+    "mergeable": false,
+    "draft": false,
+    "body": "This maintenance PR builds on #355. Each application uses a construction from Chapter 2. The protected targets, original solve credit and homepage stay unchanged. The three holdout entries share a new section and camera.\n\n## Three strict certificates\n\n- [One reflection · transverse sector](https://github.com/hodge-computer/sextics/blob/3cfc465e5e56376235d1951df8a30d36bc65d77c/data/one-reflection-y2-sector/solution.md) uses a moving quartic. Over a quadratic cover the radial field leaves a cubic error, which the bitangent field cancels. The directional equation removes the extra radial factor after descent. At $(0,0,0,0,1,i)$ the two specialized denominators are both $-2^{44}$. Their norm has degree 408. Lean checks the polynomial identities by integer arithmetic and proves legality and the cleared identity. Credit remains with `DiamondJM` via #144.\n- [Holdout · pole order two](https://github.com/hodge-computer/sextics/blob/3cfc465e5e56376235d1951df8a30d36bc65d77c/data/holdout-q2/solution.md) uses two endpoint reflections and a cubic directional resultant for each. The common denominator has degree 84. Credit remains with `HeadOfNaps` via #124.\n- [Quadric contact · broken reflections](https://github.com/hodge-computer/sextics/blob/3cfc465e5e56376235d1951df8a30d36bc65d77c/data/quadric-contact-broken/solution.md) uses a single directional resultant in three moving coordinates, giving degree 42. Credit remains with `HeadOfNaps` via #122.\n\n## Computing the witnesses in Lean\n\nBoth cubics use [the same directional resultant](https://github.com/hodge-computer/sextics/blob/3cfc465e5e56376235d1951df8a30d36bc65d77c/formal/lean/HodgeComputer/Constructions/CubicSurfaces/DirectionalResultant.lean) and differentiate it to first order in the source directions. The double plane uses a four-by-four Bézout determinant with the three coefficient variations. Mathlib’s `eval%` evaluates these formulas during elaboration. The resulting polynomials supply candidates only. The kernel checks the differential identities, homogeneity and legality independently. No external generator or coefficient files are needed to compile the proofs.\n\nAll three use [`Packing`](https://github.com/hodge-computer/sextics/blob/3cfc465e5e56376235d1951df8a30d36bc65d77c/formal/lean/HodgeComputer/Constructions/PolynomialEncoding/Packing.lean) to check polynomial identities. Given a strict degree bound per variable and a bit width per coefficient, it computes the evaluation point and applies the existing arbitrary-arity Kronecker theorem. Each application proves the bounds and one integer equality per identity. The two larger examples use bit shifts on their sparse representations and prove agreement with the shared evaluator.\n\n## Highlighting the entire denominator\n\nThe graphics worker presents the surface as soon as the mesh is ready. A separate worker traces the denominator on a copy of the mesh while the graphics worker continues to orbit, handle input and send heartbeats. Only the divisor toggle waits. Changing scenes terminates the trace and each job has a private reply port.\n\nThe worker traces each denominator on the saved section. For a quadratic norm, both real sheets are traced. Where the sheets are conjugate, both real and imaginary parts of a factor must vanish. The 9,484 terms of the cleared bitangent polynomial are regrouped for evaluation in the browser. This is the most expensive trace, taking about nine seconds of computation in a local Node run. The mesh took under a second.\n\nThe tracer clips triangles at the boundary between the two regions. It samples where the shifted input changes sign and can take a second sample near the boundary using an optional polynomial in the display data. Both steps separate close pairs of roots that can leave the same sign at both ends of an edge. Only zeros of the actual factors contribute to the highlight. At resolution 128 the transverse-sector trace went from 1,024 loose ends to zero. It also had no loose ends at 72, 144 and 224.\n\nThe holdout, its pole-two target and its bundle share seed 1053038896. The standard camera fit gives distance 3.83111. On this section the first endpoint resultant cuts real curves and the other contributes isolated points. Rewriting each resultant modulo the sextic avoids cancellation near both coordinate pairs. Reducing the dependence on the third pair to a quadratic lets the endpoints share coefficients. Sampling the actual factor where $(x^6+y^6)(a^6+b^6)$ changes sign separates nearby roots. The sampling polynomial contributes no curves.\n\nFor broken reflections two evaluations of the same resultant lose accuracy near different coordinate planes. The degree-60 display polynomial agrees with the degree-42 denominator times a strictly positive factor on this section. A separate degree-42 evaluation reproduced the same segment counts at three resolutions.\n\nEach program represents the whole zero set. Numerical sampling can still miss small components or tangencies. Isolated points are refined by Newton iteration in the surface tangent plane.\n\n## Verification\n\nCompared the generated Lean polynomials with the expanded witnesses from the previous revision. All 58,725 terms agree, including coefficients and exponents. The three explanations pass KaTeX validation and the modules pass the Lean style checks. The repository build checks the shared library and the three applications, including kernel replay and axiom audits. After the holdout update, all 45 other displays produced byte-identical traces at resolution 128.\n\nBoth rearranged endpoint resultants have zero remainder against the previous expressions modulo the sextic. On the new section the full-resolution trace has 23 connected curve components, down from 186 fragments. There were no loose ends at resolutions 72, 128, 144 or 224. Total traced length at 128 and 224 differed by less than 0.4%. The number of small components and point marks varies with resolution.\n\nA worker-thread test with simulated graphics kept sending frames and heartbeats and changing the orbit throughout the transverse-sector trace. It also exercised cancellation and mesh reuse. The holdout and transverse-sector shader output was checked separately with Mesa GLES.\n\nPrepared with OpenAI ChatGPT assistance.",
+    "title": "Verify and display the degree-408 bitangent and degree-84 and 42 cubic certificates",
+    "base": "main",
+    "base_sha": "2b70fa224c0c63d65ff3effaaead09a275e1181e",
+    "head": "math/traceable-certificates",
+    "head_sha": "3cfc465e5e56376235d1951df8a30d36bc65d77c",
+    "head_repo_id": 1421053477,
+    "head_repo_full_name": "hodge-computer/sextics",
+    "merge_commit_sha": "b8fd25ccfc88b23496da06bbf4873e782c598306",
+    "user": {
+      "login": "benediamond",
+      "name": "benediamond",
+      "email": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/30356252?v=4",
+      "id": 30356252
+    },
+    "requested_reviewers": null,
+    "requested_team_reviewers": null,
+    "diff": null,
+    "comments": null,
+    "created_at": "2026-12-22T03:40:52Z",
+    "updated_at": "2026-12-22T16:21:37Z",
+    "closed_at": "2026-12-22T16:21:35Z",
+    "merged_at": "2026-12-22T16:21:35Z",
+    "commits": 9,
+    "changed_files": 129,
+    "additions": 8886,
+    "deletions": 8888,
+    "display_url": "https://github.com/hodge-computer/sextics/pull/356",
+    "display_title": "Verify and display the degree-408 bitangent and degree-84 and 42 cubic certificates",
+    "body_evidence_file": "certificate-scope/pr-356.json"
+  },
+  "findings": {
+    "maintenance_not_new_acceptance": true,
+    "acceptance_and_target_metadata_unchanged": true,
+    "declared_entrypoint": "Submission.certificate : HodgeComputer.HasCertificate HodgeSubmission.F HodgeSubmission.q HodgeSubmission.A",
+    "entrypoint_scope": "The same existential certificate interface is declared for all three. HasCertificate quantifies D, N and Q over complex-coefficient AmbientPoly. It does not fix the denominator degree, require Q=0, assert rational coefficients, or claim a fully expanded coefficient export.",
+    "degree_caution": "The author describes degrees 408, 84 and 42 as the degrees of particular denominators, not optimal/minimal bounds. The bounded signature inspection did not locate unconditional D.totalDegree = 408/84/42 declarations. Do not promote the prose to independent degree verification or claim minimality.",
+    "witness_caution": "PR 356 describes compact formulas elaborated by eval% into candidate polynomials and integer-identity checks. Its comparison of 58,725 terms with earlier expanded witnesses is an author report, not a comparison rerun by this monitor. No complete expanded six-variable witness was independently exported or audited.",
+    "historical_scope": "Compare the pinned old monitor checkpoint with the pinned merge. PR 356 states that it builds on #355; this report does not assign every intervening construction change solely to PR 356.",
+    "existing_metadata_note": "one-reflection-y2-sector/provenance.json still contains a preexisting 'no accepted proof' existenceStatus string at both refs. Its unchanged acceptance.json records acceptance through #144; do not treat that stale provenance text as a new status reversal."
+  },
+  "instances": [
+    {
+      "id": "one-reflection-y2-sector",
+      "q": 1,
+      "acceptance": {
+        "githubLogin": "DiamondJM",
+        "pr": 144,
+        "acceptedAt": "2026-10-19T20:58:42Z",
+        "unchanged": true
+      },
+      "author_claim": {
+        "degree": 408,
+        "strict_Q_zero": true,
+        "construction": "Moving quartic / bitangent-product construction on two sheets, norm denominator and descent.",
+        "numerator_degree": 409
+      },
+      "declared_scope": {
+        "wrapper": "Existential complex-coefficient HasCertificate.",
+        "supporting_declarations": "Reflection408.descend assumes a homogeneous degree-408 denominator, nonzero denominator and IsRelPrime F D, plus other hypotheses, and concludes HasCertificate. Reflection408.cancel concludes an existential homogeneous degree-408 polynomial under hypotheses. Neither is an unconditional exact total-degree theorem.",
+        "strictness": "The solution and PR explicitly claim zero quotient. The inspected exposed entrypoint is existential; no separate unconditional final Verify ... 0 signature was encountered in this bounded inspection.",
+        "rationality": "The acceptance contract is over complex polynomials. Descent of the quadratic-sheet expression in the prose is not by itself a reviewed rational-coefficient certificate theorem."
+      },
+      "prior_history": "Old solution: finite algebraic existence via Fermat cover and moving conic; adapted fqlx's accepted holdout construction. Credits fqlx, HeadOfNaps infrastructure, fringewidth's hidden-reflection observation, repository authors including Benjamin E. Diamond, and Claude Code assistance for DiamondJM. Preserve these as prior history; the maintenance PR does not replace original solve credit."
+    },
+    {
+      "id": "holdout-q2",
+      "q": 2,
+      "acceptance": {
+        "githubLogin": "HeadOfNaps",
+        "pr": 124,
+        "acceptedAt": "2026-10-19T14:03:12Z",
+        "unchanged": true
+      },
+      "author_claim": {
+        "degree": 84,
+        "strict_Q_zero": true,
+        "construction": "Two endpoint reflections, each with a cubic directional resultant of degree 42; product denominator."
+      },
+      "declared_scope": {
+        "wrapper": "Existential complex-coefficient HasCertificate.",
+        "supporting_declarations": "Endpoint.verify (f : Data) (k z : complex) with a cube-root hypothesis declares Verify F (target k z) 6 2 (D f k) (W f k z) 0. This exposes strictness for an endpoint; the combined Solution.certificate interface remains existential.",
+        "rationality": "Complex root of unity is used. The prior solution explicitly states that it uses complex coefficients and does not require rational descent. No rational final-certificate theorem was identified in this bounded inspection."
+      },
+      "prior_history": "Old solution: strict finite-algebra two-endpoint construction, degree-27 line algebra, quadratic solver and pole-two correction, then homogeneous clearing and product combination. Endpoint-reflection idea credited to Jason Long (HeadOfNaps), with ChatGPT assistance; infrastructure adapted from accepted quadric-contact-broken and informed by one-reflection. Current solution retains Jason Long's endpoint-reflection credit and Codex formalization/resultant assistance."
+    },
+    {
+      "id": "quadric-contact-broken",
+      "q": 1,
+      "acceptance": {
+        "githubLogin": "HeadOfNaps",
+        "pr": 122,
+        "acceptedAt": "2026-10-19T07:37:50Z",
+        "unchanged": true
+      },
+      "author_claim": {
+        "degree": 42,
+        "strict_Q_zero": true,
+        "construction": "Single directional resultant in three moving coordinates.",
+        "numerator_degree": 43
+      },
+      "declared_scope": {
+        "wrapper": "Existential complex-coefficient HasCertificate.",
+        "supporting_declarations": "Contact.verify (f : Data) declares Verify F A 6 1 (D f) (W f) 0. Contact.field_contraction and Contact.div_zero are separately declared. These are source declarations, not a kernel replay by this monitor.",
+        "rationality": "The prior solution describes a rational construction followed by coefficient extension to complex. The current exposed contract is complex; this review does not independently establish rationality or a rational expanded witness."
+      },
+      "prior_history": "Old solution: finite-algebra line/contact certificate, degree-27 determinant/adjugate framework, homogeneous clearing with parameter n and denominator degree 2n+58, then rational-to-complex extension. Preserve original HeadOfNaps #122 acceptance and acknowledgements of repository/Lean/mathlib contributors. Current solution explicitly credits Jason Long for cubic coordinates, with ChatGPT assistance, and Codex for resultant/formalization."
+    }
+  ],
+  "evidence_files": [
+    "certificate-scope/pr-356.json",
+    "certificate-scope/pr-356-changed-files.json",
+    "certificate-scope/metadata-before-after.json",
+    "certificate-scope/declaration-signatures.json",
+    "certificate-scope/one-reflection-y2-sector-old-solution.md",
+    "certificate-scope/one-reflection-y2-sector-new-solution.md",
+    "certificate-scope/holdout-q2-old-solution.md",
+    "certificate-scope/holdout-q2-new-solution.md",
+    "certificate-scope/quadric-contact-broken-old-solution.md",
+    "certificate-scope/quadric-contact-broken-new-solution.md"
+  ]
+}

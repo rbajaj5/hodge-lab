@@ -1,0 +1,2036 @@
+{
+  "scope": "Bounded CI metadata review; no source/proof verification or execution; no upstream writes",
+  "repository": "hodge-computer/sextics",
+  "baseline": "01cd2296eebc946420c022f054fc415988ab4e65",
+  "new_main": "b8fd25ccfc88b23496da06bbf4873e782c598306",
+  "prs": [
+    {
+      "url": "https://github.com/hodge-computer/sextics/pull/355",
+      "number": 355,
+      "state": "closed",
+      "merged": true,
+      "mergeable": false,
+      "draft": false,
+      "body": "## Two constructions by differentiation\n\n- Chapter 2, §2.4A constructs the field on a double plane directly from the product of the 28 bitangents. Differentiate the product in three coefficient directions, then apply the Euler correction. The proof that the numerator is polynomial in the quartic coefficients uses the two contacts on each line.\n- Section 2.4B treats a smooth hypersurface of degree $d$ in $\\mathbb P^d$. The directional resultant gives a divergence-free field. Removing its frame hyperplane gives an ordinary certificate supported on the union of lines, with the same reduced support available at higher poles. The dimension assumption is essential to this argument.\n- Keeping one cubic coordinate fixed instead gives strict denominator bounds of 42 for `quadric-contact-broken` and 84 for `holdout-q2` (42 for each endpoint). These are mathematical alternatives to the finite-algebra proofs checked by Lean.\n\n## Homogeneous extraction\n\nIf $D S=H-U$ and $B_D(N)=D\\operatorname{div} N-N(D)$, the product rule gives\n\n$$\nB_H(SN) = S^2 B_D(N)+B_U(SN).\n$$\n\nThe error term starts above the degree being extracted. This removes a cancellation argument from the shared Lean proof in `ResidueCalculus` while preserving the extraction theorem, its witnesses and its callers. Chapter 2 and the `holdout` calculation use the same identity. A separate observation in §2.7 lowers the multiplicities for residue representatives without changing the reduced support.\n\n## Geometry of the denominators\n\n- Derive a degree-nine equation for the lines on a smooth cubic surface and a formula for the product of their projections. Identify the degree-27 determinants in `quadric-contact-broken` and `holdout-q2` with this product over their parameter fields. Passive clearing remains a separate factor.\n- In Chapter 3B, derive the Jacobian cancellation for moving lines. Work it out before the 34-sheet sum in `symmetric-sextic-residual` and correct the norm and specialization details there.\n- Explain the triangle in `klein-hesse`, cancellation between the two corrections in `cycle-three`, and factors forced by the chosen fields in `cycle-q2` and `split-ternary-q2`.\n\nThis maintenance change leaves acceptance records, instance statements, displayed divisors and saved views unchanged.\n\n## Verification\n\n- Ran the maintenance, publication and alert tests, Lean style checks, all three finite witness checks from the repository build, the public content build, record and link validation, and static release packaging.\n- Checked both degree-27 eliminants for separability at their respective good fibers by reduction modulo 101.\n- Verified the bitangent formula by exact polynomial arithmetic on two specializations, checking the directional and divergence equations after clearing denominators.\n- The local dependency plan selects 12 shared modules and 19 accepted solves. Lean compilation and the dependent rechecks run in CI.\n\nPrepared with OpenAI ChatGPT.",
+      "title": "Construct fields from line and bitangent resultants and simplify homogeneous extraction",
+      "base": "main",
+      "base_sha": "bd827514c37c7055f2b1e4fa84a4ae150195cecd",
+      "head": "math/line-norm-and-residue-clearing",
+      "head_sha": "b533e843506ec9036cf549a8a612d3c4ef6f05b3",
+      "head_repo_id": 1421053477,
+      "head_repo_full_name": "hodge-computer/sextics",
+      "merge_commit_sha": "2b70fa224c0c63d65ff3effaaead09a275e1181e",
+      "user": {
+        "login": "benediamond",
+        "name": "benediamond",
+        "email": null,
+        "avatar_url": "https://avatars.githubusercontent.com/u/30356252?v=4",
+        "id": 30356252
+      },
+      "requested_reviewers": null,
+      "requested_team_reviewers": null,
+      "diff": null,
+      "comments": null,
+      "created_at": "2026-12-22T00:19:30Z",
+      "updated_at": "2026-12-22T16:01:14Z",
+      "closed_at": "2026-12-22T16:01:10Z",
+      "merged_at": "2026-12-22T16:01:09Z",
+      "commits": 2,
+      "changed_files": 13,
+      "additions": 437,
+      "deletions": 249,
+      "display_url": "https://github.com/hodge-computer/sextics/pull/355",
+      "display_title": "Construct fields from line and bitangent resultants and simplify homogeneous extraction"
+    },
+    {
+      "url": "https://github.com/hodge-computer/sextics/pull/356",
+      "number": 356,
+      "state": "closed",
+      "merged": true,
+      "mergeable": false,
+      "draft": false,
+      "body": "This maintenance PR builds on #355. Each application uses a construction from Chapter 2. The protected targets, original solve credit and homepage stay unchanged. The three holdout entries share a new section and camera.\n\n## Three strict certificates\n\n- [One reflection · transverse sector](https://github.com/hodge-computer/sextics/blob/3cfc465e5e56376235d1951df8a30d36bc65d77c/data/one-reflection-y2-sector/solution.md) uses a moving quartic. Over a quadratic cover the radial field leaves a cubic error, which the bitangent field cancels. The directional equation removes the extra radial factor after descent. At $(0,0,0,0,1,i)$ the two specialized denominators are both $-2^{44}$. Their norm has degree 408. Lean checks the polynomial identities by integer arithmetic and proves legality and the cleared identity. Credit remains with `DiamondJM` via #144.\n- [Holdout · pole order two](https://github.com/hodge-computer/sextics/blob/3cfc465e5e56376235d1951df8a30d36bc65d77c/data/holdout-q2/solution.md) uses two endpoint reflections and a cubic directional resultant for each. The common denominator has degree 84. Credit remains with `HeadOfNaps` via #124.\n- [Quadric contact · broken reflections](https://github.com/hodge-computer/sextics/blob/3cfc465e5e56376235d1951df8a30d36bc65d77c/data/quadric-contact-broken/solution.md) uses a single directional resultant in three moving coordinates, giving degree 42. Credit remains with `HeadOfNaps` via #122.\n\n## Computing the witnesses in Lean\n\nBoth cubics use [the same directional resultant](https://github.com/hodge-computer/sextics/blob/3cfc465e5e56376235d1951df8a30d36bc65d77c/formal/lean/HodgeComputer/Constructions/CubicSurfaces/DirectionalResultant.lean) and differentiate it to first order in the source directions. The double plane uses a four-by-four Bézout determinant with the three coefficient variations. Mathlib’s `eval%` evaluates these formulas during elaboration. The resulting polynomials supply candidates only. The kernel checks the differential identities, homogeneity and legality independently. No external generator or coefficient files are needed to compile the proofs.\n\nAll three use [`Packing`](https://github.com/hodge-computer/sextics/blob/3cfc465e5e56376235d1951df8a30d36bc65d77c/formal/lean/HodgeComputer/Constructions/PolynomialEncoding/Packing.lean) to check polynomial identities. Given a strict degree bound per variable and a bit width per coefficient, it computes the evaluation point and applies the existing arbitrary-arity Kronecker theorem. Each application proves the bounds and one integer equality per identity. The two larger examples use bit shifts on their sparse representations and prove agreement with the shared evaluator.\n\n## Highlighting the entire denominator\n\nThe graphics worker presents the surface as soon as the mesh is ready. A separate worker traces the denominator on a copy of the mesh while the graphics worker continues to orbit, handle input and send heartbeats. Only the divisor toggle waits. Changing scenes terminates the trace and each job has a private reply port.\n\nThe worker traces each denominator on the saved section. For a quadratic norm, both real sheets are traced. Where the sheets are conjugate, both real and imaginary parts of a factor must vanish. The 9,484 terms of the cleared bitangent polynomial are regrouped for evaluation in the browser. This is the most expensive trace, taking about nine seconds of computation in a local Node run. The mesh took under a second.\n\nThe tracer clips triangles at the boundary between the two regions. It samples where the shifted input changes sign and can take a second sample near the boundary using an optional polynomial in the display data. Both steps separate close pairs of roots that can leave the same sign at both ends of an edge. Only zeros of the actual factors contribute to the highlight. At resolution 128 the transverse-sector trace went from 1,024 loose ends to zero. It also had no loose ends at 72, 144 and 224.\n\nThe holdout, its pole-two target and its bundle share seed 1053038896. The standard camera fit gives distance 3.83111. On this section the first endpoint resultant cuts real curves and the other contributes isolated points. Rewriting each resultant modulo the sextic avoids cancellation near both coordinate pairs. Reducing the dependence on the third pair to a quadratic lets the endpoints share coefficients. Sampling the actual factor where $(x^6+y^6)(a^6+b^6)$ changes sign separates nearby roots. The sampling polynomial contributes no curves.\n\nFor broken reflections two evaluations of the same resultant lose accuracy near different coordinate planes. The degree-60 display polynomial agrees with the degree-42 denominator times a strictly positive factor on this section. A separate degree-42 evaluation reproduced the same segment counts at three resolutions.\n\nEach program represents the whole zero set. Numerical sampling can still miss small components or tangencies. Isolated points are refined by Newton iteration in the surface tangent plane.\n\n## Verification\n\nCompared the generated Lean polynomials with the expanded witnesses from the previous revision. All 58,725 terms agree, including coefficients and exponents. The three explanations pass KaTeX validation and the modules pass the Lean style checks. The repository build checks the shared library and the three applications, including kernel replay and axiom audits. After the holdout update, all 45 other displays produced byte-identical traces at resolution 128.\n\nBoth rearranged endpoint resultants have zero remainder against the previous expressions modulo the sextic. On the new section the full-resolution trace has 23 connected curve components, down from 186 fragments. There were no loose ends at resolutions 72, 128, 144 or 224. Total traced length at 128 and 224 differed by less than 0.4%. The number of small components and point marks varies with resolution.\n\nA worker-thread test with simulated graphics kept sending frames and heartbeats and changing the orbit throughout the transverse-sector trace. It also exercised cancellation and mesh reuse. The holdout and transverse-sector shader output was checked separately with Mesa GLES.\n\nPrepared with OpenAI ChatGPT assistance.",
+      "title": "Verify and display the degree-408 bitangent and degree-84 and 42 cubic certificates",
+      "base": "main",
+      "base_sha": "2b70fa224c0c63d65ff3effaaead09a275e1181e",
+      "head": "math/traceable-certificates",
+      "head_sha": "3cfc465e5e56376235d1951df8a30d36bc65d77c",
+      "head_repo_id": 1421053477,
+      "head_repo_full_name": "hodge-computer/sextics",
+      "merge_commit_sha": "b8fd25ccfc88b23496da06bbf4873e782c598306",
+      "user": {
+        "login": "benediamond",
+        "name": "benediamond",
+        "email": null,
+        "avatar_url": "https://avatars.githubusercontent.com/u/30356252?v=4",
+        "id": 30356252
+      },
+      "requested_reviewers": null,
+      "requested_team_reviewers": null,
+      "diff": null,
+      "comments": null,
+      "created_at": "2026-12-22T03:40:52Z",
+      "updated_at": "2026-12-22T16:21:37Z",
+      "closed_at": "2026-12-22T16:21:35Z",
+      "merged_at": "2026-12-22T16:21:35Z",
+      "commits": 9,
+      "changed_files": 129,
+      "additions": 8886,
+      "deletions": 8888,
+      "display_url": "https://github.com/hodge-computer/sextics/pull/356",
+      "display_title": "Verify and display the degree-408 bitangent and degree-84 and 42 cubic certificates"
+    }
+  ],
+  "fetched_via": "GitHub connector metadata and paginated GET endpoints; no gh subprocess used",
+  "artifact_limit": "Only shared-lean-library compiled artifacts exist for the two repository-build runs. Their bytes were not downloaded or executed.",
+  "replay_limit": "Successful recheck step names establish reported CI success. No kernel/witness replay result or axiom report was present in the inspected metadata, so this review does not independently substantiate kernel replay or axiom audits.",
+  "acceptance_limit": "Publish accepted solve workflow names and successful step names do not establish a new accepted solve. Accepted-record comparison belongs to root's scope; no acceptance changes claimed here.",
+  "pagination": "Complete for inspected submitted-head run/check/status collections and all eight workflow-job collections: page 1 at per_page=100 contains each reported total_count; all runs report attempt 1. No polling or additional attempts triggered.",
+  "raw_evidence_files": [
+    "ci/pr355-runs-page1.json",
+    "ci/pr355-checks-page1.json",
+    "ci/pr355-statuses-page1.json",
+    "ci/run51103469681-jobs-page1.json",
+    "ci/run50935565783-jobs-page1.json",
+    "ci/run50935562146-jobs-page1.json",
+    "ci/run50935562151-jobs-page1.json",
+    "ci/pr356-runs-page1.json",
+    "ci/pr356-checks-page1.json",
+    "ci/pr356-statuses-page1.json",
+    "ci/run51108205182-jobs-page1.json",
+    "ci/run51102198720-jobs-page1.json",
+    "ci/run51102192834-jobs-page1.json",
+    "ci/run51102193074-jobs-page1.json",
+    "ci/run50935565783-artifacts-page1.json",
+    "ci/run51102198720-artifacts-page1.json"
+  ],
+  "findings": [
+    {
+      "pr": 355,
+      "submitted_head": "b533e843506ec9036cf549a8a612d3c4ef6f05b3",
+      "repository_build": {
+        "id": 50935565783,
+        "url": "https://github.com/hodge-computer/sextics/actions/runs/50935565783",
+        "conclusion": "success",
+        "total_jobs": 21,
+        "application_rechecks_observed": 18,
+        "application_jobs": [
+          {
+            "id": 157252456619,
+            "name": "Lean / crossed-ternary-asymmetric",
+            "head_sha": "b533e843506ec9036cf549a8a612d3c4ef6f05b3",
+            "conclusion": "success",
+            "html_url": "https://github.com/hodge-computer/sextics/actions/runs/50935565783/job/157252456619",
+            "steps": [
+              {
+                "name": "Set up job",
+                "conclusion": "success"
+              },
+              {
+                "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+                "conclusion": "success"
+              },
+              {
+                "name": "Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+                "conclusion": "success"
+              },
+              {
+                "name": "Prepare pinned Lean",
+                "conclusion": "success"
+              },
+              {
+                "name": "Restore pinned Lean dependencies",
+                "conclusion": "success"
+              },
+              {
+                "name": "Fetch dependencies if the optional cache is unavailable",
+                "conclusion": "skipped"
+              },
+              {
+                "name": "Restore sandbox base image",
+                "conclusion": "success"
+              },
+              {
+                "name": "Load sandbox base image",
+                "conclusion": "success"
+              },
+              {
+                "name": "Download this run's compiled shared library",
+                "conclusion": "success"
+              },
+              {
+                "name": "Recheck affected mathematics without rebuilding the shared library",
+                "conclusion": "success"
+              },
+              {
+                "name": "Post Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+                "conclusion": "success"
+              },
+              {
+                "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+                "conclusion": "success"
+              },
+              {
+                "name": "Complete job",
+                "conclusion": "success"
+              }
+            ]
+          },
+          {
+            "id": 157252456630,
+            "name": "Lean / cyclic-triple-fano",
+            "head_sha": "b533e843506ec9036cf549a8a612d3c4ef6f05b3",
+            "conclusion": "success",
+            "html_url": "https://github.com/hodge-computer/sextics/actions/runs/50935565783/job/157252456630",
+            "steps": [
+              {
+                "name": "Set up job",
+                "conclusion": "success"
+              },
+              {
+                "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+                "conclusion": "success"
+              },
+              {
+                "name": "Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+                "conclusion": "success"
+              },
+              {
+                "name": "Prepare pinned Lean",
+                "conclusion": "success"
+              },
+              {
+                "name": "Restore pinned Lean dependencies",
+                "conclusion": "success"
+              },
+              {
+                "name": "Fetch dependencies if the optional cache is unavailable",
+                "conclusion": "skipped"
+              },
+              {
+                "name": "Restore sandbox base image",
+                "conclusion": "success"
+              },
+              {
+                "name": "Load sandbox base image",
+                "conclusion": "success"
+              },
+              {
+                "name": "Download this run's compiled shared library",
+                "conclusion": "success"
+              },
+              {
+                "name": "Recheck affected mathematics without rebuilding the shared library",
+                "conclusion": "success"
+              },
+              {
+                "name": "Post Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+                "conclusion": "success"
+              },
+              {
+                "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+                "conclusion": "success"
+              },
+              {
+                "name": "Complete job",
+                "conclusion": "success"
+              }
+            ]
+          },
+          {
+            "id": 157252456633,
+            "name": "Lean / klein-conjugate-invariant",
+            "head_sha": "b533e843506ec9036cf549a8a612d3c4ef6f05b3",
+            "conclusion": "success",
+            "html_url": "https://github.com/hodge-computer/sextics/actions/runs/50935565783/job/157252456633",
+            "steps": [
+              {
+                "name": "Set up job",
+                "conclusion": "success"
+              },
+              {
+                "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+                "conclusion": "success"
+              },
+              {
+                "name": "Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+                "conclusion": "success"
+              },
+              {
+                "name": "Prepare pinned Lean",
+                "conclusion": "success"
+              },
+              {
+                "name": "Restore pinned Lean dependencies",
+                "conclusion": "success"
+              },
+              {
+                "name": "Fetch dependencies if the optional cache is unavailable",
+                "conclusion": "skipped"
+              },
+              {
+                "name": "Restore sandbox base image",
+                "conclusion": "success"
+              },
+              {
+                "name": "Load sandbox base image",
+                "conclusion": "success"
+              },
+              {
+                "name": "Download this run's compiled shared library",
+                "conclusion": "success"
+              },
+              {
+                "name": "Recheck affected mathematics without rebuilding the shared library",
+                "conclusion": "success"
+              },
+              {
+                "name": "Post Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+                "conclusion": "success"
+              },
+              {
+                "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+                "conclusion": "success"
+              },
+              {
+                "name": "Complete job",
+                "conclusion": "success"
+              }
+            ]
+          },
+          {
+            "id": 157252456648,
+            "name": "Lean / holdout-ternary-deformation",
+            "head_sha": "b533e843506ec9036cf549a8a612d3c4ef6f05b3",
+            "conclusion": "success",
+            "html_url": "https://github.com/hodge-computer/sextics/actions/runs/50935565783/job/157252456648",
+            "steps": [
+              {
+                "name": "Set up job",
+                "conclusion": "success"
+              },
+              {
+                "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+                "conclusion": "success"
+              },
+              {
+                "name": "Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+                "conclusion": "success"
+              },
+              {
+                "name": "Prepare pinned Lean",
+                "conclusion": "success"
+              },
+              {
+                "name": "Restore pinned Lean dependencies",
+                "conclusion": "success"
+              },
+              {
+                "name": "Fetch dependencies if the optional cache is unavailable",
+                "conclusion": "skipped"
+              },
+              {
+                "name": "Restore sandbox base image",
+                "conclusion": "success"
+              },
+              {
+                "name": "Load sandbox base image",
+                "conclusion": "success"
+              },
+              {
+                "name": "Download this run's compiled shared library",
+                "conclusion": "success"
+              },
+              {
+                "name": "Recheck affected mathematics without rebuilding the shared library",
+                "conclusion": "success"
+              },
+              {
+                "name": "Post Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+                "conclusion": "success"
+              },
+              {
+                "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+                "conclusion": "success"
+              },
+              {
+                "name": "Complete job",
+                "conclusion": "success"
+              }
+            ]
+          },
+          {
+            "id": 157252456681,
+            "name": "Lean / holdout-bundle",
+            "head_sha": "b533e843506ec9036cf549a8a612d3c4ef6f05b3",
+            "conclusion": "success",
+            "html_url": "https://github.com/hodge-computer/sextics/actions/runs/50935565783/job/157252456681",
+            "steps": [
+              {
+                "name": "Set up job",
+                "conclusion": "success"
+              },
+              {
+                "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+                "conclusion": "success"
+              },
+              {
+                "name": "Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+                "conclusion": "success"
+              },
+              {
+                "name": "Prepare pinned Lean",
+                "conclusion": "success"
+              },
+              {
+                "name": "Restore pinned Lean dependencies",
+                "conclusion": "success"
+              },
+              {
+                "name": "Fetch dependencies if the optional cache is unavailable",
+                "conclusion": "skipped"
+              },
+              {
+                "name": "Restore sandbox base image",
+                "conclusion": "success"
+              },
+              {
+                "name": "Load sandbox base image",
+                "conclusion": "success"
+              },
+              {
+                "name": "Download this run's compiled shared library",
+                "conclusion": "success"
+              },
+              {
+                "name": "Recheck affected mathematics without rebuilding the shared library",
+                "conclusion": "success"
+              },
+              {
+                "name": "Post Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+                "conclusion": "success"
+              },
+              {
+                "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+                "conclusion": "success"
+              },
+              {
+                "name": "Complete job",
+                "conclusion": "success"
+              }
+            ]
+          },
+          {
+            "id": 157252456685,
+            "name": "Lean / klein-exchange-fixed",
+            "head_sha": "b533e843506ec9036cf549a8a612d3c4ef6f05b3",
+            "conclusion": "success",
+            "html_url": "https://github.com/hodge-computer/sextics/actions/runs/50935565783/job/157252456685",
+            "steps": [
+              {
+                "name": "Set up job",
+                "conclusion": "success"
+              },
+              {
+                "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+                "conclusion": "success"
+              },
+              {
+                "name": "Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+                "conclusion": "success"
+              },
+              {
+                "name": "Prepare pinned Lean",
+                "conclusion": "success"
+              },
+              {
+                "name": "Restore pinned Lean dependencies",
+                "conclusion": "success"
+              },
+              {
+                "name": "Fetch dependencies if the optional cache is unavailable",
+                "conclusion": "skipped"
+              },
+              {
+                "name": "Restore sandbox base image",
+                "conclusion": "success"
+              },
+              {
+                "name": "Load sandbox base image",
+                "conclusion": "success"
+              },
+              {
+                "name": "Download this run's compiled shared library",
+                "conclusion": "success"
+              },
+              {
+                "name": "Recheck affected mathematics without rebuilding the shared library",
+                "conclusion": "success"
+              },
+              {
+                "name": "Post Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+                "conclusion": "success"
+              },
+              {
+                "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+                "conclusion": "success"
+              },
+              {
+                "name": "Complete job",
+                "conclusion": "success"
+              }
+            ]
+          },
+          {
+            "id": 157252456699,
+            "name": "Lean / mixed-polar",
+            "head_sha": "b533e843506ec9036cf549a8a612d3c4ef6f05b3",
+            "conclusion": "success",
+            "html_url": "https://github.com/hodge-computer/sextics/actions/runs/50935565783/job/157252456699",
+            "steps": [
+              {
+                "name": "Set up job",
+                "conclusion": "success"
+              },
+              {
+                "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+                "conclusion": "success"
+              },
+              {
+                "name": "Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+                "conclusion": "success"
+              },
+              {
+                "name": "Prepare pinned Lean",
+                "conclusion": "success"
+              },
+              {
+                "name": "Restore pinned Lean dependencies",
+                "conclusion": "success"
+              },
+              {
+                "name": "Fetch dependencies if the optional cache is unavailable",
+                "conclusion": "skipped"
+              },
+              {
+                "name": "Restore sandbox base image",
+                "conclusion": "success"
+              },
+              {
+                "name": "Load sandbox base image",
+                "conclusion": "success"
+              },
+              {
+                "name": "Download this run's compiled shared library",
+                "conclusion": "success"
+              },
+              {
+                "name": "Recheck affected mathematics without rebuilding the shared library",
+                "conclusion": "success"
+              },
+              {
+                "name": "Post Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+                "conclusion": "success"
+              },
+              {
+                "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+                "conclusion": "success"
+              },
+              {
+                "name": "Complete job",
+                "conclusion": "success"
+              }
+            ]
+          },
+          {
+            "id": 157252456714,
+            "name": "Lean / off-paired",
+            "head_sha": "b533e843506ec9036cf549a8a612d3c4ef6f05b3",
+            "conclusion": "success",
+            "html_url": "https://github.com/hodge-computer/sextics/actions/runs/50935565783/job/157252456714",
+            "steps": [
+              {
+                "name": "Set up job",
+                "conclusion": "success"
+              },
+              {
+                "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+                "conclusion": "success"
+              },
+              {
+                "name": "Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+                "conclusion": "success"
+              },
+              {
+                "name": "Prepare pinned Lean",
+                "conclusion": "success"
+              },
+              {
+                "name": "Restore pinned Lean dependencies",
+                "conclusion": "success"
+              },
+              {
+                "name": "Fetch dependencies if the optional cache is unavailable",
+                "conclusion": "skipped"
+              },
+              {
+                "name": "Restore sandbox base image",
+                "conclusion": "success"
+              },
+              {
+                "name": "Load sandbox base image",
+                "conclusion": "success"
+              },
+              {
+                "name": "Download this run's compiled shared library",
+                "conclusion": "success"
+              },
+              {
+                "name": "Recheck affected mathematics without rebuilding the shared library",
+                "conclusion": "success"
+              },
+              {
+                "name": "Post Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+                "conclusion": "success"
+              },
+              {
+                "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+                "conclusion": "success"
+              },
+              {
+                "name": "Complete job",
+                "conclusion": "success"
+              }
+            ]
+          },
+          {
+            "id": 157252456728,
+            "name": "Lean / cycle-three",
+            "head_sha": "b533e843506ec9036cf549a8a612d3c4ef6f05b3",
+            "conclusion": "success",
+            "html_url": "https://github.com/hodge-computer/sextics/actions/runs/50935565783/job/157252456728",
+            "steps": [
+              {
+                "name": "Set up job",
+                "conclusion": "success"
+              },
+              {
+                "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+                "conclusion": "success"
+              },
+              {
+                "name": "Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+                "conclusion": "success"
+              },
+              {
+                "name": "Prepare pinned Lean",
+                "conclusion": "success"
+              },
+              {
+                "name": "Restore pinned Lean dependencies",
+                "conclusion": "success"
+              },
+              {
+                "name": "Fetch dependencies if the optional cache is unavailable",
+                "conclusion": "skipped"
+              },
+              {
+                "name": "Restore sandbox base image",
+                "conclusion": "success"
+              },
+              {
+                "name": "Load sandbox base image",
+                "conclusion": "success"
+              },
+              {
+                "name": "Download this run's compiled shared library",
+                "conclusion": "success"
+              },
+              {
+                "name": "Recheck affected mathematics without rebuilding the shared library",
+                "conclusion": "success"
+              },
+              {
+                "name": "Post Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+                "conclusion": "success"
+              },
+              {
+                "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+                "conclusion": "success"
+              },
+              {
+                "name": "Complete job",
+                "conclusion": "success"
+              }
+            ]
+          },
+          {
+            "id": 157252456742,
+            "name": "Lean / holdout-moving-branch",
+            "head_sha": "b533e843506ec9036cf549a8a612d3c4ef6f05b3",
+            "conclusion": "success",
+            "html_url": "https://github.com/hodge-computer/sextics/actions/runs/50935565783/job/157252456742",
+            "steps": [
+              {
+                "name": "Set up job",
+                "conclusion": "success"
+              },
+              {
+                "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+                "conclusion": "success"
+              },
+              {
+                "name": "Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+                "conclusion": "success"
+              },
+              {
+                "name": "Prepare pinned Lean",
+                "conclusion": "success"
+              },
+              {
+                "name": "Restore pinned Lean dependencies",
+                "conclusion": "success"
+              },
+              {
+                "name": "Fetch dependencies if the optional cache is unavailable",
+                "conclusion": "skipped"
+              },
+              {
+                "name": "Restore sandbox base image",
+                "conclusion": "success"
+              },
+              {
+                "name": "Load sandbox base image",
+                "conclusion": "success"
+              },
+              {
+                "name": "Download this run's compiled shared library",
+                "conclusion": "success"
+              },
+              {
+                "name": "Recheck affected mathematics without rebuilding the shared library",
+                "conclusion": "success"
+              },
+              {
+                "name": "Post Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+                "conclusion": "success"
+              },
+              {
+                "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+                "conclusion": "success"
+              },
+              {
+                "name": "Complete job",
+                "conclusion": "success"
+              }
+            ]
+          },
+          {
+            "id": 157252456745,
+            "name": "Lean / holdout",
+            "head_sha": "b533e843506ec9036cf549a8a612d3c4ef6f05b3",
+            "conclusion": "success",
+            "html_url": "https://github.com/hodge-computer/sextics/actions/runs/50935565783/job/157252456745",
+            "steps": [
+              {
+                "name": "Set up job",
+                "conclusion": "success"
+              },
+              {
+                "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+                "conclusion": "success"
+              },
+              {
+                "name": "Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+                "conclusion": "success"
+              },
+              {
+                "name": "Prepare pinned Lean",
+                "conclusion": "success"
+              },
+              {
+                "name": "Restore pinned Lean dependencies",
+                "conclusion": "success"
+              },
+              {
+                "name": "Fetch dependencies if the optional cache is unavailable",
+                "conclusion": "skipped"
+              },
+              {
+                "name": "Restore sandbox base image",
+                "conclusion": "success"
+              },
+              {
+                "name": "Load sandbox base image",
+                "conclusion": "success"
+              },
+              {
+                "name": "Download this run's compiled shared library",
+                "conclusion": "success"
+              },
+              {
+                "name": "Recheck affected mathematics without rebuilding the shared library",
+                "conclusion": "success"
+              },
+              {
+                "name": "Post Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+                "conclusion": "success"
+              },
+              {
+                "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+                "conclusion": "success"
+              },
+              {
+                "name": "Complete job",
+                "conclusion": "success"
+              }
+            ]
+          },
+          {
+            "id": 157252456758,
+            "name": "Lean / short-power-five",
+            "head_sha": "b533e843506ec9036cf549a8a612d3c4ef6f05b3",
+            "conclusion": "success",
+            "html_url": "https://github.com/hodge-computer/sextics/actions/runs/50935565783/job/157252456758",
+            "steps": [
+              {
+                "name": "Set up job",
+                "conclusion": "success"
+              },
+              {
+                "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+                "conclusion": "success"
+              },
+              {
+                "name": "Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+                "conclusion": "success"
+              },
+              {
+                "name": "Prepare pinned Lean",
+                "conclusion": "success"
+              },
+              {
+                "name": "Restore pinned Lean dependencies",
+                "conclusion": "success"
+              },
+              {
+                "name": "Fetch dependencies if the optional cache is unavailable",
+                "conclusion": "skipped"
+              },
+              {
+                "name": "Restore sandbox base image",
+                "conclusion": "success"
+              },
+              {
+                "name": "Load sandbox base image",
+                "conclusion": "success"
+              },
+              {
+                "name": "Download this run's compiled shared library",
+                "conclusion": "success"
+              },
+              {
+                "name": "Recheck affected mathematics without rebuilding the shared library",
+                "conclusion": "success"
+              },
+              {
+                "name": "Post Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+                "conclusion": "success"
+              },
+              {
+                "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+                "conclusion": "success"
+              },
+              {
+                "name": "Complete job",
+                "conclusion": "success"
+              }
+            ]
+          },
+          {
+            "id": 157252456776,
+            "name": "Lean / one-reflection-y2-sector",
+            "head_sha": "b533e843506ec9036cf549a8a612d3c4ef6f05b3",
+            "conclusion": "success",
+            "html_url": "https://github.com/hodge-computer/sextics/actions/runs/50935565783/job/157252456776",
+            "steps": [
+              {
+                "name": "Set up job",
+                "conclusion": "success"
+              },
+              {
+                "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+                "conclusion": "success"
+              },
+              {
+                "name": "Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+                "conclusion": "success"
+              },
+              {
+                "name": "Prepare pinned Lean",
+                "conclusion": "success"
+              },
+              {
+                "name": "Restore pinned Lean dependencies",
+                "conclusion": "success"
+              },
+              {
+                "name": "Fetch dependencies if the optional cache is unavailable",
+                "conclusion": "skipped"
+              },
+              {
+                "name": "Restore sandbox base image",
+                "conclusion": "success"
+              },
+              {
+                "name": "Load sandbox base image",
+                "conclusion": "success"
+              },
+              {
+                "name": "Download this run's compiled shared library",
+                "conclusion": "success"
+              },
+              {
+                "name": "Recheck affected mathematics without rebuilding the shared library",
+                "conclusion": "success"
+              },
+              {
+                "name": "Post Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+                "conclusion": "success"
+              },
+              {
+                "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+                "conclusion": "success"
+              },
+              {
+                "name": "Complete job",
+                "conclusion": "success"
+              }
+            ]
+          },
+          {
+            "id": 157252456791,
+            "name": "Lean / triple-deck-k3",
+            "head_sha": "b533e843506ec9036cf549a8a612d3c4ef6f05b3",
+            "conclusion": "success",
+            "html_url": "https://github.com/hodge-computer/sextics/actions/runs/50935565783/job/157252456791",
+            "steps": [
+              {
+                "name": "Set up job",
+                "conclusion": "success"
+              },
+              {
+                "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+                "conclusion": "success"
+              },
+              {
+                "name": "Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+                "conclusion": "success"
+              },
+              {
+                "name": "Prepare pinned Lean",
+                "conclusion": "success"
+              },
+              {
+                "name": "Restore pinned Lean dependencies",
+                "conclusion": "success"
+              },
+              {
+                "name": "Fetch dependencies if the optional cache is unavailable",
+                "conclusion": "skipped"
+              },
+              {
+                "name": "Restore sandbox base image",
+                "conclusion": "success"
+              },
+              {
+                "name": "Load sandbox base image",
+                "conclusion": "success"
+              },
+              {
+                "name": "Download this run's compiled shared library",
+                "conclusion": "success"
+              },
+              {
+                "name": "Recheck affected mathematics without rebuilding the shared library",
+                "conclusion": "success"
+              },
+              {
+                "name": "Post Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+                "conclusion": "success"
+              },
+              {
+                "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+                "conclusion": "success"
+              },
+              {
+                "name": "Complete job",
+                "conclusion": "success"
+              }
+            ]
+          },
+          {
+            "id": 157252456793,
+            "name": "Lean / symmetric-sextic-residual",
+            "head_sha": "b533e843506ec9036cf549a8a612d3c4ef6f05b3",
+            "conclusion": "success",
+            "html_url": "https://github.com/hodge-computer/sextics/actions/runs/50935565783/job/157252456793",
+            "steps": [
+              {
+                "name": "Set up job",
+                "conclusion": "success"
+              },
+              {
+                "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+                "conclusion": "success"
+              },
+              {
+                "name": "Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+                "conclusion": "success"
+              },
+              {
+                "name": "Prepare pinned Lean",
+                "conclusion": "success"
+              },
+              {
+                "name": "Restore pinned Lean dependencies",
+                "conclusion": "success"
+              },
+              {
+                "name": "Fetch dependencies if the optional cache is unavailable",
+                "conclusion": "skipped"
+              },
+              {
+                "name": "Restore sandbox base image",
+                "conclusion": "success"
+              },
+              {
+                "name": "Load sandbox base image",
+                "conclusion": "success"
+              },
+              {
+                "name": "Download this run's compiled shared library",
+                "conclusion": "success"
+              },
+              {
+                "name": "Recheck affected mathematics without rebuilding the shared library",
+                "conclusion": "success"
+              },
+              {
+                "name": "Post Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+                "conclusion": "success"
+              },
+              {
+                "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+                "conclusion": "success"
+              },
+              {
+                "name": "Complete job",
+                "conclusion": "success"
+              }
+            ]
+          },
+          {
+            "id": 157252456801,
+            "name": "Lean / split-ternary-q2",
+            "head_sha": "b533e843506ec9036cf549a8a612d3c4ef6f05b3",
+            "conclusion": "success",
+            "html_url": "https://github.com/hodge-computer/sextics/actions/runs/50935565783/job/157252456801",
+            "steps": [
+              {
+                "name": "Set up job",
+                "conclusion": "success"
+              },
+              {
+                "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+                "conclusion": "success"
+              },
+              {
+                "name": "Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+                "conclusion": "success"
+              },
+              {
+                "name": "Prepare pinned Lean",
+                "conclusion": "success"
+              },
+              {
+                "name": "Restore pinned Lean dependencies",
+                "conclusion": "success"
+              },
+              {
+                "name": "Fetch dependencies if the optional cache is unavailable",
+                "conclusion": "skipped"
+              },
+              {
+                "name": "Restore sandbox base image",
+                "conclusion": "success"
+              },
+              {
+                "name": "Load sandbox base image",
+                "conclusion": "success"
+              },
+              {
+                "name": "Download this run's compiled shared library",
+                "conclusion": "success"
+              },
+              {
+                "name": "Recheck affected mathematics without rebuilding the shared library",
+                "conclusion": "success"
+              },
+              {
+                "name": "Post Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+                "conclusion": "success"
+              },
+              {
+                "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+                "conclusion": "success"
+              },
+              {
+                "name": "Complete job",
+                "conclusion": "success"
+              }
+            ]
+          },
+          {
+            "id": 157252456859,
+            "name": "Lean / reflection-coupled-fano",
+            "head_sha": "b533e843506ec9036cf549a8a612d3c4ef6f05b3",
+            "conclusion": "success",
+            "html_url": "https://github.com/hodge-computer/sextics/actions/runs/50935565783/job/157252456859",
+            "steps": [
+              {
+                "name": "Set up job",
+                "conclusion": "success"
+              },
+              {
+                "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+                "conclusion": "success"
+              },
+              {
+                "name": "Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+                "conclusion": "success"
+              },
+              {
+                "name": "Prepare pinned Lean",
+                "conclusion": "success"
+              },
+              {
+                "name": "Restore pinned Lean dependencies",
+                "conclusion": "success"
+              },
+              {
+                "name": "Fetch dependencies if the optional cache is unavailable",
+                "conclusion": "skipped"
+              },
+              {
+                "name": "Restore sandbox base image",
+                "conclusion": "success"
+              },
+              {
+                "name": "Load sandbox base image",
+                "conclusion": "success"
+              },
+              {
+                "name": "Download this run's compiled shared library",
+                "conclusion": "success"
+              },
+              {
+                "name": "Recheck affected mathematics without rebuilding the shared library",
+                "conclusion": "success"
+              },
+              {
+                "name": "Post Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+                "conclusion": "success"
+              },
+              {
+                "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+                "conclusion": "success"
+              },
+              {
+                "name": "Complete job",
+                "conclusion": "success"
+              }
+            ]
+          },
+          {
+            "id": 157252457029,
+            "name": "Lean / mixed-biweight",
+            "head_sha": "b533e843506ec9036cf549a8a612d3c4ef6f05b3",
+            "conclusion": "success",
+            "html_url": "https://github.com/hodge-computer/sextics/actions/runs/50935565783/job/157252457029",
+            "steps": [
+              {
+                "name": "Set up job",
+                "conclusion": "success"
+              },
+              {
+                "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+                "conclusion": "success"
+              },
+              {
+                "name": "Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+                "conclusion": "success"
+              },
+              {
+                "name": "Prepare pinned Lean",
+                "conclusion": "success"
+              },
+              {
+                "name": "Restore pinned Lean dependencies",
+                "conclusion": "success"
+              },
+              {
+                "name": "Fetch dependencies if the optional cache is unavailable",
+                "conclusion": "skipped"
+              },
+              {
+                "name": "Restore sandbox base image",
+                "conclusion": "success"
+              },
+              {
+                "name": "Load sandbox base image",
+                "conclusion": "success"
+              },
+              {
+                "name": "Download this run's compiled shared library",
+                "conclusion": "success"
+              },
+              {
+                "name": "Recheck affected mathematics without rebuilding the shared library",
+                "conclusion": "success"
+              },
+              {
+                "name": "Post Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+                "conclusion": "success"
+              },
+              {
+                "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+                "conclusion": "success"
+              },
+              {
+                "name": "Complete job",
+                "conclusion": "success"
+              }
+            ]
+          }
+        ],
+        "shared_jobs": [
+          {
+            "id": 157239399755,
+            "name": "Build shared Lean library",
+            "head_sha": "b533e843506ec9036cf549a8a612d3c4ef6f05b3",
+            "conclusion": "success",
+            "html_url": "https://github.com/hodge-computer/sextics/actions/runs/50935565783/job/157239399755",
+            "steps": [
+              {
+                "name": "Set up job",
+                "conclusion": "success"
+              },
+              {
+                "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+                "conclusion": "success"
+              },
+              {
+                "name": "Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+                "conclusion": "success"
+              },
+              {
+                "name": "Prepare pinned Lean",
+                "conclusion": "success"
+              },
+              {
+                "name": "Cache pinned Lean dependencies",
+                "conclusion": "success"
+              },
+              {
+                "name": "Cache sandbox base image",
+                "conclusion": "success"
+              },
+              {
+                "name": "Pull and export native Ubuntu sandbox image",
+                "conclusion": "success"
+              },
+              {
+                "name": "Fetch Mathlib build cache",
+                "conclusion": "success"
+              },
+              {
+                "name": "Build every shared dependency needed by the affected checks",
+                "conclusion": "success"
+              },
+              {
+                "name": "Export compiled shared library",
+                "conclusion": "success"
+              },
+              {
+                "name": "Post Cache sandbox base image",
+                "conclusion": "success"
+              },
+              {
+                "name": "Post Cache pinned Lean dependencies",
+                "conclusion": "success"
+              },
+              {
+                "name": "Post Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+                "conclusion": "success"
+              },
+              {
+                "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+                "conclusion": "success"
+              },
+              {
+                "name": "Complete job",
+                "conclusion": "success"
+              }
+            ]
+          },
+          {
+            "id": 157252456872,
+            "name": "Lean / shared library",
+            "head_sha": "b533e843506ec9036cf549a8a612d3c4ef6f05b3",
+            "conclusion": "success",
+            "html_url": "https://github.com/hodge-computer/sextics/actions/runs/50935565783/job/157252456872",
+            "steps": [
+              {
+                "name": "Set up job",
+                "conclusion": "success"
+              },
+              {
+                "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+                "conclusion": "success"
+              },
+              {
+                "name": "Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+                "conclusion": "success"
+              },
+              {
+                "name": "Prepare pinned Lean",
+                "conclusion": "success"
+              },
+              {
+                "name": "Restore pinned Lean dependencies",
+                "conclusion": "success"
+              },
+              {
+                "name": "Fetch dependencies if the optional cache is unavailable",
+                "conclusion": "skipped"
+              },
+              {
+                "name": "Restore sandbox base image",
+                "conclusion": "skipped"
+              },
+              {
+                "name": "Load sandbox base image",
+                "conclusion": "skipped"
+              },
+              {
+                "name": "Download this run's compiled shared library",
+                "conclusion": "success"
+              },
+              {
+                "name": "Recheck affected mathematics without rebuilding the shared library",
+                "conclusion": "success"
+              },
+              {
+                "name": "Post Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+                "conclusion": "success"
+              },
+              {
+                "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+                "conclusion": "success"
+              },
+              {
+                "name": "Complete job",
+                "conclusion": "success"
+              }
+            ]
+          }
+        ],
+        "build_job": {
+          "id": 157238688644,
+          "name": "build",
+          "head_sha": "b533e843506ec9036cf549a8a612d3c4ef6f05b3",
+          "conclusion": "success",
+          "html_url": "https://github.com/hodge-computer/sextics/actions/runs/50935565783/job/157238688644",
+          "steps": [
+            {
+              "name": "Set up job",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
+              "conclusion": "success"
+            },
+            {
+              "name": "Prepare content and CI tools",
+              "conclusion": "success"
+            },
+            {
+              "name": "Test maintenance routing and credit recording",
+              "conclusion": "success"
+            },
+            {
+              "name": "Check Lean formatting and style",
+              "conclusion": "success"
+            },
+            {
+              "name": "Check the book's finite algebraic witnesses",
+              "conclusion": "success"
+            },
+            {
+              "name": "Identify affected Lean modules and solves",
+              "conclusion": "success"
+            },
+            {
+              "name": "Build the public release",
+              "conclusion": "success"
+            },
+            {
+              "name": "Post Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
+              "conclusion": "success"
+            },
+            {
+              "name": "Post Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+              "conclusion": "success"
+            },
+            {
+              "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "conclusion": "success"
+            },
+            {
+              "name": "Complete job",
+              "conclusion": "success"
+            }
+          ]
+        }
+      },
+      "workflow_receipts": [
+        {
+          "id": 51103469681,
+          "name": "Publish accepted solve",
+          "head_sha": "b533e843506ec9036cf549a8a612d3c4ef6f05b3",
+          "event": "pull_request_target",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/51103469681",
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1
+        },
+        {
+          "id": 50935565783,
+          "name": "Repository build",
+          "head_sha": "b533e843506ec9036cf549a8a612d3c4ef6f05b3",
+          "event": "pull_request",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/50935565783",
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1
+        },
+        {
+          "id": 50935562146,
+          "name": "Solve proposal",
+          "head_sha": "b533e843506ec9036cf549a8a612d3c4ef6f05b3",
+          "event": "pull_request_target",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/50935562146",
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1
+        },
+        {
+          "id": 50935562151,
+          "name": "Large solve recheck",
+          "head_sha": "b533e843506ec9036cf549a8a612d3c4ef6f05b3",
+          "event": "pull_request_target",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/50935562151",
+          "status": "completed",
+          "conclusion": "failure",
+          "run_attempt": 1
+        }
+      ],
+      "failed_or_skipped_checks": [
+        {
+          "id": 157819171211,
+          "name": "Recheck affected large solves",
+          "conclusion": "skipped",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/50935562151/job/157819171211",
+          "scope": "Workflow routing/protected solve or large-runner checks; separate from successful repository-build maintenance receipts."
+        },
+        {
+          "id": 157239068386,
+          "name": "Provision large AWS runner",
+          "conclusion": "failure",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/50935562151/job/157239068386",
+          "scope": "Workflow routing/protected solve or large-runner checks; separate from successful repository-build maintenance receipts."
+        },
+        {
+          "id": 157238677393,
+          "name": "Terminate large AWS runner",
+          "conclusion": "skipped",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/50935562146/job/157238677393",
+          "scope": "Workflow routing/protected solve or large-runner checks; separate from successful repository-build maintenance receipts."
+        },
+        {
+          "id": 157238677033,
+          "name": "Protected proposal verification",
+          "conclusion": "skipped",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/50935562146/job/157238677033",
+          "scope": "Workflow routing/protected solve or large-runner checks; separate from successful repository-build maintenance receipts."
+        },
+        {
+          "id": 157238674956,
+          "name": "Provision large AWS runner",
+          "conclusion": "skipped",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/50935562146/job/157238674956",
+          "scope": "Workflow routing/protected solve or large-runner checks; separate from successful repository-build maintenance receipts."
+        }
+      ],
+      "failure_steps": [
+        {
+          "job_id": 157239068386,
+          "name": "Provision large AWS runner",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/50935562151/job/157239068386",
+          "failed_steps": [
+            "Confirm PR and base are still current before provisioning EC2"
+          ]
+        }
+      ],
+      "commit_status": "failure",
+      "statuses": [
+        {
+          "context": "solve/lean",
+          "state": "success",
+          "description": "No solve changes; see Repository build",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/50935562146"
+        },
+        {
+          "context": "recheck/large",
+          "state": "failure",
+          "description": "Large recheck runner provisioning failed or run became stale",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/50935562151"
+        }
+      ]
+    },
+    {
+      "pr": 356,
+      "submitted_head": "3cfc465e5e56376235d1951df8a30d36bc65d77c",
+      "repository_build": {
+        "id": 51102198720,
+        "url": "https://github.com/hodge-computer/sextics/actions/runs/51102198720",
+        "conclusion": "success",
+        "total_jobs": 6,
+        "application_rechecks_observed": 3,
+        "application_jobs": [
+          {
+            "id": 157803094201,
+            "name": "Lean / holdout-q2",
+            "head_sha": "3cfc465e5e56376235d1951df8a30d36bc65d77c",
+            "conclusion": "success",
+            "html_url": "https://github.com/hodge-computer/sextics/actions/runs/51102198720/job/157803094201",
+            "steps": [
+              {
+                "name": "Set up job",
+                "conclusion": "success"
+              },
+              {
+                "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+                "conclusion": "success"
+              },
+              {
+                "name": "Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+                "conclusion": "success"
+              },
+              {
+                "name": "Prepare pinned Lean",
+                "conclusion": "success"
+              },
+              {
+                "name": "Restore pinned Lean dependencies",
+                "conclusion": "success"
+              },
+              {
+                "name": "Fetch dependencies if the optional cache is unavailable",
+                "conclusion": "skipped"
+              },
+              {
+                "name": "Restore sandbox base image",
+                "conclusion": "success"
+              },
+              {
+                "name": "Load sandbox base image",
+                "conclusion": "success"
+              },
+              {
+                "name": "Download this run's compiled shared library",
+                "conclusion": "success"
+              },
+              {
+                "name": "Recheck affected mathematics without rebuilding the shared library",
+                "conclusion": "success"
+              },
+              {
+                "name": "Post Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+                "conclusion": "success"
+              },
+              {
+                "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+                "conclusion": "success"
+              },
+              {
+                "name": "Complete job",
+                "conclusion": "success"
+              }
+            ]
+          },
+          {
+            "id": 157803094235,
+            "name": "Lean / quadric-contact-broken",
+            "head_sha": "3cfc465e5e56376235d1951df8a30d36bc65d77c",
+            "conclusion": "success",
+            "html_url": "https://github.com/hodge-computer/sextics/actions/runs/51102198720/job/157803094235",
+            "steps": [
+              {
+                "name": "Set up job",
+                "conclusion": "success"
+              },
+              {
+                "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+                "conclusion": "success"
+              },
+              {
+                "name": "Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+                "conclusion": "success"
+              },
+              {
+                "name": "Prepare pinned Lean",
+                "conclusion": "success"
+              },
+              {
+                "name": "Restore pinned Lean dependencies",
+                "conclusion": "success"
+              },
+              {
+                "name": "Fetch dependencies if the optional cache is unavailable",
+                "conclusion": "skipped"
+              },
+              {
+                "name": "Restore sandbox base image",
+                "conclusion": "success"
+              },
+              {
+                "name": "Load sandbox base image",
+                "conclusion": "success"
+              },
+              {
+                "name": "Download this run's compiled shared library",
+                "conclusion": "success"
+              },
+              {
+                "name": "Recheck affected mathematics without rebuilding the shared library",
+                "conclusion": "success"
+              },
+              {
+                "name": "Post Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+                "conclusion": "success"
+              },
+              {
+                "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+                "conclusion": "success"
+              },
+              {
+                "name": "Complete job",
+                "conclusion": "success"
+              }
+            ]
+          },
+          {
+            "id": 157803094291,
+            "name": "Lean / one-reflection-y2-sector",
+            "head_sha": "3cfc465e5e56376235d1951df8a30d36bc65d77c",
+            "conclusion": "success",
+            "html_url": "https://github.com/hodge-computer/sextics/actions/runs/51102198720/job/157803094291",
+            "steps": [
+              {
+                "name": "Set up job",
+                "conclusion": "success"
+              },
+              {
+                "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+                "conclusion": "success"
+              },
+              {
+                "name": "Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+                "conclusion": "success"
+              },
+              {
+                "name": "Prepare pinned Lean",
+                "conclusion": "success"
+              },
+              {
+                "name": "Restore pinned Lean dependencies",
+                "conclusion": "success"
+              },
+              {
+                "name": "Fetch dependencies if the optional cache is unavailable",
+                "conclusion": "skipped"
+              },
+              {
+                "name": "Restore sandbox base image",
+                "conclusion": "success"
+              },
+              {
+                "name": "Load sandbox base image",
+                "conclusion": "success"
+              },
+              {
+                "name": "Download this run's compiled shared library",
+                "conclusion": "success"
+              },
+              {
+                "name": "Recheck affected mathematics without rebuilding the shared library",
+                "conclusion": "success"
+              },
+              {
+                "name": "Post Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+                "conclusion": "success"
+              },
+              {
+                "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+                "conclusion": "success"
+              },
+              {
+                "name": "Complete job",
+                "conclusion": "success"
+              }
+            ]
+          }
+        ],
+        "shared_jobs": [
+          {
+            "id": 157800809853,
+            "name": "Build shared Lean library",
+            "head_sha": "3cfc465e5e56376235d1951df8a30d36bc65d77c",
+            "conclusion": "success",
+            "html_url": "https://github.com/hodge-computer/sextics/actions/runs/51102198720/job/157800809853",
+            "steps": [
+              {
+                "name": "Set up job",
+                "conclusion": "success"
+              },
+              {
+                "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+                "conclusion": "success"
+              },
+              {
+                "name": "Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+                "conclusion": "success"
+              },
+              {
+                "name": "Prepare pinned Lean",
+                "conclusion": "success"
+              },
+              {
+                "name": "Cache pinned Lean dependencies",
+                "conclusion": "success"
+              },
+              {
+                "name": "Cache sandbox base image",
+                "conclusion": "success"
+              },
+              {
+                "name": "Pull and export native Ubuntu sandbox image",
+                "conclusion": "skipped"
+              },
+              {
+                "name": "Fetch Mathlib build cache",
+                "conclusion": "success"
+              },
+              {
+                "name": "Build every shared dependency needed by the affected checks",
+                "conclusion": "success"
+              },
+              {
+                "name": "Export compiled shared library",
+                "conclusion": "success"
+              },
+              {
+                "name": "Post Cache sandbox base image",
+                "conclusion": "success"
+              },
+              {
+                "name": "Post Cache pinned Lean dependencies",
+                "conclusion": "success"
+              },
+              {
+                "name": "Post Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+                "conclusion": "success"
+              },
+              {
+                "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+                "conclusion": "success"
+              },
+              {
+                "name": "Complete job",
+                "conclusion": "success"
+              }
+            ]
+          },
+          {
+            "id": 157803094722,
+            "name": "Lean / shared library",
+            "head_sha": "3cfc465e5e56376235d1951df8a30d36bc65d77c",
+            "conclusion": "success",
+            "html_url": "https://github.com/hodge-computer/sextics/actions/runs/51102198720/job/157803094722",
+            "steps": [
+              {
+                "name": "Set up job",
+                "conclusion": "success"
+              },
+              {
+                "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+                "conclusion": "success"
+              },
+              {
+                "name": "Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+                "conclusion": "success"
+              },
+              {
+                "name": "Prepare pinned Lean",
+                "conclusion": "success"
+              },
+              {
+                "name": "Restore pinned Lean dependencies",
+                "conclusion": "success"
+              },
+              {
+                "name": "Fetch dependencies if the optional cache is unavailable",
+                "conclusion": "skipped"
+              },
+              {
+                "name": "Restore sandbox base image",
+                "conclusion": "skipped"
+              },
+              {
+                "name": "Load sandbox base image",
+                "conclusion": "skipped"
+              },
+              {
+                "name": "Download this run's compiled shared library",
+                "conclusion": "success"
+              },
+              {
+                "name": "Recheck affected mathematics without rebuilding the shared library",
+                "conclusion": "success"
+              },
+              {
+                "name": "Post Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+                "conclusion": "success"
+              },
+              {
+                "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+                "conclusion": "success"
+              },
+              {
+                "name": "Complete job",
+                "conclusion": "success"
+              }
+            ]
+          }
+        ],
+        "build_job": {
+          "id": 157800040670,
+          "name": "build",
+          "head_sha": "3cfc465e5e56376235d1951df8a30d36bc65d77c",
+          "conclusion": "success",
+          "html_url": "https://github.com/hodge-computer/sextics/actions/runs/51102198720/job/157800040670",
+          "steps": [
+            {
+              "name": "Set up job",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+              "conclusion": "success"
+            },
+            {
+              "name": "Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
+              "conclusion": "success"
+            },
+            {
+              "name": "Prepare content and CI tools",
+              "conclusion": "success"
+            },
+            {
+              "name": "Test maintenance routing and credit recording",
+              "conclusion": "success"
+            },
+            {
+              "name": "Check Lean formatting and style",
+              "conclusion": "success"
+            },
+            {
+              "name": "Check the book's finite algebraic witnesses",
+              "conclusion": "success"
+            },
+            {
+              "name": "Identify affected Lean modules and solves",
+              "conclusion": "success"
+            },
+            {
+              "name": "Build the public release",
+              "conclusion": "success"
+            },
+            {
+              "name": "Post Run actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1",
+              "conclusion": "success"
+            },
+            {
+              "name": "Post Run actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+              "conclusion": "success"
+            },
+            {
+              "name": "Post Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+              "conclusion": "success"
+            },
+            {
+              "name": "Complete job",
+              "conclusion": "success"
+            }
+          ]
+        }
+      },
+      "workflow_receipts": [
+        {
+          "id": 51108205182,
+          "name": "Publish accepted solve",
+          "head_sha": "3cfc465e5e56376235d1951df8a30d36bc65d77c",
+          "event": "pull_request_target",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/51108205182",
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1
+        },
+        {
+          "id": 51102198720,
+          "name": "Repository build",
+          "head_sha": "3cfc465e5e56376235d1951df8a30d36bc65d77c",
+          "event": "pull_request",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/51102198720",
+          "status": "completed",
+          "conclusion": "success",
+          "run_attempt": 1
+        },
+        {
+          "id": 51102192834,
+          "name": "Solve proposal",
+          "head_sha": "3cfc465e5e56376235d1951df8a30d36bc65d77c",
+          "event": "pull_request_target",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/51102192834",
+          "status": "completed",
+          "conclusion": "failure",
+          "run_attempt": 1
+        },
+        {
+          "id": 51102193074,
+          "name": "Large solve recheck",
+          "head_sha": "3cfc465e5e56376235d1951df8a30d36bc65d77c",
+          "event": "pull_request_target",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/51102193074",
+          "status": "completed",
+          "conclusion": "failure",
+          "run_attempt": 1
+        }
+      ],
+      "failed_or_skipped_checks": [
+        {
+          "id": 157800175433,
+          "name": "Terminate large AWS runner",
+          "conclusion": "skipped",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/51102193074/job/157800175433",
+          "scope": "Workflow routing/protected solve or large-runner checks; separate from successful repository-build maintenance receipts."
+        },
+        {
+          "id": 157800172833,
+          "name": "Recheck affected large solves",
+          "conclusion": "skipped",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/51102193074/job/157800172833",
+          "scope": "Workflow routing/protected solve or large-runner checks; separate from successful repository-build maintenance receipts."
+        },
+        {
+          "id": 157800171685,
+          "name": "Provision large AWS runner",
+          "conclusion": "skipped",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/51102193074/job/157800171685",
+          "scope": "Workflow routing/protected solve or large-runner checks; separate from successful repository-build maintenance receipts."
+        },
+        {
+          "id": 157800128993,
+          "name": "Terminate large AWS runner",
+          "conclusion": "skipped",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/51102192834/job/157800128993",
+          "scope": "Workflow routing/protected solve or large-runner checks; separate from successful repository-build maintenance receipts."
+        },
+        {
+          "id": 157800127383,
+          "name": "Protected proposal verification",
+          "conclusion": "skipped",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/51102192834/job/157800127383",
+          "scope": "Workflow routing/protected solve or large-runner checks; separate from successful repository-build maintenance receipts."
+        },
+        {
+          "id": 157800125846,
+          "name": "Provision large AWS runner",
+          "conclusion": "skipped",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/51102192834/job/157800125846",
+          "scope": "Workflow routing/protected solve or large-runner checks; separate from successful repository-build maintenance receipts."
+        },
+        {
+          "id": 157800020880,
+          "name": "Identify affected large solves",
+          "conclusion": "failure",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/51102193074/job/157800020880",
+          "scope": "Workflow routing/protected solve or large-runner checks; separate from successful repository-build maintenance receipts."
+        },
+        {
+          "id": 157800019242,
+          "name": "Classify and validate proposal",
+          "conclusion": "failure",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/51102192834/job/157800019242",
+          "scope": "Workflow routing/protected solve or large-runner checks; separate from successful repository-build maintenance receipts."
+        }
+      ],
+      "failure_steps": [
+        {
+          "job_id": 157800019242,
+          "name": "Classify and validate proposal",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/51102192834/job/157800019242",
+          "failed_steps": [
+            "Resolve current immutable PR commits"
+          ]
+        },
+        {
+          "job_id": 157800020880,
+          "name": "Identify affected large solves",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/51102193074/job/157800020880",
+          "failed_steps": [
+            "Resolve current immutable PR commits"
+          ]
+        }
+      ],
+      "commit_status": "pending",
+      "statuses": []
+    }
+  ],
+  "count_caveat": "PR355 author's body claims a plan selecting 19 accepted solves. Actual inspected successful Repository build jobs contain 18 application rechecks plus one shared-library recheck; large recheck is skipped. No full-19 recheck claim is made.",
+  "kernel_witness_result": "PR356 build step 'Check the book's finite algebraic witnesses' is successful; all three app recheck steps are successful. No separate result report establishes per-witness, kernel-replay, or axiom-audit detail in this bounded metadata inspection."
+}

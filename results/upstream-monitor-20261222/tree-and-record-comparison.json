@@ -1,0 +1,1051 @@
+{
+  "base": "01cd2296eebc946420c022f054fc415988ab4e65",
+  "head": "b8fd25ccfc88b23496da06bbf4873e782c598306",
+  "complete_trees": true,
+  "changed_files": 169,
+  "counts": {
+    "added": 44,
+    "removed": 79,
+    "modified": 46
+  },
+  "changes": [
+    {
+      "path": "MAINTAINING.md",
+      "before": "647756159edbb1029b415e76fc74cbbdb915e840",
+      "after": "6488e75976ce81a92ff9362e6aed36da4964797b",
+      "status": "modified"
+    },
+    {
+      "path": "assets/app.js",
+      "before": "b0d821f6c9fa869d041156ff5c78d6ae68a1549b",
+      "after": "82c23ba889d57212f4e1db0f68b59663b9346abd",
+      "status": "modified"
+    },
+    {
+      "path": "assets/divisor.js",
+      "before": "c216b5f5d3a38f3bffe546d85b47161767dcaf93",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "assets/home-curves.js",
+      "before": null,
+      "after": "851dd8c2a041624c62c739c1032d93d688a58104",
+      "status": "added"
+    },
+    {
+      "path": "assets/mesh.js",
+      "before": "4d2aa41de37d3af729652f7e9f4acd2188cd0984",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "assets/meshes/contact46006-adaptive-round4-ordered-packed.complex.bin.gz",
+      "before": "97ec02890e38782237d59832a929d8679ff2087b",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "assets/meshes/contact46006-adaptive-round4-ordered-packed.indices.bin.gz",
+      "before": "c78f8869f0137f775a40e4ababf4c7d890783050",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "assets/meshes/contact46006-adaptive-round4-ordered-packed.json",
+      "before": "6a718e73c5c36d180be65a1835ad4776fa366c16",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "assets/meshes/contact46006-adaptive-round4-ordered-packed.normal.bin.gz",
+      "before": "d74fb05b3b0610e507a5a1f554b2340454ab4520",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "assets/meshes/contact46006-adaptive-round4-ordered-packed.position.bin.gz",
+      "before": "49df3302cc0a31048b7acbaece039f282c860f33",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "assets/meshes/home-curves.bin.gz",
+      "before": null,
+      "after": "7ac313042fbf67e6c7b2914c3d93be9191fa3003",
+      "status": "added"
+    },
+    {
+      "path": "assets/renderer.js",
+      "before": "d50e3d69ef7b476e875abc3e0767acae5152e4eb",
+      "after": "e9c9847f956fc055e7861de39f695011ec2cede2",
+      "status": "modified"
+    },
+    {
+      "path": "assets/slice-mesh.js",
+      "before": "efbe5bf1672a75b8128d98121e9fc9b88fdfa204",
+      "after": "b7689eef060190a56881e2e788101df2238c2ccb",
+      "status": "modified"
+    },
+    {
+      "path": "assets/style.css",
+      "before": "74fed6f3224970b86e7f87a2aac8eb6ba0b7ae4c",
+      "after": "a028a5ce4794ae3e73e7dfaedd2a6617b5c81a6d",
+      "status": "modified"
+    },
+    {
+      "path": "assets/surface-worker.js",
+      "before": "bfd548f97da55148a45c6fd2415e7df6bbbf9f6b",
+      "after": "c629221c25fd4271d0a5fa2b3f07694772ab24fe",
+      "status": "modified"
+    },
+    {
+      "path": "assets/surface.js",
+      "before": "117a14634919b0e9091c6f207e69188c587aa668",
+      "after": "15f386ed16c6f63e1c4e31f80aba0cf95e0ff10a",
+      "status": "modified"
+    },
+    {
+      "path": "assets/trace-divisor.js",
+      "before": null,
+      "after": "9e86959b4cc52dad8c47c64342063db033e8ece3",
+      "status": "added"
+    },
+    {
+      "path": "assets/trace-worker.js",
+      "before": null,
+      "after": "84ce5358e79a629657b675bed59c3aefb918720e",
+      "status": "added"
+    },
+    {
+      "path": "data/cycle-q2/solution.md",
+      "before": "5a35c776083249f71a92d746e949f779fe0ea2da",
+      "after": "5d0da29826d33fa316d50c3537f2089df3d063b2",
+      "status": "modified"
+    },
+    {
+      "path": "data/cycle-three/solution.md",
+      "before": "bd7a277fa5254f1b0c8ba15e0602ba6a68222506",
+      "after": "563a44416f1d25efd35744378621935a85486925",
+      "status": "modified"
+    },
+    {
+      "path": "data/holdout-q2/Assembly.lean",
+      "before": null,
+      "after": "b2727c3de8088a7a485cf1826a03a112e76726e3",
+      "status": "added"
+    },
+    {
+      "path": "data/holdout-q2/DenominatorFiberLink.lean",
+      "before": "88a6140a99843c8bd21c7bd724346d933ac22485",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-q2/Endpoint.lean",
+      "before": null,
+      "after": "bfb2277571d37b0a31517d4476c5393a920f35a6",
+      "status": "added"
+    },
+    {
+      "path": "data/holdout-q2/EndpointFractionLift.lean",
+      "before": "df22cb7ebf02308f85fdde4e83cfb14bc835b44d",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-q2/EndpointHorizontal.lean",
+      "before": "1a1610af33e083e237eaf81a96e86299f7660996",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-q2/EndpointLift.lean",
+      "before": "689a8d68ad817c1fb064fcccbe3b87ef8c687e31",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-q2/EndpointRegular.lean",
+      "before": "606012cefa168382687b4aeaac6b2e6fb060ea05",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-q2/EndpointTarget.lean",
+      "before": "b8cfea0d7fff93aaeb63a06abd08d28b232f67f4",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-q2/FinalAssembly.lean",
+      "before": "bc96fbf6f4244567763ecf150e9689ee4f002576",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-q2/GenericQ2.lean",
+      "before": "c6caa5a8c361cecda83759487a37a72dacaff6c5",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-q2/GenericQuadratic.lean",
+      "before": "479a273853300fb0248fd864814aa4a724154dfa",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-q2/GoodFiberCoordinates.lean",
+      "before": "ddfe31064efb29edf2aaa1f70f24298d916406d4",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-q2/GoodFiberMinorLink.lean",
+      "before": "52d7f434e7f11dff81aedac36707e86f78e098a3",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-q2/GoodFiberSources.lean",
+      "before": "7e7561ee26e2883052f5fc83d375cee56109ec3a",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-q2/HoldoutActiveClearing.lean",
+      "before": "89b34342067124df6e65f71976eefb203ad2cafc",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-q2/HoldoutAlgebra.lean",
+      "before": "ce51cb928d2b67aa3209ff7cb8f850e4f6556567",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-q2/HoldoutClearing.lean",
+      "before": "cdc80c01e2d032beff4db167709830ae6892427b",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-q2/HoldoutCoefficientMap.lean",
+      "before": "769c137202a896a00d851c3af524871970121aed",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-q2/HoldoutDenominator.lean",
+      "before": "fec67aa3ae9331bdd71d4ea0de2d5d3f37e98c98",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-q2/HoldoutSubstitution.lean",
+      "before": "1a620577206b1f66c9ce469114f2a8d6c5fabe4c",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-q2/NewEliminant.lean",
+      "before": "efa9d0776456bcadca70681ecaad8075fbe6ba7e",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-q2/NewLineAlgebra.lean",
+      "before": "22c3f2a9774532a4145e1aef9c80c06cef884f58",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-q2/NewLineChart.lean",
+      "before": "df9c56678e5a5c8d840c9d78c5518a8b1739ab74",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-q2/NewSpecialization.lean",
+      "before": "e687f6583cc21a2319cdafa5a44d580e355cce69",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-q2/PassiveQ2.lean",
+      "before": "c868c8cd64fb3932b804d2ec5ae20ffeacc88b32",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-q2/QuadraticDivergence.lean",
+      "before": "920e7004776ed2d4f8576ea32e289a4ed72f63b2",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-q2/QuadraticSolver.lean",
+      "before": "243f3c46540d144e5721fa9b9634f4f60355ab2c",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-q2/ReflectionCombination.lean",
+      "before": "ac23c5aced943ae2addc4443c0f532476bf1aa36",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-q2/Resultant.lean",
+      "before": null,
+      "after": "7ac1fb4f8e15d6bcb953c2e925f88e112241a78c",
+      "status": "added"
+    },
+    {
+      "path": "data/holdout-q2/SexticAssembly.lean",
+      "before": "223246e02b7c94071e7d15c68e9263088b09159d",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/holdout-q2/Solution.lean",
+      "before": "fe65b8952e4b42ee09dec297e4824622db22ffa0",
+      "after": "2f7fcb0b3e449f192c5a372dc5e1314bc9ed1589",
+      "status": "modified"
+    },
+    {
+      "path": "data/holdout-q2/Transport.lean",
+      "before": null,
+      "after": "5e5cfd998228d46cf0bcdd9b94393cb3a5b4c5f5",
+      "status": "added"
+    },
+    {
+      "path": "data/holdout-q2/solution.md",
+      "before": "7c5b67a2cdf6ab59854c84c77653dad3541785c0",
+      "after": "da21975cd5c7ea1457d755fa73693bb343431330",
+      "status": "modified"
+    },
+    {
+      "path": "data/holdout/solution.md",
+      "before": "5d142e575f26f16652dd5f2da5c4c4a98aa15866",
+      "after": "66fde556c7e12ed3f8551d2460312f4541efd157",
+      "status": "modified"
+    },
+    {
+      "path": "data/klein-hesse/solution.md",
+      "before": "ecdb5c6870001b93fc0821b8d4d452307a8159a3",
+      "after": "a1152dee222109393b95b1cffb48bd8b2ddeaa96",
+      "status": "modified"
+    },
+    {
+      "path": "data/one-reflection-y2-sector/ApplyFrame.lean",
+      "before": null,
+      "after": "1caa9ff84a4ae8d40eb356fef37c2fe00a233982",
+      "status": "added"
+    },
+    {
+      "path": "data/one-reflection-y2-sector/Cancel.lean",
+      "before": null,
+      "after": "e9ccba71f87be8ddf64c45ea39394132a98e1bda",
+      "status": "added"
+    },
+    {
+      "path": "data/one-reflection-y2-sector/Components.lean",
+      "before": null,
+      "after": "b2d2773f91d75c751f657caf45858e76e2bda3de",
+      "status": "added"
+    },
+    {
+      "path": "data/one-reflection-y2-sector/CurveSeed.lean",
+      "before": "bef9d953648497609b8f19b3547236f332186d2d",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/one-reflection-y2-sector/Descent.lean",
+      "before": null,
+      "after": "92e2d40e833562b9b9781fcac7a327a4d60b7584",
+      "status": "added"
+    },
+    {
+      "path": "data/one-reflection-y2-sector/Mean.lean",
+      "before": null,
+      "after": "2f0ec0531b2f7d8c3438255988ec777370fa46a0",
+      "status": "added"
+    },
+    {
+      "path": "data/one-reflection-y2-sector/Numerators.lean",
+      "before": null,
+      "after": "f3f71c15cd6b3855246d246eb4f2e66fda365dca",
+      "status": "added"
+    },
+    {
+      "path": "data/one-reflection-y2-sector/PackedField.lean",
+      "before": null,
+      "after": "b7ac4c824abfcc986c24a1ef9550be492e896dbe",
+      "status": "added"
+    },
+    {
+      "path": "data/one-reflection-y2-sector/Physical.lean",
+      "before": null,
+      "after": "35db9cfee3291225ee677658ab901753d0d58fd2",
+      "status": "added"
+    },
+    {
+      "path": "data/one-reflection-y2-sector/PlaneBridge.lean",
+      "before": null,
+      "after": "b372dd5c5f8ec2baae2901349df170659af58ae0",
+      "status": "added"
+    },
+    {
+      "path": "data/one-reflection-y2-sector/PlaneData.lean",
+      "before": null,
+      "after": "d5603764ce7b8e224908f75532c1cfcca8396e0b",
+      "status": "added"
+    },
+    {
+      "path": "data/one-reflection-y2-sector/PlaneEncoding.lean",
+      "before": null,
+      "after": "582aaf32a527ab2c63c3c96b394e70cd9214b73c",
+      "status": "added"
+    },
+    {
+      "path": "data/one-reflection-y2-sector/PlaneIdentities.lean",
+      "before": null,
+      "after": "ea4e250dc9dfdfdbafd72d926f6c2891a84c20bb",
+      "status": "added"
+    },
+    {
+      "path": "data/one-reflection-y2-sector/PlaneLift.lean",
+      "before": null,
+      "after": "899e597ede80468c26c1a6f623388b21ef81c86e",
+      "status": "added"
+    },
+    {
+      "path": "data/one-reflection-y2-sector/RootFrame.lean",
+      "before": null,
+      "after": "391818833d22c6054a681784705759ec02fda7fb",
+      "status": "added"
+    },
+    {
+      "path": "data/one-reflection-y2-sector/Sheet.lean",
+      "before": null,
+      "after": "04b6e24109f038a09d5159255a7997158d5627f1",
+      "status": "added"
+    },
+    {
+      "path": "data/one-reflection-y2-sector/Solution.lean",
+      "before": "379abea4e97a9308f964fe75a9581e4cc355c1ce",
+      "after": "4f3c0c84b0ce1b896f7ca0f0e9d078f3a63fcc23",
+      "status": "modified"
+    },
+    {
+      "path": "data/one-reflection-y2-sector/TableWeights.lean",
+      "before": null,
+      "after": "911189dda8e564e3d36638ba3ad2b8e76e215efb",
+      "status": "added"
+    },
+    {
+      "path": "data/one-reflection-y2-sector/Weights.lean",
+      "before": null,
+      "after": "5f51ce467da658e9b3abebf54dd180001c1b6ff4",
+      "status": "added"
+    },
+    {
+      "path": "data/one-reflection-y2-sector/solution.md",
+      "before": "99d0be87d0cd53a6bf269832ae8f977f826399f0",
+      "after": "0517476b4d3bebebaed28d429567b829848a6890",
+      "status": "modified"
+    },
+    {
+      "path": "data/quadric-contact-broken/ActiveHomogeneousClearing.lean",
+      "before": "d4ee2756747415de2d22185fe557ecfc17ee2bcf",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/quadric-contact-broken/Assembly.lean",
+      "before": null,
+      "after": "c50a14acbc6804e2386b9d8cabda1c5a3ac97f01",
+      "status": "added"
+    },
+    {
+      "path": "data/quadric-contact-broken/ClearedDenominatorFiber.lean",
+      "before": "d8db388e02f6154711f3ce60be2dd863ec5ff2e7",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/quadric-contact-broken/ClearedDenominatorLegal.lean",
+      "before": "8033fe1309047b49a29439634aee3faca728bf52",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/quadric-contact-broken/CoefficientFunctional.lean",
+      "before": "7bfe7d1249665b3c913939d45a4915a93bf3c873",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/quadric-contact-broken/CoefficientFunctionalMap.lean",
+      "before": "05f2c282b3c2913e520952fd86f5747e6bf1fb75",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/quadric-contact-broken/ComplexTarget.lean",
+      "before": "b63f6efb4c6804ae618285765617bf32f98b13b5",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/quadric-contact-broken/ConcreteLine.lean",
+      "before": "dc245d76eb74d2990273f586848f7d8dc518987f",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/quadric-contact-broken/CubicDenominatorEvaluation.lean",
+      "before": "d6374589d71eb7405d46b40362188fa223828fb1",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/quadric-contact-broken/CubicLiftAssembly.lean",
+      "before": "4409eb104e2226f385447111daa7bae66cc86c0f",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/quadric-contact-broken/CubicMatrixCertificate.lean",
+      "before": "9b728efc3b9b2a949f411f23bdacb2e247bb089d",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/quadric-contact-broken/DenominatorAssembly.lean",
+      "before": "bc5ed35106a69240964893998d6b0ef2de7bd65e",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/quadric-contact-broken/FractionLift.lean",
+      "before": "8940708f563ff3e4b00b774c5f0dac2f5e7ffaf4",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/quadric-contact-broken/GenericCoordinateData.lean",
+      "before": "d6e3684b96493f3075292b4ed85eef4c7e960b11",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/quadric-contact-broken/GenericCubicCertificate.lean",
+      "before": "cd3a23e71354e1c0e279a3e955c8dd1be21f1bf4",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/quadric-contact-broken/GenericCubicLines.lean",
+      "before": "ed604f4b1e6b518b4af0407168e932de869940a3",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/quadric-contact-broken/GenericDenominatorLink.lean",
+      "before": "e9b2d8a13be8544ace8850075a97493e0f8b14ad",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/quadric-contact-broken/GenericEliminant.lean",
+      "before": "80d9b0823f206bfa40f0aa602fbdb8d3ddb4703e",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/quadric-contact-broken/GenericEliminantEvaluation.lean",
+      "before": "e058f22d42455ee95c1988dd7795a5f4ebaff6cb",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/quadric-contact-broken/GenericLineChart.lean",
+      "before": "b551ecbb60ed94c11839b75ed1ca194c5aa77fbc",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/quadric-contact-broken/GenericLineSpecialization.lean",
+      "before": "154a54055c41447ae9fc96a34711fd8c7a251a3e",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/quadric-contact-broken/GenericLineUnscale.lean",
+      "before": "0bf811d51f3682f4d59c7090a3ba70eeb32fabee",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/quadric-contact-broken/GenericMinorInverse.lean",
+      "before": "e776cb7475e97910de6ba7586a0f61f362aaab56",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/quadric-contact-broken/GenericMonicPolynomial.lean",
+      "before": "0d6f02cd82afa4a2ff950fb0e7688bde3561d99b",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/quadric-contact-broken/GenericSourceCoordinates.lean",
+      "before": "5b594d7f03f092924094c79c4a27570e8adab316",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/quadric-contact-broken/GenericSourceFamily.lean",
+      "before": "a9dfa6b8d4404f64f9a91920bd5406b978bd4ba8",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/quadric-contact-broken/GenericSourceReductions.lean",
+      "before": "ca5beab315dc8e7077c9de65a5244f14aacc3750",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/quadric-contact-broken/GenericSpecialization.lean",
+      "before": "80eb8ce9d36c883d7a6069a1935ba4519d1d0d2e",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/quadric-contact-broken/HomogeneousClearing.lean",
+      "before": "82a6193f21d69e0d5c35c7f62f1b5a8c83e1bda0",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/quadric-contact-broken/HomogeneousFibre.lean",
+      "before": "d7fb3257e182641adf7d54e79f9672b1705f9089",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/quadric-contact-broken/HomogeneousSubstitution.lean",
+      "before": "5a4e74798c713fbd31f707d2ad77be8790c58a80",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/quadric-contact-broken/HorizontalFractionDerivation.lean",
+      "before": "e59f06a043c7e7aa1f87b115c38dfa38333948a5",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/quadric-contact-broken/Lift.lean",
+      "before": null,
+      "after": "a1a3d7f4b15584ab716d1f8d4a4cb140202b9ac2",
+      "status": "added"
+    },
+    {
+      "path": "data/quadric-contact-broken/NumericDenominatorLink.lean",
+      "before": "b91875876f4a4a72096bc15795c8fb5ce7730b7f",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/quadric-contact-broken/Packed.lean",
+      "before": null,
+      "after": "35a5732f05cc15b26f06e88e1c9f391814362c99",
+      "status": "added"
+    },
+    {
+      "path": "data/quadric-contact-broken/ParameterEliminant.lean",
+      "before": "b5fd2b10264a6111e055dc5086e081cdd0775fb3",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/quadric-contact-broken/ParameterSpecialization.lean",
+      "before": "6bf6fed6b5f7eba9f68ea6ff71a6535f4f25df81",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/quadric-contact-broken/PolynomialLift.lean",
+      "before": "8aa7c8087d518f5e6e1bedd7b36d84010e8e0a4f",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/quadric-contact-broken/Proof.lean",
+      "before": null,
+      "after": "3ca12a5f2a7aa0cc4faea345bd94bdb3e1d0dee1",
+      "status": "added"
+    },
+    {
+      "path": "data/quadric-contact-broken/RatioDataLink.lean",
+      "before": "1f1ef252aad8df9edd270e18cc4c0d41ad503aca",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/quadric-contact-broken/RatioDenominatorLink.lean",
+      "before": "3df8b71c35e2ac57234d76752cef842593ff9bc2",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/quadric-contact-broken/RatioMatrixInverse.lean",
+      "before": "12562bfce350edda3e126b5fc6d96edd4f722761",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/quadric-contact-broken/RationalTarget.lean",
+      "before": "31b6cb4737ff1e121acb6c0ac19f21071e0336a3",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/quadric-contact-broken/Resultant.lean",
+      "before": null,
+      "after": "71b7c56da061ebcf22627654aa2530361b881aef",
+      "status": "added"
+    },
+    {
+      "path": "data/quadric-contact-broken/SexticCertificate.lean",
+      "before": "439352b1d880f9134ead85959446013295cd70f6",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/quadric-contact-broken/Solution.lean",
+      "before": "7eb3451933f36f298fbc6620b1118ae71306bdc1",
+      "after": "9307c20fdea8ae544a53b7636aedede2796eee69",
+      "status": "modified"
+    },
+    {
+      "path": "data/quadric-contact-broken/Subresultant.lean",
+      "before": "2a102a82adecbaa57d10a80feeac589debb8908d",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/quadric-contact-broken/Tables.lean",
+      "before": null,
+      "after": "45c0b44feb2b66566a51cc54b2af8cf4870a4f15",
+      "status": "added"
+    },
+    {
+      "path": "data/quadric-contact-broken/TargetBinding.lean",
+      "before": "7630f68bfc983fe11680d949b2515234b5130d16",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/quadric-contact-broken/TargetDenominator.lean",
+      "before": "ff96a0254fc53a219832bf6c78e23a441bfd7916",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/quadric-contact-broken/TerminalFibre.lean",
+      "before": "d07ea74e6e56e607f9155989330d215a6eacd4ca",
+      "after": null,
+      "status": "removed"
+    },
+    {
+      "path": "data/quadric-contact-broken/Transport.lean",
+      "before": null,
+      "after": "d0fb7dc92ab7869a1b2ab754c2b758b317e857e8",
+      "status": "added"
+    },
+    {
+      "path": "data/quadric-contact-broken/solution.md",
+      "before": "38272c33675496b5aa4baec61f6434eb531da287",
+      "after": "0ab35649e915cf00655b3120dfe77708e554bdc7",
+      "status": "modified"
+    },
+    {
+      "path": "data/split-ternary-q2/solution.md",
+      "before": "2761e7a31b2c5da2902c896287f66d2133686d75",
+      "after": "0db86a20f6baa9cb976cd7c4902475061618ca59",
+      "status": "modified"
+    },
+    {
+      "path": "data/symmetric-sextic-residual/solution.md",
+      "before": "e10a1ec7a1e43b5ea9e40c46258bd9cad58cb8d8",
+      "after": "fcaadb82ae32cfa379469254a4b4de0972131a31",
+      "status": "modified"
+    },
+    {
+      "path": "docs/02-explicit-constructions.md",
+      "before": "2e71652ae2bf9bb8684d869535b1a9406d4f0100",
+      "after": "f361e52eb9c81e396470d294b362c8d1f5977679",
+      "status": "modified"
+    },
+    {
+      "path": "docs/03b-weighted-threefolds.md",
+      "before": "8392f3ef1652d099f939c89ae6b768c3f20b5b8f",
+      "after": "77ccf756048bb89afe1f3f5b8292270053c19502",
+      "status": "modified"
+    },
+    {
+      "path": "docs/README.md",
+      "before": "591453ebc67075fc2ddc8425e82dc33299cef926",
+      "after": "c32b76f64b20bd43181b6fd680270f909f2c9738",
+      "status": "modified"
+    },
+    {
+      "path": "docs/index.json",
+      "before": "db8d936eb6b25ff40b27b4daf24033a4ecb60809",
+      "after": "4464387fd6dbaf3514c81e96fea8590a52e81e45",
+      "status": "modified"
+    },
+    {
+      "path": "formal/TECHNIQUES.md",
+      "before": "74d2b4baf194affd9f66232fa8236271b52f0222",
+      "after": "98039f5aaf2216eda0fc01cfa8b00330c3be4f8f",
+      "status": "modified"
+    },
+    {
+      "path": "formal/lean/HodgeComputer/Constructions/CubicSurfaces/DirectionalResultant.lean",
+      "before": null,
+      "after": "2f66945ebc72c885fc7b96c7fb59c5419cd3d872",
+      "status": "added"
+    },
+    {
+      "path": "formal/lean/HodgeComputer/Constructions/CubicSurfaces/README.md",
+      "before": "25342126516150bd06935d28849bf1cf8b168509",
+      "after": "2f668145289111f7de6de2a8cc99ade3cb52e9b4",
+      "status": "modified"
+    },
+    {
+      "path": "formal/lean/HodgeComputer/Constructions/FermatCover/README.md",
+      "before": "cbceee5c4deec853617f49fdccfb4d2305cd08e7",
+      "after": "3f0b119ef7e3dcca46da3752d45f657f1e9d7c6b",
+      "status": "modified"
+    },
+    {
+      "path": "formal/lean/HodgeComputer/Constructions/FiniteAlgebra/README.md",
+      "before": "3c4cb524cd2506f1779d36ab910729dfbd033dd8",
+      "after": "f5f73f1e02b16aba3fe9de98760552ca243ff742",
+      "status": "modified"
+    },
+    {
+      "path": "formal/lean/HodgeComputer/Constructions/PolynomialEncoding/Packing.lean",
+      "before": null,
+      "after": "fff4122ab3045a345bff7a62682dbe43ff844a2c",
+      "status": "added"
+    },
+    {
+      "path": "formal/lean/HodgeComputer/Constructions/PolynomialEncoding/README.md",
+      "before": "5640ee4a995c421d7c49b6b4612645280c838cef",
+      "after": "62284d305eba47d19102db876351ed4a99fefcc2",
+      "status": "modified"
+    },
+    {
+      "path": "formal/lean/HodgeComputer/Constructions/ResidueCalculus/HomogeneousField.lean",
+      "before": "8ffc9aff1ebd5f379c3b24bd9bbccf53d6d704ff",
+      "after": "5476214177c0492dddeb9b4a710995dfe13864e2",
+      "status": "modified"
+    },
+    {
+      "path": "formal/lean/HodgeComputer/Constructions/ResidueCalculus/README.md",
+      "before": "526f5dc56a07f3306a5fb5007a16b0fe534b9f61",
+      "after": "8684a194c035dc8f08eb94aec2e5eef68dcc867b",
+      "status": "modified"
+    },
+    {
+      "path": "index.html",
+      "before": "6369b22eb3f71988c63586ee696da196cec96d75",
+      "after": "e4a2a7cd7ac0b33a3b154959deb536769287f7e1",
+      "status": "modified"
+    },
+    {
+      "path": "infra/aws/README.md",
+      "before": "3af05f5112bf369c677a243b24fdf308f8c1b030",
+      "after": "ddf279281a06d5e865e4d9d7dcc12d9a1712c4f1",
+      "status": "modified"
+    },
+    {
+      "path": "scripts/build-content.py",
+      "before": "6d211ee4eabb95c6199bda1f782cafaf204e8f74",
+      "after": "5bddb36b9d0f27abd098a0f37a377b5d222140a3",
+      "status": "modified"
+    },
+    {
+      "path": "scripts/divisors.py",
+      "before": "1b2843fdd0ec30095d48f3538db0d0a8fa7c90aa",
+      "after": "0df88eb2cef3b3e5b01aa8f63a457e5747f8d4a1",
+      "status": "modified"
+    },
+    {
+      "path": "scripts/home-bitangents.cc",
+      "before": null,
+      "after": "98bf1649345062aa246fb6e0c3dc3c4e57497233",
+      "status": "added"
+    },
+    {
+      "path": "scripts/home_curves.py",
+      "before": null,
+      "after": "a107595d529e6c0ab222a928729f129746a36b35",
+      "status": "added"
+    },
+    {
+      "path": "scripts/public_files.py",
+      "before": "41fae9ca90a19380252060cfbc5e761b1b6cd4b1",
+      "after": "19403ede3850756023f5cdb6fced1acb59615a6e",
+      "status": "modified"
+    },
+    {
+      "path": "scripts/validate-records.py",
+      "before": "e3838eaadbc97803286668e0c95e2ae540c12f76",
+      "after": "93ed439bc41521955ad496edd3b8849daacb65c5",
+      "status": "modified"
+    },
+    {
+      "path": "slices/collision-h3.json",
+      "before": "a225bd16f6134544e9b004a6e03c86cecf057f71",
+      "after": "7f069504accbe7474059dbb176853d1e07255ba9",
+      "status": "modified"
+    },
+    {
+      "path": "slices/curation.md",
+      "before": "ab84496c7d399de601e3eabb336e2d3964680a43",
+      "after": "95db2afed52a88ab30d93d6631142203aec276e9",
+      "status": "modified"
+    },
+    {
+      "path": "slices/divisors/cofactor-mixed.json",
+      "before": null,
+      "after": "bc10c58b29d0ae81d8a8f452ea968c38fc190f5b",
+      "status": "added"
+    },
+    {
+      "path": "slices/divisors/collision-h3.json",
+      "before": null,
+      "after": "24edf0674568932261e6ca0d1d8f7c0eb44cea26",
+      "status": "added"
+    },
+    {
+      "path": "slices/divisors/completed-square-nambu-holdout.json",
+      "before": null,
+      "after": "0997e7c056eba8a22dd606d61c7ecae183b8de45",
+      "status": "added"
+    },
+    {
+      "path": "slices/divisors/family-shear.json",
+      "before": null,
+      "after": "1f2ab4b40cd3ff0fd85dea58e0d100e7eed8e07a",
+      "status": "added"
+    },
+    {
+      "path": "slices/divisors/holdout-q2.json",
+      "before": null,
+      "after": "b1e6c317785ef150916f75e54638667889c425c7",
+      "status": "added"
+    },
+    {
+      "path": "slices/divisors/klein-hesse.json",
+      "before": null,
+      "after": "97e967e3de91686541df76bf75b583451ddf791f",
+      "status": "added"
+    },
+    {
+      "path": "slices/divisors/one-reflection-y2-sector.json",
+      "before": null,
+      "after": "b28c880d52563da86b7bb7b17bb819054365068b",
+      "status": "added"
+    },
+    {
+      "path": "slices/divisors/quadric-contact-broken.json",
+      "before": null,
+      "after": "5a31dbdeb59b126b3675f1dacd2ff044ce589127",
+      "status": "added"
+    },
+    {
+      "path": "slices/f3-block-x0-quartic-strict.json",
+      "before": "ac581e91099d31b3b3aa83760d3acb1121f19883",
+      "after": "779ab375fc7d0bf752b0faface153307f839554e",
+      "status": "modified"
+    },
+    {
+      "path": "slices/family-sylvester-norm.json",
+      "before": "d7ba159fdc07babd784738e3cf74ad913f70fe5b",
+      "after": "8a0f306310f5648d841df54bf223f0322e9cf51e",
+      "status": "modified"
+    },
+    {
+      "path": "slices/holdout-bundle.json",
+      "before": "a33e9d5cbd28e5ecc8a6f140c2b22a4a5c605c7a",
+      "after": "3db3093c6e354c0661b5630877d3dc0b465c1748",
+      "status": "modified"
+    },
+    {
+      "path": "slices/holdout-q2.json",
+      "before": "a33e9d5cbd28e5ecc8a6f140c2b22a4a5c605c7a",
+      "after": "3db3093c6e354c0661b5630877d3dc0b465c1748",
+      "status": "modified"
+    },
+    {
+      "path": "slices/holdout.json",
+      "before": "a33e9d5cbd28e5ecc8a6f140c2b22a4a5c605c7a",
+      "after": "3db3093c6e354c0661b5630877d3dc0b465c1748",
+      "status": "modified"
+    },
+    {
+      "path": "slices/home.json",
+      "before": "c41fb201ab51d2972ed62bc9f414afaaa7ddbba2",
+      "after": "713511d370edf5e34c8431401e761add5b592986",
+      "status": "modified"
+    },
+    {
+      "path": "slices/one-reflection.json",
+      "before": "2f4700d8cec59b7816eaceca4dab2da686c74867",
+      "after": "b2ac2e834e2d7d1e2884cdb4782011538cb23cb8",
+      "status": "modified"
+    },
+    {
+      "path": "slices/polarized-contact-deformation-d2.json",
+      "before": "6c03094a536208e4e186b2f77eead48209ef98bd",
+      "after": "cfd41614b6cc84eea06e611d929084e014bf873c",
+      "status": "modified"
+    }
+  ],
+  "protected": {
+    "instance.rec": {
+      "before": 80,
+      "after": 80,
+      "changes": []
+    },
+    "acceptance.json": {
+      "before": 66,
+      "after": 66,
+      "changes": []
+    },
+    "proof.json": {
+      "before": 66,
+      "after": 66,
+      "changes": []
+    },
+    "provenance.json": {
+      "before": 80,
+      "after": 80,
+      "changes": []
+    }
+  },
+  "catalogue_unchanged": true,
+  "discussion_index_unchanged": true
+}

@@ -1,0 +1,91 @@
+{
+  "automation_id": "hodge-discussion-watch",
+  "observed_utc": "2026-12-22T16:31:21Z",
+  "upstream_before": "01cd2296eebc946420c022f054fc415988ab4e65",
+  "upstream_head": "b8fd25ccfc88b23496da06bbf4873e782c598306",
+  "notebook_parent": "9e7c2dbdcec5d8bc7b8520f5a0fc121188e95388",
+  "catalogue_unchanged": {
+    "targets": 80,
+    "acceptances": 66,
+    "without_acceptance": 14
+  },
+  "scope": "Bounded source/status maintenance; no mathematical proof-logic review or execution.",
+  "source_handoffs_consumed": [
+    "certificate-scope-review.json",
+    "ci-review.json",
+    "book-display-review.json"
+  ],
+  "comparison": {
+    "commits": 21,
+    "files": 169,
+    "added": 44,
+    "removed": 79,
+    "modified": 46,
+    "protected_statement_acceptance_manifest_provenance_changes": 0,
+    "proof_implementations_changed": true
+  },
+  "discussions": {
+    "baseline": "20261221T214005Z",
+    "snapshot": "20261222T163121Z",
+    "threads": 14,
+    "comments": 71,
+    "replies": 31,
+    "all_pages_fetched": true,
+    "ids_creation_update_times_authors_urls_body_hashes_parent_thread_identity_unchanged": true,
+    "metadata_and_thread_bodies_unchanged": true
+  },
+  "baselines": {
+    "started": "20261222T163121Z",
+    "head_baseline": "repository-baseline-before-20261222T163121Z.json",
+    "discussion_before": "baseline-before-20261222T163121Z.json",
+    "repository_current": "repository-heads-20261222T163121Z.json",
+    "policy_before": "repository-policy-baseline-before-20261222T163121Z.json"
+  },
+  "verification_boundary": [
+    "Degree408/84/42 and strictness are author-described construction scope, not independently verified minimality or degree results.",
+    "Observed successful repository CI at exact submitted heads is separate from skipped protected/large-runner checks.",
+    "No separate downloaded kernel/axiom report; compiled artifacts not downloaded.",
+    "No expanded witness comparison, research code, Lean, verifier, build, renderer or UI execution.",
+    "Display-program intent, exact-source author claims and numerical rendering are distinct."
+  ],
+  "tally_unchanged": {
+    "discussion_contributions": 30,
+    "closed_maintenance_prs": 1,
+    "accepted_authored_solves": 0
+  },
+  "publication_scope": "Hodge Lab only; normal push outcome recorded separately. No upstream writes/messages.",
+  "files": [
+    {
+      "path": "certificate-scope-review.json",
+      "sha256": "61d9c5e7994b70e130a0489f9ca764733fa3591b0936cca0618b2d73ca8972d0",
+      "source": "work\\discussion-monitor\\context-20261222T163121Z\\certificate-scope-review.json"
+    },
+    {
+      "path": "ci-review.json",
+      "sha256": "abe9c42b8e39d4bcee2093f996454da2e5e84cec750d029cb5ade38a74706ff9",
+      "source": "work\\discussion-monitor\\context-20261222T163121Z\\ci-review.json"
+    },
+    {
+      "path": "book-display-review.json",
+      "sha256": "605ee671992c8ae2e0fd3c3928161e9cf361681e8072a97bdb532c1f23f1fe9a",
+      "source": "work\\discussion-monitor\\context-20261222T163121Z\\book-display-review.json",
+      "source_sha256": "83770b1a10d9b8ac0e162b2b2ed855804baa0b80b3d2b69e3b818f8d77bcd35b",
+      "normalization": "UTF-8 CRLF to LF only"
+    },
+    {
+      "path": "tree-and-record-comparison.json",
+      "sha256": "8932cbc4bbd69a9dfbc9524796ef3440c2f66e670a68c9cb35bbb163c8a18765",
+      "source": "work\\discussion-monitor\\context-20261222T163121Z\\tree-and-record-comparison.json"
+    },
+    {
+      "path": "discussion-identity-check.json",
+      "sha256": "350d96b4513453ec96cac055552e825221f65f2da6562816760110df0a64c984",
+      "source": "work\\discussion-monitor\\context-20261222T163121Z\\discussion-identity-check.json"
+    },
+    {
+      "path": "policy-pins.json",
+      "sha256": "cb428e89558923385434513f707ce9e26dbfaba7b4308d1f80c17cd4aba6a465",
+      "source": "work\\discussion-monitor\\repository-policy-20261222T163121Z.json"
+    }
+  ]
+}
