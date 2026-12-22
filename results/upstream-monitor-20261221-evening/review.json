@@ -1,0 +1,139 @@
+{
+  "automation_id": "hodge-discussion-watch",
+  "observed_utc": "2026-12-21T21:40:05Z",
+  "upstream_before": "648f77b8d4ed336a0d8c05c2594e0d8c1fc8b534",
+  "upstream_head": "01cd2296eebc946420c022f054fc415988ab4e65",
+  "notebook_parent": "fd67ce2c1ffbc7a060d8c1e747f837b6c121ea58",
+  "catalogue": {
+    "targets": 80,
+    "acceptances": 66,
+    "without_acceptance": 14
+  },
+  "upstream_changes": {
+    "commits": 8,
+    "modified_files": 90,
+    "target_statement_changes": 0,
+    "acceptance_changes": 0,
+    "proof_manifest_changes": 0,
+    "provenance_changes": 0,
+    "discussion_mapping_changes": 0
+  },
+  "discussion_comparison": {
+    "old_records": 101,
+    "current_records": 102,
+    "old_counts": [
+      70,
+      31
+    ],
+    "current_counts": [
+      71,
+      31
+    ],
+    "all_pages_fetched": true,
+    "existing_ids_timestamps_authors_urls_hashes_parents_threads_unchanged": true,
+    "new_records": {
+      "DC_kwDOVLOOJc4BOmPL": {
+        "createdAt": "2026-12-21T19:31:18Z",
+        "updatedAt": "2026-12-21T19:35:59Z",
+        "author": {
+          "login": "fqlx",
+          "name": "Ben Burns"
+        },
+        "url": "https://github.com/hodge-computer/sextics/discussions/127#discussioncomment-20603851",
+        "parent": null,
+        "thread": "D_kwDOVLOOJc4AqP2y",
+        "body_sha256": "2c96cb58a23cd585c931013529d016f6e011ade1e7af80a66d2cc4fd6f35d848"
+      }
+    },
+    "thread_metadata_changes": [
+      {
+        "discussion": 127,
+        "field": "updatedAt",
+        "before": "2026-12-18T00:51:07Z",
+        "after": "2026-12-21T19:31:19Z"
+      }
+    ]
+  },
+  "baseline_files": {
+    "started": "20261221T214005Z",
+    "head_baseline": "repository-baseline-before-20261221T214005Z.json",
+    "discussion_before": "baseline-before-20261221T214005Z.json",
+    "repository_current": "repository-heads-20261221T214005Z.json",
+    "policy_before": "repository-policy-baseline-before-20261221T214005Z.json"
+  },
+  "source_handoffs_consumed": [
+    "skew-handoff-review.json",
+    "motivation-review.json"
+  ],
+  "executed_checks": [
+    "bounded source retrieval",
+    "complete Git blob comparison",
+    "discussion identity and parent/hash/time comparison",
+    "notebook JSON/link/hash/history consistency"
+  ],
+  "not_executed": [
+    "mathematical/proof verification",
+    "research code",
+    "Lean or protected verifier",
+    "upstream build or migration",
+    "CI run or log verification",
+    "unidentified main note or on-request ledger retrieval"
+  ],
+  "claim_boundary": "New handoff and explanatory arithmetic remain author-reported; no new accepted solve or verified notebook mathematical result.",
+  "source_limits": [
+    "Only final captured edit of new handoff was observed; no intermediate edit history is claimed.",
+    "New handoff main note unlinked/unpinned; long ledger on request; linked solutions use mutable main.",
+    "PR351/352 local-check and intermittent scheduler-test descriptions are author reports, not independently reproduced results."
+  ],
+  "preservation": "Historical ledger and earlier note receive append-only text; historical receipts unchanged.",
+  "tally_unchanged": {
+    "discussion_contributions": 30,
+    "closed_maintenance_prs": 1,
+    "accepted_authored_solves": 0
+  },
+  "publication_scope": "Normal Hodge Lab push only; outcome and commit recorded separately after publication. No upstream writes/messages.",
+  "files": [
+    {
+      "path": "skew-handoff-review.json",
+      "sha256": "069bf7fde08c294c6125da8cb9c18c22976bc361790f9ddbe3a8759642d55fad",
+      "source": "work\\discussion-monitor\\context-20261221T214005Z\\skew-handoff-review.json",
+      "source_sha256": "7b8c4798ebca8dc5867f7383ebd4e93148136d90d59a5732662e05e3b19f465f",
+      "normalization": "UTF-8 CRLF to LF only"
+    },
+    {
+      "path": "motivation-review.json",
+      "sha256": "2eb48a29b736b92b2477ecd8e0536d2da8295e2e0da0fc23609ab2a9266a7bdb",
+      "source": "work\\discussion-monitor\\context-20261221T214005Z\\motivation-review.json"
+    },
+    {
+      "path": "tree-and-record-comparison.json",
+      "sha256": "a7ec807a3544ff139a9abc10dd8b9e8d5a87d51de0b33a0da4c7fbdaa1c79261",
+      "source": "work\\discussion-monitor\\context-20261221T214005Z\\tree-and-record-comparison.json"
+    },
+    {
+      "path": "discussion-identity-check.json",
+      "sha256": "550a8074fd46d9af3526ee15a36ec052bfc526c665b5217e203eb6838ee46ff1",
+      "source": "work\\discussion-monitor\\context-20261221T214005Z\\discussion-identity-check.json"
+    },
+    {
+      "path": "comment-20603851.json",
+      "sha256": "0b1ef03f224f8e2290bd22bc931980c3149b9f72225c88b274f7d90888f413dd",
+      "source": "work\\discussion-monitor\\context-20261221T214005Z\\comment-20603851.json"
+    },
+    {
+      "path": "pr351.json",
+      "sha256": "c73f3a4b1dcfaef4a6518a65feec3e231a9cc352dcc83aba3544ed0e0f45ad4a",
+      "source": "work\\discussion-monitor\\context-20261221T214005Z\\pr351.json"
+    },
+    {
+      "path": "pr352.json",
+      "sha256": "9306a9a41e7f789444657309d8f18ce4f2588a8f12e13181fd8575faf4cc7212",
+      "source": "work\\discussion-monitor\\context-20261221T214005Z\\pr352.json"
+    },
+    {
+      "path": "policy-pins.json",
+      "sha256": "421ec39c030557af31378196afc3cc41e23ab0ae2ca0ce970f773d340e336758",
+      "source": "work\\discussion-monitor\\repository-policy-20261221T214005Z.json"
+    }
+  ]
+}

@@ -1,0 +1,491 @@
+{
+  "base": "648f77b8d4ed336a0d8c05c2594e0d8c1fc8b534",
+  "head": "01cd2296eebc946420c022f054fc415988ab4e65",
+  "complete_trees": true,
+  "changed_files": 90,
+  "changes": [
+    {
+      "path": "MAINTAINING.md",
+      "before": "e72c70c8fa309f74ac66b6b78298fe01f13cf37f",
+      "after": "647756159edbb1029b415e76fc74cbbdb915e840"
+    },
+    {
+      "path": "assets/app.js",
+      "before": "93329be9ab66be2fc8fd88c2b36e80eecf9040be",
+      "after": "b0d821f6c9fa869d041156ff5c78d6ae68a1549b"
+    },
+    {
+      "path": "data/block-q2/solution.md",
+      "before": "adce5546dfc49d2d9ba4f9edb6c3edfc4c1a04ef",
+      "after": "1c544311ba0a216d2929bbdd0558c553bf6aee25"
+    },
+    {
+      "path": "data/block-q2/why.md",
+      "before": "3654c79ffd1c54e483fd75b2fb9ebf1bdc17cded",
+      "after": "33fc7168aa2496dd3a448cfa4c7600b59359425f"
+    },
+    {
+      "path": "data/catalogue.json",
+      "before": "00928522ee5be887b7c57d2bdc0e5fecaa6a56be",
+      "after": "c4c3da91e7ddae8f2cbda8ed5636513fec5d250b"
+    },
+    {
+      "path": "data/cofactor-eight/solution.md",
+      "before": "07282a86762950921f7d91f970c5e79c5096b452",
+      "after": "37783d1059e85081fc7a0ce2c776e91543695e51"
+    },
+    {
+      "path": "data/cofactor-eight/why.md",
+      "before": "8c5be4343d38d3f850ba0377e236516d3e837709",
+      "after": "20017879ae9c25c1a58530227d762d2620fd54c6"
+    },
+    {
+      "path": "data/cofactor-mixed/solution.md",
+      "before": "96a64c28e080f1103c66ca5103ab7068e63d5b58",
+      "after": "feba05d1cdfd8f1ea7147775caa87f69fb51a112"
+    },
+    {
+      "path": "data/cofactor-mixed/why.md",
+      "before": "fe3fe413052eb0041b7e395090bb1637c78eec1a",
+      "after": "2bdfd0fdf062af7c3e7c6cadbd90245ca6af425c"
+    },
+    {
+      "path": "data/collision-h3/solution.md",
+      "before": "ac915b3c072b58b85aa3bb9ce3b763e0806c9544",
+      "after": "cf729fa3b0836da47985d58c56dfaec1fab45e76"
+    },
+    {
+      "path": "data/collision-h3/why.md",
+      "before": "febcfd66a5ce0ffac23e71e99c8383834c52ffd6",
+      "after": "7eeca3aeb68d51e1b68147a7ab4725933ac44051"
+    },
+    {
+      "path": "data/completed-square-nambu-holdout/solution.md",
+      "before": "3da96e3379f5782942a5ba20794a4288ba652cff",
+      "after": "5f73d72175a07b4e1766d3f20d8e5ae2d470e071"
+    },
+    {
+      "path": "data/completed-square-nambu-holdout/why.md",
+      "before": "5c1dece6b36260765ea120d47c1cbb1f5ab10328",
+      "after": "6288d931dab61eac5d04c3fd08be6745dd22948c"
+    },
+    {
+      "path": "data/cone-ladder-linear/solution.md",
+      "before": "bb8071452d5a420e544a9deb3de72bed4313fc75",
+      "after": "f4bd639129fe536b7f6f8c9bbb8ae893ee44b671"
+    },
+    {
+      "path": "data/cone-ladder-linear/why.md",
+      "before": "9851d391f886d007dc62222880b451e62e0d52b1",
+      "after": "bf6ac3e4d03186e201bfc2a1e5432b1e75638276"
+    },
+    {
+      "path": "data/contact46006/solution.md",
+      "before": "ba067ca5a3819185a6a7c9bcd6280872dbe8ed46",
+      "after": "cc28861214fa3011597739d2fcca9e002aadabbd"
+    },
+    {
+      "path": "data/contact46006/why.md",
+      "before": "00651a2cac36d5307291635e771f13734ca84c16",
+      "after": "5b2529c74ea982161bda25a1428bada3ee0bda3d"
+    },
+    {
+      "path": "data/coupled-pair-rational-d4-strict/solution.md",
+      "before": "6e1c8848c5fd1b6172b58094ed5e88c5b5c5eb9c",
+      "after": "7721d5d20184358d6d92b24b6c6673424ca46bde"
+    },
+    {
+      "path": "data/coupled-pair-rational-d4-strict/why.md",
+      "before": "591ec0387a3dcf2f1b97f4cbb7b327077eadeca4",
+      "after": "4965ab40fe1e9b36673294c1fa9adaeb3e00270e"
+    },
+    {
+      "path": "data/f3-block-x0-quartic-strict/solution.md",
+      "before": "12ff99af37d0ba166638cc9af305104634663754",
+      "after": "06fa423bd8e7dfc12f2ce412b80e0e84374695c4"
+    },
+    {
+      "path": "data/f3-block-x0-quartic-strict/why.md",
+      "before": "71f054245617793065006d0aee7546f31abca72e",
+      "after": "49ca14fb1f956e71c9679d3206e26ffc5a19a634"
+    },
+    {
+      "path": "data/family-block-cube/solution.md",
+      "before": "7668420df869c665f2808587665ece838a605ca2",
+      "after": "1eff46554e54f7de07a44b58979d4ea12fede062"
+    },
+    {
+      "path": "data/family-block-cube/why.md",
+      "before": "1d643e50fd82f6532d2a51e85378f812b0c81ac3",
+      "after": "2f03d00e587120f246244d32bb708a6320ed1715"
+    },
+    {
+      "path": "data/family-hesse-web/solution.md",
+      "before": "75419e20c02850173ce6dc698e1bfaa0403bc08d",
+      "after": "d9051db780b1e1528a3ce5cdf5b8d1aac751657a"
+    },
+    {
+      "path": "data/family-hesse-web/why.md",
+      "before": "f9a3aa65a509a91f84b3569b26e8f4f8f3173629",
+      "after": "9e9bda1f150f0ef5b787343696fba36d3121bfa1"
+    },
+    {
+      "path": "data/family-passive-contact/solution.md",
+      "before": "622854e6ed942c31c6472f759c9e4dd1ef86766f",
+      "after": "1306f76270410bc9f523c7db27a42c4103336a42"
+    },
+    {
+      "path": "data/family-passive-contact/why.md",
+      "before": "cea6cfabfc017389dcdd499c540a8d15a8a42f66",
+      "after": "786baa8bfc56a5be3a1e73475330fd5f6d3da15f"
+    },
+    {
+      "path": "data/family-root-cube/solution.md",
+      "before": "beb0374322cd80e84c0fef2d72b582e5d6638926",
+      "after": "d252a9c0a99f756c2567fc3a99901587466fc6af"
+    },
+    {
+      "path": "data/family-root-cube/why.md",
+      "before": "6b3035034ce1a299ee80780e6a75f1ccf5281451",
+      "after": "866d68085c51c9519247c26bd2370d5e4282fb8a"
+    },
+    {
+      "path": "data/family-shear/solution.md",
+      "before": "db88a95e96ef78941d47b3d53af20fdb9b8e72e8",
+      "after": "990993096b4e0cb90c8765aec76fadc088d59721"
+    },
+    {
+      "path": "data/family-shear/why.md",
+      "before": "9e4773626d4936b2cf4f13531557a954e810be87",
+      "after": "ecad3fa4edca7d8624b9b7347d899ad2a9f432d9"
+    },
+    {
+      "path": "data/family-sylvester-norm/solution.md",
+      "before": "795e43bc0104455b09633f232e2aed2978672634",
+      "after": "ff3ae7ad63871f1cd47896c412f06398a5bdd924"
+    },
+    {
+      "path": "data/family-sylvester-norm/why.md",
+      "before": "635120074df52530ad2dd0e6b12ebbf75b31b0c4",
+      "after": "ab214e41ba88d185b1a4243f1dedb3a0ccafa207"
+    },
+    {
+      "path": "data/family-trace-zero/solution.md",
+      "before": "13ce7844cc7b73b9d3938b0234ddeca9f192d95f",
+      "after": "0343746050d32f29163d5ffc021b152a447dce72"
+    },
+    {
+      "path": "data/family-trace-zero/why.md",
+      "before": "003fe31a075d8de426d391e63550e3a56f6960bd",
+      "after": "acdc6700c125ec5e6e3f43d39f04bc14fd634d38"
+    },
+    {
+      "path": "data/fermat-pair-rational-d4-strict/solution.md",
+      "before": "02b9fdab930f2ad39697fce7373e7d54cf37c636",
+      "after": "045044eee1a03b0d9e2a8fca81d3638488eabe28"
+    },
+    {
+      "path": "data/fermat-pair-rational-d4-strict/why.md",
+      "before": "10bff02c76ea9e866b3602b76ac302c920646228",
+      "after": "5fd74f997f7ce1d05b8de2d7b5222060fb9e9684"
+    },
+    {
+      "path": "data/fermat-q2/solution.md",
+      "before": "2ecd24e578a2cc4dc09947d80abe12a9b76146d2",
+      "after": "f6d022b52a80babc9cb20a57a5f23c9397240fa4"
+    },
+    {
+      "path": "data/fermat-q2/why.md",
+      "before": "342b5ab83d7fa179f5dc5afd7bd3f36b673c0ed2",
+      "after": "3c585fea00cc46007de60318de8820b4cf18f5a7"
+    },
+    {
+      "path": "data/fixed-witness-hesse-cofactor-d4-rational/solution.md",
+      "before": "8cb9898580e05adbc83405cdc2bdba6c79930727",
+      "after": "579bf1d8f48db12d603e2b6bf9a40bf78eab2e90"
+    },
+    {
+      "path": "data/fixed-witness-hesse-cofactor-d4-rational/why.md",
+      "before": "422cdcf2fe22f14f838c8f15e64caea133d81b4e",
+      "after": "d38e99a462d91a684f0622a3c01fd8b1305c2e66"
+    },
+    {
+      "path": "data/hesse-radial-hesse-cofactor-d4-rational/solution.md",
+      "before": "5dc96542eb9edd46d0592799e29c98d78b0b3e42",
+      "after": "93ef2a55965bc76bbb0a093da7195a3214ff2ff9"
+    },
+    {
+      "path": "data/hesse-radial-hesse-cofactor-d4-rational/why.md",
+      "before": "a750056e18d60ebe8e937dbb2d2acfafd7b59fea",
+      "after": "acbbcd0c9ff51ca7cd849b0289f59e51f1ad8f17"
+    },
+    {
+      "path": "data/hesse-triangle/solution.md",
+      "before": "f47ce648b7d12414f669a179b0684d059c6fa84d",
+      "after": "a18589cefcf2a8f14af233a2beeaa80e5ab74e48"
+    },
+    {
+      "path": "data/hesse-triangle/why.md",
+      "before": "cc820d43c808722c34503831b95d51b47676e34b",
+      "after": "59a5589822a2b9d239a14988394d67fb5e33e005"
+    },
+    {
+      "path": "data/holdout-bundle/why.md",
+      "before": "4f474833a55ce389ef40434460b566809b424d45",
+      "after": "1f034e8d6206624599663eda4d773771bdf7cb9b"
+    },
+    {
+      "path": "data/klein-exchange-fixed/why.md",
+      "before": "3c39c452857310a96ca5de11d2ffa5e02863180c",
+      "after": "1aa36ebce4d25330e3a61189e82d23b0b2da9a15"
+    },
+    {
+      "path": "data/klein-hesse/solution.md",
+      "before": "6241c3959f77d4a7d24cc7c62b110bc01ea08f06",
+      "after": "ecdb5c6870001b93fc0821b8d4d452307a8159a3"
+    },
+    {
+      "path": "data/klein-hesse/why.md",
+      "before": "dc0bd6abec08c43fa6cd6678bd0c8fa51468a8f5",
+      "after": "5a029ea530c7cdf99d7af4e5d9454c65a8780f77"
+    },
+    {
+      "path": "data/klein-rational/solution.md",
+      "before": "c1e2d5f997003dc74f0457eaee46c0649922863b",
+      "after": "1672aee5c9bcb9883abb109afa86d437329b1231"
+    },
+    {
+      "path": "data/klein-rational/why.md",
+      "before": "aeb15f940d892bd06673376c5ef3807ee574dbe3",
+      "after": "0b2907cade47a456f95a642912ad9149cce07842"
+    },
+    {
+      "path": "data/m3-coupled/solution.md",
+      "before": "b30e688798a1fd2838f5709e6f2551d5c0be6e5a",
+      "after": "d07ce3247bf557bde1601689a4471b0cdc6b1564"
+    },
+    {
+      "path": "data/m3-coupled/why.md",
+      "before": "396a1cd5921691da0b20d854a9e47d1751fbb74d",
+      "after": "a8afbb77f1f84b1bf14aad934db56db4df570c1d"
+    },
+    {
+      "path": "data/off-paired/why.md",
+      "before": "ad490ee9a0fe2ccfdbd096a4916edec9e71d40b0",
+      "after": "fc8ea275a76edd66613c0acc027d2b84b8fcc7de"
+    },
+    {
+      "path": "data/passive-quadratic-d4-strict-rational/solution.md",
+      "before": "08e5728c1bab9c14c3eca776d9638648c943dd62",
+      "after": "a8308c88a8495b8d7817fd642ffaedc13ad6e16e"
+    },
+    {
+      "path": "data/passive-quadratic-d4-strict-rational/why.md",
+      "before": "e9fd235c522fd2cd63c9b4f6071043a42f501d21",
+      "after": "893d001f3964c21a063e8c4ccd88367d5e14349f"
+    },
+    {
+      "path": "data/polarized-contact-coupled-d2/solution.md",
+      "before": "fe3bfa863758164b1299e61567edfb31d8423548",
+      "after": "0aae1168f8cacbd26805c84b38feab912d7f6029"
+    },
+    {
+      "path": "data/polarized-contact-coupled-d2/why.md",
+      "before": "874f3bdd9f9ff83b5b8e9bdd7966b2f3f7866ca4",
+      "after": "137fb50b79b32a2807f46e21cb66ece6729bdeed"
+    },
+    {
+      "path": "data/polarized-contact-deformation-d2/solution.md",
+      "before": "3004217b8cdc8ca3d4d19c657743fe5f5069ab38",
+      "after": "7572e385b8d729c1f9642a842b74bd05bb3f9a0c"
+    },
+    {
+      "path": "data/polarized-contact-deformation-d2/why.md",
+      "before": "8545cd0d0ba1847005869d6d92a27dc9d7089b70",
+      "after": "98bf3440e37ca35d4896d282b5e2cb8a4e4aff65"
+    },
+    {
+      "path": "data/ternary-collision-cb-d2/solution.md",
+      "before": "792015191f5ef6c667a4107833a9d9f23dbca6dc",
+      "after": "0e852a7b72e879d66b83ff94831a25192506abd4"
+    },
+    {
+      "path": "data/ternary-collision-cb-d2/why.md",
+      "before": "a5fc16973a4206cb36cd987a2a150a0e3dc92de5",
+      "after": "f3f8c3c8fe93e8d3bbf8e3112fce5663f2f63a35"
+    },
+    {
+      "path": "data/ternary-collision-cbp-d2/solution.md",
+      "before": "a761d166230373f3e3b522d73093e07011c9a52c",
+      "after": "b1b4d1eee904eebe4c2bb30787c002afd7bba9e0"
+    },
+    {
+      "path": "data/ternary-collision-cbp-d2/why.md",
+      "before": "f97b1eb73e396276dd1d3e66601f550454bb7d79",
+      "after": "00df6348846923fec469154623d1e14259af11a8"
+    },
+    {
+      "path": "data/ternary-tangent-residual-h2-d2/solution.md",
+      "before": "e0b1df6afc2ad258de0e0c9a705a2debe986c0bf",
+      "after": "c3fd1f98b0e9850008651ec102cab6b89f2a3332"
+    },
+    {
+      "path": "data/ternary-tangent-residual-h2-d2/why.md",
+      "before": "84ab79496a44731ac2c79b75994314afaf6e9d6c",
+      "after": "ffe7cfd4c56fc5dc653791819b18e445602fca0c"
+    },
+    {
+      "path": "data/three-block-rational-d4-strict/solution.md",
+      "before": "6d2ad2f94b3c46b09f8b732d829302201fb153ab",
+      "after": "92450ec5f4fa11ae2d2aa9803d91646178315fc3"
+    },
+    {
+      "path": "data/three-block-rational-d4-strict/why.md",
+      "before": "97dd338f6f41f60c37862d04eb3eca1de5a9edee",
+      "after": "e6f2805c89520759b3b429fd1fe30cca7b95ef7c"
+    },
+    {
+      "path": "data/tie-offblock-ytype-d4-strict-rational/solution.md",
+      "before": "6be9e3f947a795513b86da0c70261647c7ebfa66",
+      "after": "36b5ed0485838a62088f25a0e75ec60b598d1aee"
+    },
+    {
+      "path": "data/tie-offblock-ytype-d4-strict-rational/why.md",
+      "before": "cdf8b50b858424a277d4a6271d15b11d246f77d7",
+      "after": "023049629f13cd702d64b8e7e2bde73951ad2aad"
+    },
+    {
+      "path": "data/tie-singleton-3odd-strict/solution.md",
+      "before": "c27c8f34eeafc20651f345aff393b4983504e966",
+      "after": "6e290bb9a59f2bba3eff99db99d96b7bd02038b6"
+    },
+    {
+      "path": "data/tie-singleton-3odd-strict/why.md",
+      "before": "5c5853120eac78624ba551f1b95b8b2c61005c28",
+      "after": "966847070bd7dda95509db836c0457ce5a35152a"
+    },
+    {
+      "path": "data/two-reflection-cubic-surface-d2/solution.md",
+      "before": "eac2b1986423217f6163cd9312db0b3319a0e54d",
+      "after": "9720c5f17ab106e2337182e391a84f2bd06a2277"
+    },
+    {
+      "path": "data/two-reflection-cubic-surface-d2/why.md",
+      "before": "e81fb28d573755cc6a8748ff1b4c1071df471368",
+      "after": "4015c4de2c4905f51e7de95a692e2f5b7d5274ff"
+    },
+    {
+      "path": "data/two-ternary-dense-two-odd-hessian-d48/solution.md",
+      "before": "6aaa19f09f7b7232d9b2e61f18b6f09bef92919b",
+      "after": "fccf3dbfbb90d3a5de89eac2d7deaad3f61a5183"
+    },
+    {
+      "path": "data/two-ternary-dense-two-odd-hessian-d48/why.md",
+      "before": "1318fce576bd3d26e196b51b75aa5920982454af",
+      "after": "06472529cb0175c97c42058d235175dc3d6beba3"
+    },
+    {
+      "path": "data/twoblock-cubic/solution.md",
+      "before": "85fc1cb48cfeb979440fd5ffd2eb8312b7916176",
+      "after": "b93a7ff0385c8d1c60beda0caed44678ea3a2dba"
+    },
+    {
+      "path": "data/twoblock-cubic/why.md",
+      "before": "69c0060a1dc7cca09707b517a434d4ebd29ce57a",
+      "after": "20b0bf3d78bdd6443435eb4d2e7aeed33725148a"
+    },
+    {
+      "path": "data/twoties-crossblock-hesse-cofactor-d4-rational/solution.md",
+      "before": "b8eb76201d8435040a61ffa0d3fb1212fba84abb",
+      "after": "71a1ab0617cd10f7347b93c8d5de649a2e358da7"
+    },
+    {
+      "path": "data/twoties-crossblock-hesse-cofactor-d4-rational/why.md",
+      "before": "29d0d65b9c7d8bb547e4cf2e340a9955cbae28a5",
+      "after": "b64ddb245162eff2f3ea31c2c79b2fad1dae3055"
+    },
+    {
+      "path": "data/twoties-tie2-x2-quartic-strict/solution.md",
+      "before": "3898659fd94ad6c87745744efb06dc9349124821",
+      "after": "9d40214f8067e9496043c7d002a26170c6846556"
+    },
+    {
+      "path": "data/twoties-tie2-x2-quartic-strict/why.md",
+      "before": "786201a7df75b3efd92df676e817969d3cdd5e07",
+      "after": "4a0e490709d495a135a6a8569d2c4e95468fe1a7"
+    },
+    {
+      "path": "data/xtype-sparse-rational-1m142/solution.md",
+      "before": "1d135c4d66680cf7006a225fb637c5d1d64297c7",
+      "after": "6bf4e19b2d61a1c0e333e29d4c29b6ed5c6fc2e5"
+    },
+    {
+      "path": "data/xtype-sparse-rational-1m142/why.md",
+      "before": "55870a4b53f2ba1b0b305578efc8319d52c4b520",
+      "after": "8bbec2a4e8e15f16a4fe4b25e48cfa22b07342d8"
+    },
+    {
+      "path": "data/xtype-strict-rational-113/solution.md",
+      "before": "f5b702c4d1ce62a4087e0b01c4ab50e509d23096",
+      "after": "3c4f9fa443c26aef789e037b264f218768c47381"
+    },
+    {
+      "path": "data/xtype-strict-rational-113/why.md",
+      "before": "2d53ddf542f15561f6d446a3f5ff9a26368d63a2",
+      "after": "6dc30302991a7000cc3e2e875cd806b82572a919"
+    },
+    {
+      "path": "data/ytype-companion-231-d4-strict-rational/solution.md",
+      "before": "0326b98011d097b577e5abb333066329530d6334",
+      "after": "ab767171c24b7e14d057bc4d3149c79f3d55af55"
+    },
+    {
+      "path": "data/ytype-companion-231-d4-strict-rational/why.md",
+      "before": "85108f6b1bfc14385b8ff58c0bc55b0f565f4e6c",
+      "after": "73dfcef56b88821f7365f1ed83d17d30da81b628"
+    },
+    {
+      "path": "data/ytype-companion-fiberA-d4-strict-rational/solution.md",
+      "before": "a8b3560a9ba48f9c2191e772c57ec707404b8afc",
+      "after": "77a9126707fe8ed6228d4bff2cbbf760beb79463"
+    },
+    {
+      "path": "data/ytype-companion-fiberA-d4-strict-rational/why.md",
+      "before": "8140ab510ed0539a86b12a2ef8835b85ca494c92",
+      "after": "c8f1fd7e1926ccde26fe53421613723183b1e83b"
+    }
+  ],
+  "protected": {
+    "instance.rec": {
+      "before": 80,
+      "after": 80,
+      "changed": []
+    },
+    "acceptance.json": {
+      "before": 66,
+      "after": 66,
+      "changed": []
+    },
+    "proof.json": {
+      "before": 66,
+      "after": 66,
+      "changed": []
+    },
+    "provenance.json": {
+      "before": 80,
+      "after": 80,
+      "changed": []
+    }
+  },
+  "current_display_numbers": {
+    "short-power-five": 73,
+    "reflection-k3-swap": 74,
+    "triple-deck-k3": 75,
+    "cycle-hesse": 76,
+    "fourth-conic": 77,
+    "klein-exchange-fixed": 78,
+    "dense-rational": 79,
+    "polarized-k3-remainder": 55
+  },
+  "discussion_index_unchanged": true
+}

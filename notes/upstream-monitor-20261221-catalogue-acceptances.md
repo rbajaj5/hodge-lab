@@ -58,3 +58,8 @@ The required reader fetched every page in #44, #55, #56, #111–120 and #127. Al
 Our checks were bounded retrieval, source/metadata/hash comparison, public CI inspection and notebook consistency. Four transient TLS fetch failures were recovered and their exact errors retained in the catalogue review; no required evidence remains inaccessible. Requests were limited to 45 seconds, the discussion collector to 240 seconds, local Git checks to 20 seconds and Git network operations to 60 seconds. No research program, Lean build, protected verifier or mathematical replay ran. Prompt 3 and the alternative conic-pencil/flex-cover drafts were not reopened. Ordinary status maintenance requires no new research visualization.
 
 Publication is Hodge Lab only. No upstream post, reply, edit, message or PR occurred. The tally remains **30 discussion contributions, one closed maintenance PR, zero accepted authored solves**. A separately authorized future upstream action still requires a prior pushed-ledger audit. [Structured monitoring review](../results/upstream-monitor-20261221/review.json).
+
+
+## Display-label addendum — 21 December 2026, 21:40 UTC
+
+The display column above records the 16:20 snapshot. PRs 351/352 subsequently start atlas labels at 00 and reorder the catalogue; the six new targets now display as 73–78, with dense-rational last at 79. Their stable IDs, GitHub discussion numbers, protected targets and acceptance records are unchanged. PR 350 also retired the temporary Discord migration tooling; this does not establish live migration or message status. [Current mapping and explanation revisions](upstream-monitor-20261221-evening.md). Earlier source pins and historical labels are preserved.

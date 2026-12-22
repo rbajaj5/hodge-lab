@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "review_type": "bounded_saved_discussion_status_and_source_qualification",
+  "instance": "one-reflection-skew",
+  "scope": {
+    "mathematical_verification": false,
+    "research_performed": false,
+    "network_used": false,
+    "proof_archives_retrieved": false,
+    "proof_archives_executed": false,
+    "lean_or_verifier_executed": false,
+    "upstream_writes_or_messages": false,
+    "notebook_edits": false
+  },
+  "source": {
+    "snapshot": "C:\\Users\\anaxe\\Documents\\Codex\\2026-10-16\\what-is-hodge-theory-by-the\\work\\discussion-monitor\\20261221T214005Z\\discussion-127.json",
+    "snapshot_sha256": "871ae01768916c026863cdcd7b5bc610565e9cd4d154611d547114f4d2be8283",
+    "prior_snapshot": "C:\\Users\\anaxe\\Documents\\Codex\\2026-10-16\\what-is-hodge-theory-by-the\\work\\discussion-monitor\\20261221T171857Z\\discussion-127.json",
+    "prior_snapshot_sha256": "110d9b7e9b73acb3bc78eea1d8ddc00b3b451c7d65d75eeab8cc8d9107ff4509",
+    "new_comment": {
+      "id": "DC_kwDOVLOOJc4BOmPL",
+      "url": "https://github.com/hodge-computer/sextics/discussions/127#discussioncomment-20603851",
+      "author": {
+        "login": "fqlx",
+        "name": "Ben Burns"
+      },
+      "created_at": "2026-12-21T19:31:18Z",
+      "updated_at": "2026-12-21T19:35:59Z",
+      "body_sha256_utf8": "2c96cb58a23cd585c931013529d016f6e011ade1e7af80a66d2cc4fd6f35d848"
+    },
+    "top_level": true,
+    "parent_comment": null,
+    "reply_count": 0,
+    "discussion_url": "https://github.com/hodge-computer/sextics/discussions/127",
+    "discussion_answer": null,
+    "body_hash_matches_assignment": true
+  },
+  "comparison": {
+    "new_record_ids": [
+      "DC_kwDOVLOOJc4BOmPL"
+    ],
+    "removed_record_ids": [],
+    "changed_existing_record_ids": [],
+    "scope": "Complete saved comment/reply objects; not a fresh upstream fetch. One new top-level comment, no changed existing records, no removals. Only captured final edited text is available."
+  },
+  "status": {
+    "author_reported_problem_status": "open",
+    "certificate_found": false,
+    "search_running": false,
+    "key_source_text": "This is a handoff, not a solution. No certificate was found and no search is running.",
+    "missing_input": "Author requests a supporting divisor, or a reduced surface of curves, on one member of the invariant family that passes reduction item 2; described as a seed for the generic member of the 61-monomial family.",
+    "acceptance_implication": "This comment reports no solution, certificate, protected-verifier pass or new acceptance. Discussion prose cannot change the acceptance tally.",
+    "review_implication": "No new authored Hodge Lab contribution; retrieval and source-status comparison only."
+  },
+  "claim_classification": {
+    "paper_or_stated_main_note_dependencies": [
+      {
+        "source_section": "Setting",
+        "claim_summary": "The target sector and its Hodge numbers are stated; certificate/support equivalence and all-or-nothing divisor support are attributed to Proposition 2.1 and Theorem 1.1 of the main note.",
+        "qualification": "Author expressly uses main-note results as stated and did not re-prove them; main note is not linked or version-pinned here."
+      },
+      {
+        "source_section": "Reductions 1 and 2",
+        "claim_summary": "Local-family support and deformation criteria are offered as reductions.",
+        "qualification": "Paper claims, with hypotheses retained; not an exhibited supporting divisor or seed."
+      },
+      {
+        "source_section": "Reductions 3",
+        "claim_summary": "Fibre-product, elliptic-curve and half-twist descriptions are reported.",
+        "qualification": "Do not upgrade the entire structural paragraph to an independently checked result merely because its finite-monodromy parenthesis is marked exact."
+      },
+      {
+        "source_section": "Routes ruled out",
+        "claim_summary": "CM-curve/Fano constructions, selected special-member families and denominator enumeration are discussed as unsuccessful routes.",
+        "qualification": "Author paper-level route assessments, not an unrestricted nonexistence proof; no denominator degree bound is known."
+      }
+    ],
+    "author_labeled_exact_not_replayed": [
+      {
+        "source_section": "Reductions 3",
+        "claim_summary": "Finite monodromy is identified with Shephard-Todd group no. 32, order 155520.",
+        "source_label": "exact"
+      },
+      {
+        "source_section": "Routes ruled out / Monomial fibrations",
+        "claim_summary": "4525 pencils and 1415 surface fibrations have a fibre top form in the target character.",
+        "source_label": "exact lattice count",
+        "scope_limit": "Specified monomial-fibration enumeration and stated method obstruction; no unrestricted certificate exclusion."
+      },
+      {
+        "source_section": "What is missing",
+        "claim_summary": "Propagation is connected in the stated 61-monomial family.",
+        "source_label": "exact check",
+        "scope_limit": "Connectivity does not supply the missing seed."
+      }
+    ],
+    "author_labeled_numerical_not_replayed": [
+      {
+        "source_section": "Routes ruled out / Contact curves",
+        "claim_summary": "No two-parameter family is reported for the short-power-five contact-curve shape and four other curve shapes on the skew sextic.",
+        "source_label": "numerical",
+        "scope_limit": "Limited to the named/tested shapes; not an exact or all-curve-family exclusion. The adjoining exchange-symmetry iff assertion is also unverified and must not be promoted from its placement beside numerical evidence."
+      }
+    ],
+    "general_qualification": "The author says most of the post is paper work done once. No new claim in this review is independently mathematically verified. The longer ledger, statements, detailed statuses and count evidence are offered only on request."
+  },
+  "polar_divisor_scope": {
+    "source_heading": "Necessary conditions on a polar divisor {q=0} (a cone over a threefold T in P4)",
+    "author_claims": [
+      "No irreducible component of T is swept by lines; T is not a cone and every factor of the polar q has degree at least 4.",
+      "The stated intersection must have non-rational singularities, with the source specifying non-reducedness or at least a cuspidal edge in the corresponding T intersection.",
+      "The stated cubic-square/quadric-cube identity is excluded when the polar q has degree below 6.",
+      "Factors of the polar q independent of X2 support nothing."
+    ],
+    "qualification": "These are author-stated necessary conditions for the polar-divisor setting in that heading. They are not checked here and must not be generalized to arbitrary divisors or all certificate denominators. The locally reused polar symbol q does not announce a change to the fixed target q=1."
+  },
+  "source_dependencies": {
+    "main_note": {
+      "identified_by": "Proposition 2.1 and Theorem 1.1 of the main note",
+      "url_provided": false,
+      "commit_or_version_provided": false,
+      "contents_reviewed": false,
+      "author_reproved": false
+    },
+    "longer_ledger": {
+      "availability": "on request",
+      "linked_or_attached_in_new_post": false,
+      "retrieved": false,
+      "qualification": "No scripts, logs, count tables or numerical tolerances are supplied by this new comment."
+    },
+    "new_post_urls": [
+      "https://github.com/hodge-computer/sextics/blob/main/data/short-power-five/solution.md",
+      "https://github.com/hodge-computer/sextics/blob/main/data/triple-deck-k3/solution.md"
+    ],
+    "linked_solutions_binding": "triple-deck-k3 and short-power-five solution links use blob/main; no commit or content digest binds those referenced versions. They were not fetched.",
+    "prior_archives": "The Dec17 post links skew-replay.zip and one-reflection-skew-progress.zip. They remain prior-post evidence references, not a supplied new long ledger or proof of this post; neither was retrieved or executed."
+  },
+  "prior_context": {
+    "fully_read_preceding_fqlx_post": {
+      "id": "DC_kwDOVLOOJc4BOMPV",
+      "url": "https://github.com/hodge-computer/sextics/discussions/127#discussioncomment-20497365",
+      "author": {
+        "login": "fqlx",
+        "name": "Ben Burns"
+      },
+      "created_at": "2026-12-17T21:38:14Z",
+      "updated_at": "2026-12-18T01:55:34Z",
+      "body_sha256_utf8": "7f5d052e58ddc143ca4ff283cdb9e285e838d78e08eb34a064a493592c3df428"
+    },
+    "status_continuity": "The Dec17 post was explicitly incomplete: conditional seed-to-certificate implications, missing seed, no unconditional certificate or isolated solve-verifier pass. The Dec21 handoff retains the missing-input/open-status boundary and explicitly adds no-running-search status.",
+    "scope_distinction": "Dec17 conditional Lean replay covers its described nine-coefficient/frame setup and remains author-reported. Dec21 describes a 61-monomial invariant family and paper/main-note dependencies. No transfer of formal verification from the prior packet to the new handoff is inferred.",
+    "older_fqlx_context": "Status/source lines of five older fqlx records were inspected. Their bounded denominator/primitive/compact-formulation claims and explicit no-certificate limitations remain historical, not superseded by a solution.",
+    "notes_read": [
+      {
+        "path": "C:\\Users\\anaxe\\Documents\\Codex\\hl-source-20261023\\notes\\upstream-monitor-20261218-klein-offpaired-acceptance.md",
+        "sha256": "2cbf932c982d802be373bfd6d71ea87b56cf9b7daba3aa69fce0ef1436c7aea4"
+      },
+      {
+        "path": "C:\\Users\\anaxe\\Documents\\Codex\\hl-source-20261023\\notes\\one-reflection-skew-feedback-audit.md",
+        "sha256": "d6bd9e86473d052f63d21ddbdad4d23a60dc0e1bae7d9af43e28a4842bc015c0"
+      }
+    ],
+    "notebook_qualification": "Prior notebook already separates author-reported conditional proof claims, paper transfers and missing seeds; the feedback audit separates fixed-ansatz exclusions from arbitrary-denominator nonexistence. No notebook state was changed."
+  },
+  "attribution": {
+    "new_post_author": "fqlx (Ben Burns)",
+    "new_post_ai_disclosure": "Prepared with AI assistance (Claude).",
+    "review_status": "Not refereed.",
+    "earlier_post_ai_disclosure": "OpenAI Codex, Lean Beam, and parallel AI assistance; earlier credits are preserved in the saved post."
+  },
+  "read_limits": {
+    "new_post": "full body",
+    "discussion_parent": "top-level discussion body; there is no parent comment",
+    "dec17_fqlx_post": "full body",
+    "older_fqlx_posts": "selected status/source lines only",
+    "notebook_notes": "full files",
+    "external_main_note_and_solution_links": "not retrieved"
+  },
+  "recommended_monitor_summary": "New fqlx handoff for one-reflection-skew remains open: no certificate and no search running. The missing input is a suitable seed/supporting geometry in the stated invariant family. Preserve paper/main-note reductions, author-labeled exact group/count/connectivity checks, and numerical curve-shape exclusions as separate evidence levels. Polar constraints have the stated restricted scope. The main note is unidentified/unpinned, a longer ledger is only offered on request, and solution links target mutable main. No new acceptance or independent verification follows."
+}

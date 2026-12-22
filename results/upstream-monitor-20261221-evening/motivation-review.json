@@ -1,0 +1,170 @@
+{
+  "review_kind": "bounded status and exposition monitoring; no mathematical verification",
+  "upstream": "hodge-computer/sextics",
+  "base": "648f77b8d4ed336a0d8c05c2594e0d8c1fc8b534",
+  "head": "01cd2296eebc946420c022f054fc415988ab4e65",
+  "comparison_source": "work/discussion-monitor/latest-repository-heads.json",
+  "scope": {
+    "author_reported_launch_scope": "42 launch examples (84 motivation/solution documents) revised by PR351; PR352 revises 39 motivations and 11 solutions within those 42",
+    "later_changed_motivations": ["holdout-bundle", "klein-exchange-fixed", "off-paired"],
+    "review_method": "Read PR metadata, cached exact base-to-head patches for selected materially changed explanations, and pinned unchanged solution context for attribution. This is not an exhaustive mathematical review of all 84 launch documents.",
+    "outside_assignment": ["catalogue numbering and ordering audit", "acceptance inventory", "discussion monitoring", "policy audit", "exact-head CI assessment"],
+    "no_math_or_proof_execution": true,
+    "no_upstream_writes": true,
+    "no_notebook_edits": true
+  },
+  "pull_requests": [
+    {
+      "number": 351,
+      "url": "https://github.com/hodge-computer/sextics/pull/351",
+      "author": "benediamond",
+      "title": "Number the atlas from zero, put dense-rational last, and revise the 42 launch examples",
+      "merged_at": "2026-12-21T17:28:42Z",
+      "merge_commit_sha": "729a201ce538e4a5961b918c749294b754044721",
+      "head_sha": "29a3373847e67177e7ff65012a8600a82ef3667a",
+      "author_scope_statement": "All statements, Lean proofs, witnesses, credits, slices and discussion mappings are unchanged.",
+      "author_reported_checks": "Site build/package; validation of 80 records; rendering of 16,188 formulas; links in 160 HTML files; chronology of 50 cross-instance links; exact polynomial arithmetic and linear algebra; Chromium UI checks; final publication, Discord and maintenance suites passed. Author reports a scheduling test intermittently failed on an earlier run and reproduced on unmodified main.",
+      "evidence_class": "PR author report, not independent execution or CI verification by this reviewer",
+      "cached_metadata": "motivation/pr-351.json"
+    },
+    {
+      "number": 352,
+      "url": "https://github.com/hodge-computer/sextics/pull/352",
+      "author": "benediamond",
+      "title": "Separate the launch questions from their solutions and revisit three later motivations",
+      "merged_at": "2026-12-21T18:22:50Z",
+      "merge_commit_sha": "01cd2296eebc946420c022f054fc415988ab4e65",
+      "head_sha": "4dba68e6056c4df5fa93475befa28ec215210a50",
+      "author_scope_statement": "The lower bounds and alternative fields are mathematical explanations. The accepted witnesses and formal proofs are unchanged. The three later edits leave accepted solutions, attribution and existence flags intact.",
+      "author_reported_checks": "Cross-instance chronology: 40 launch motivation links and 14 solution links; exact polynomial arithmetic including divergence and coprimality for added fields; two residue characters and order-three projection; site build, 80 records, formula/link validation and maintenance/publication/Discord tests. Author reports the pre-existing scheduler test failed once on the launch-only commit and passed on rerun.",
+      "evidence_class": "PR author report, not independent execution or CI verification by this reviewer",
+      "cached_metadata": "motivation/pr-352.json"
+    }
+  ],
+  "material_exposition_changes": [
+    {
+      "id": "fermat-pair-rational-d4-strict",
+      "label": "00",
+      "classification": "New explanatory lower-bound claim and comparison, not a replacement accepted witness",
+      "claim_as_written": "The solution compares the degree-six subset Euler field with the retained quartic field and says four is optimal, supplying an argument excluding denominator degree at most three.",
+      "attribution": "Now explicitly links Diamond, Lemma 3.6 for the degree-six construction.",
+      "verification_limit": "We recorded the claim and source; did not verify the lower-bound argument. No new formal minimality result established by this review."
+    },
+    {
+      "id": "fermat-q2",
+      "label": "01",
+      "classification": "Attribution clarification and relocation of construction details",
+      "claim_as_written": "Presented directly as an application of Diamond, Lemma 3.6; choice of Euler subset is explained in solution.md rather than motivation.",
+      "scope": "This is clarification of a covered control, not a new accepted target or certificate."
+    },
+    {
+      "id": "three-block-rational-d4-strict",
+      "label": "06",
+      "classification": "Alternative-field explanation and motivation refinement",
+      "claim_as_written": "A first quartic certificate already follows by a Fermat-pair field ignoring the mixed sextic; the displayed retained field uses another pair of cubes and fixes X0.",
+      "verification_limit": "Author exposition only; no independent check here."
+    },
+    {
+      "id": "tie-offblock-ytype-d4-strict-rational",
+      "label": "14",
+      "related_id": "tie-singleton-3odd-strict",
+      "related_label": "13",
+      "classification": "Material comparison of existing and alternative constructions",
+      "claim_as_written": "The preceding field gives the new target with a sextic denominator after changing the passive multiplier. A quartic two-variable field suffices for both entries; the retained quartic certificate remains the field checked in Solution.lean.",
+      "verification_limit": "This is not a new acceptance or new independent verification. It does not assert quartic minimality for these two entries."
+    },
+    {
+      "id": "hesse-triangle",
+      "label": "23",
+      "classification": "Denominator comparison",
+      "claim_as_written": "The two-variable formula supplies a quartic solution. The retained sextic construction is explained as preserving the Hesse-triangle polynomial.",
+      "verification_limit": "Alternative quartic construction is author exposition; no minimality claim or new verification by us."
+    },
+    {
+      "id": "family-trace-zero",
+      "label": "32",
+      "classification": "Denominator comparison",
+      "claim_as_written": "A quadratic rotation denominator suffices. The retained sextic construction instead preserves the line and conic and differentiates the remaining sixth powers.",
+      "verification_limit": "No independent checking or denominator optimality established here."
+    },
+    {
+      "id": "family-shear",
+      "label": "33",
+      "classification": "New explanatory minimum-degree claim and simpler alternative field",
+      "claim_as_written": "A field with one nonzero component uses a linear denominator; the text says degree one is minimal. The weighted construction with sextic denominator remains the witness checked by Lean.",
+      "verification_limit": "We did not verify the alternative field or the lower bound; the accepted formal artifact was not replaced."
+    },
+    {
+      "id": "family-passive-contact",
+      "label": "35",
+      "classification": "Denominator comparison and scope of passive parameters",
+      "claim_as_written": "A quartic two-variable formula works because its derivatives leave the mixed quadratic parameter fixed. The retained sextic Hesse-triangle construction arranges that F-D is independent of those two variables; its displayed field has no denominator factor cancellation.",
+      "verification_limit": "The no-cancellation statement concerns the displayed sextic field, not global denominator minimality. No independent mathematical verification here."
+    },
+    {
+      "id": "cone-ladder-linear",
+      "label": "36",
+      "classification": "Denominator comparison",
+      "claim_as_written": "The Euler construction uses the entire binary sextic; the contact presentation uses one linear factor as denominator.",
+      "verification_limit": "This is explanation of the retained zero-quotient certificate, not a newly accepted result."
+    },
+    {
+      "id": "block-q2",
+      "classification": "Substantive explanation of fixed-denominator compatibility",
+      "claim_as_written": "Replaces a discriminant-formula explanation with a character-restricted coefficient system: author reports 126 rows, 138+2 columns, rank 113 and a projected kernel condition 610a+87b=0.",
+      "scope": "The motivation explicitly limits the forced ratio to this chosen denominator; other denominators may allow other coefficients. This retains the earlier scope warning.",
+      "verification_limit": "Dimensions, rank and coefficient relation are source claims, not results computed by this reviewer."
+    },
+    {
+      "ids": ["klein-hesse", "klein-rational"],
+      "classification": "Clarification of comparison scope and rewritten constructions",
+      "claim_as_written": "PR351 emphasizes that the Klein examples change the equation as well as the target, and that symmetry separates the two monomials on the undeformed equation. Solutions re-explain the quadratic cubic field and conjugate Euler fields respectively.",
+      "verification_limit": "Not a direct same-equation target comparison or new witness verification."
+    },
+    {
+      "id": "two-ternary-dense-two-odd-hessian-d48",
+      "classification": "Substantial rewrite of the existing witness explanation",
+      "claim_as_written": "The solution replaces the longer chart/transport exposition with two cubic identities and a direct field/divergence calculation, retaining degree 55 denominator, degree 56 numerator components, nonzero quotient treatment and links to the same Lean witness modules.",
+      "scope": "No denominator-degree reduction or new accepted certificate. The non-strict character remains explicit.",
+      "verification_limit": "No polynomial identities, coprimality or Lean proofs rerun."
+    }
+  ],
+  "later_motivation_findings": [
+    {
+      "id": "holdout-bundle",
+      "classification": "Material reframing/restoration of motivation and character clarification",
+      "before": "Focused on combining two supporting mechanisms and the complementary summand after the central holdout construction.",
+      "after": "Restores the question whether adding a summand may make construction easier, and states that averaging a certificate for the sum over an order-three symmetry recovers the central holdout. Distinguishes numerator weight from the determinant/volume factor in the residue.",
+      "author_historical_reference": "https://github.com/hodge-computer/sextics/blob/d96911d725077e66a8f10848908be01a643b1714/data/holdout-bundle/why.md",
+      "scope": "Not a retraction of existing complementary support or a new accepted certificate. Character and projection computations are author-reported checks, not ours."
+    },
+    {
+      "id": "klein-exchange-fixed",
+      "classification": "Editorial separation of open question from subsequent construction",
+      "change": "why.md now ends with the two extra branch planes; the concluding ratio-of-sums octic/existence explanation is removed there.",
+      "retained_context": "Unchanged solution.md begins with the ratio-of-sums construction and has an explicit Credits section naming benediamond's discussion 342 comment and section 3B.13, fqlx's klein-conjugate-invariant and cycle-q2 work, and benediamond's four-plus-two-residual work.",
+      "credit_url": "https://github.com/hodge-computer/sextics/discussions/342#discussioncomment-20582678",
+      "pinned_solution_url": "https://github.com/hodge-computer/sextics/blob/01cd2296eebc946420c022f054fc415988ab4e65/data/klein-exchange-fixed/solution.md",
+      "scope": "No removal of the accepted solution or its attribution."
+    },
+    {
+      "id": "off-paired",
+      "classification": "Editorial separation plus removal of stale status language",
+      "change": "why.md now stops at the failure of the paired-exchange route; it removes two later Weierstrass paragraphs, including visible fqlx credit in that location and the old sentence saying an explicit tuple and formal Lean proof remain open.",
+      "retained_context": "Unchanged solution.md already states an existential formal certificate for this fixed input at pole order one, without a displayed witness or degree bound. Its Credits retain fqlx, benediamond, kejace and antecedent shared constructions.",
+      "pinned_solution_url": "https://github.com/hodge-computer/sextics/blob/01cd2296eebc946420c022f054fc415988ab4e65/data/off-paired/solution.md",
+      "scope": "Deleting stale open-formal-proof wording is not a new acceptance. The deleted geometric discussion's all-pole/full-sector scope must not be conflated with the unchanged solution's fixed-source pole-one theorem. This review does not evaluate either mathematical claim."
+    }
+  ],
+  "monitoring_conclusion": "The update is more than formatting: it adds explanatory comparisons, lower bounds and alternative fields and restores a motivation. None of these is an independently verified new mathematical result of this monitor. The later construction deletions are question/solution separation, with attribution retained in unchanged solution context. Root owns acceptance, protected-artifact and CI status checks.",
+  "checks_performed_by_this_reviewer": [
+    "Read notebook AGENTS.md instructions",
+    "Read cached pinned comparison metadata and selected explanation patches",
+    "Fetch PR351 and PR352 metadata using read-only gh api with 45-second request limits and UTF-8 decoding",
+    "Fetch unchanged klein-exchange-fixed and off-paired solution.md at exact head for credit/status context",
+    "Fetch catalogue.json at exact head for label context; root supplied the authoritative selected label mapping"
+  ],
+  "checks_not_performed": ["mathematical correctness checking", "exact arithmetic", "proof search", "Lean builds", "site builds", "verification scripts", "CI log inspection", "independent audit of every launch-document sentence"],
+  "ci_status": "Not fetched by this reviewer; no inference from author-reported local test success.",
+  "operational_notes": "The default exec failed with known Windows error 1920; authorized read-only metadata operations used specifically scoped escalation. A tool runtime interruption occurred before a planned fetch; directory inspection showed that it had not completed, then the fetch was performed once. One local text-filter attempt failed with IndexError on a top-level filename and was corrected. No mathematical work ran."
+}
