@@ -72,3 +72,8 @@ Other edits migrate or remove evidence links and narrow some current packet
 scopes. They do not constitute a new exclusion, a refutation of preserved
 checks, or a new contribution by us. Original author metadata does not
 identify who edited a comment. No upstream edit or proof replay occurred.
+
+
+## Monitoring addendum — 27 December 2026
+
+[Diamond and Burns’ post](https://github.com/hodge-computer/sextics/discussions/127#discussioncomment-20635659) and [Diamond’s reply](https://github.com/hodge-computer/sextics/discussions/127#discussioncomment-20643477) describe a moving-point criterion and a holomorphic refinement. Their degree bounds depend on the pole support. The decomposition in (19) for the fixed form (6) remains open. See the [conditions and scope](upstream-monitor-20261227-skew-and-support.md#moving-points-on-the-skew-sextic). No certificate, new exclusion or independent proof check is recorded.

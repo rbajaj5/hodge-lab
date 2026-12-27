@@ -1,0 +1,1098 @@
+{
+  "observed_utc": "2026-12-27T22:35:26.181347+00:00",
+  "notebook_parent": "6ed241d69b7ea0c9d2952d21ca24107a2907f93d",
+  "upstream": {
+    "base": "b8fd25ccfc88b23496da06bbf4873e782c598306",
+    "head": "b7669b5aa12926cca49215c937928b95bdc9c89f",
+    "url": "https://github.com/hodge-computer/sextics/commit/b7669b5aa12926cca49215c937928b95bdc9c89f",
+    "commits": 103,
+    "merged_PRs": 20,
+    "comparison": "The API file list stopped at 300. Two complete recursive trees matched local Git trees at the same commits. Counts compare blob paths without rename detection.",
+    "changes": {
+      "added": 208,
+      "removed": 1287,
+      "modified": 181
+    },
+    "record_comparison": {
+      "instance.rec": {
+        "before": 80,
+        "after": 80,
+        "changes": 0
+      },
+      "acceptance.json": {
+        "before": 66,
+        "after": 66,
+        "changes": 0
+      },
+      "proof.json": {
+        "before": 66,
+        "after": 66,
+        "changes": 0
+      },
+      "witness.json": {
+        "before": 41,
+        "after": 41,
+        "changes": 0
+      },
+      "provenance.json": {
+        "before": 80,
+        "after": 80,
+        "changes": 29
+      },
+      "why.md": {
+        "before": 80,
+        "after": 80,
+        "changes": 42
+      },
+      "solution.md": {
+        "before": 66,
+        "after": 66,
+        "changes": 38
+      }
+    },
+    "pins": {
+      "data/catalogue.json": {
+        "before": "c4c3da91e7ddae8f2cbda8ed5636513fec5d250b",
+        "after": "c4c3da91e7ddae8f2cbda8ed5636513fec5d250b"
+      },
+      "discussions/index.json": {
+        "before": "77079141826ee580a89caba5dd30266f75020821",
+        "after": "77079141826ee580a89caba5dd30266f75020821"
+      },
+      "CONTRIBUTING.md": {
+        "before": "9964c000a2f48bc3431ca51bc3dc4335dade6db7",
+        "after": "6c2c9aef1cb4d155a35ed91dabc9f25d33375cfa"
+      },
+      "formal/README.md": {
+        "before": "2672e70017675582e2619646cee8a024b681a5f5",
+        "after": "d0710b37da92827c2e40b730eb0af8831e837e4b"
+      },
+      ".github/solve-policy.json": {
+        "before": "717e405b641fddca56db8f4f3e932d139019565d",
+        "after": "b20b96fe2bfa27b109b75c2698ae6b9953c06bc5"
+      },
+      ".github/workflows/solve-proposal.yml": {
+        "before": "bbaade7016fb73e46b33458fb95b21ad65eadb75",
+        "after": "bbaade7016fb73e46b33458fb95b21ad65eadb75"
+      },
+      ".github/workflows/repository-build.yml": {
+        "before": "bb8b9cdca9c49f28b812f7eb25e8d8b47d2afeae",
+        "after": "bb8b9cdca9c49f28b812f7eb25e8d8b47d2afeae"
+      },
+      "scripts/proposals/sandbox.py": {
+        "before": "d9bb29e5e23bd285703039338e16eda6f9d12f1e",
+        "after": "d9bb29e5e23bd285703039338e16eda6f9d12f1e"
+      },
+      "scripts/check-library.py": {
+        "before": "1a953ae5c7dde2801be1c28a9e93e64e46c0270a",
+        "after": "1a953ae5c7dde2801be1c28a9e93e64e46c0270a"
+      },
+      "formal/LEAN_GUIDELINES.md": {
+        "before": "8fc4ae6fa4d9f7081144aca4d074dca4cfda6177",
+        "after": "96c7fbbfdb688be6dc64f0f96f8b34b3f5b6737a"
+      },
+      "formal/TECHNIQUES.md": {
+        "before": "98039f5aaf2216eda0fc01cfa8b00330c3be4f8f",
+        "after": "47a2aa1b82d483550014a3498506f514127c7dc4"
+      },
+      ".github/workflows/large-recheck.yml": {
+        "before": "3bc7751a80302d3c8279edae0c4957b369f49645",
+        "after": "3bc7751a80302d3c8279edae0c4957b369f49645"
+      },
+      ".github/scripts/ec2-runner.py": {
+        "before": "a34e348b4a242930a57c58677b8d94ec1591f8e2",
+        "after": "a34e348b4a242930a57c58677b8d94ec1591f8e2"
+      },
+      "infra/aws/README.md": {
+        "before": "ddf279281a06d5e865e4d9d7dcc12d9a1712c4f1",
+        "after": "7af7a8c590fa2296dc0d18e4eb18380d19197a54"
+      },
+      "MAINTAINING.md": {
+        "before": "6488e75976ce81a92ff9362e6aed36da4964797b",
+        "after": "ad93493d0d28f1e76ca93feaadb8f7678c8909e5"
+      },
+      "scripts/discord-alerts.py": {
+        "before": "9d99400b62b663664bb596729cb83b3802c1bf00",
+        "after": "9d99400b62b663664bb596729cb83b3802c1bf00"
+      },
+      "formal/lean/HodgeComputer/Verify.lean": {
+        "before": "3e512fe7ad9a20a6e05824e8609260226c0266cc",
+        "after": "3e512fe7ad9a20a6e05824e8609260226c0266cc"
+      },
+      "formal/lean/HodgeComputer/Sextic.lean": {
+        "before": "24ffd8cb4271d30b18dea1f9326d7b7ee6393957",
+        "after": "24ffd8cb4271d30b18dea1f9326d7b7ee6393957"
+      },
+      "formal/lean/HodgeComputer/CertificateOperations.lean": {
+        "before": "49aaa29e5acdf159c42745541a4da1aa27d165b4",
+        "after": "49aaa29e5acdf159c42745541a4da1aa27d165b4"
+      },
+      "formal/lean/HodgeComputer/CoordinateChanges.lean": {
+        "before": "b75c6f652962d14af8570169c22edd4a2cd9485a",
+        "after": "b75c6f652962d14af8570169c22edd4a2cd9485a"
+      }
+    }
+  },
+  "catalogue": {
+    "targets": 80,
+    "published": 66,
+    "without_acceptance": 14,
+    "acceptance_changes": 0
+  },
+  "maintained_targets": {
+    "cycle-q2": {
+      "accepted_login": "fqlx",
+      "original_PR": "https://github.com/hodge-computer/sextics/pull/245",
+      "record": "https://github.com/hodge-computer/sextics/blob/b7669b5aa12926cca49215c937928b95bdc9c89f/data/cycle-q2/acceptance.json",
+      "unchanged_acceptance_blob": "7e49f7e334a4398af4b90a4de7efeab3ce34b2aa",
+      "solution": "https://github.com/hodge-computer/sextics/blob/b7669b5aa12926cca49215c937928b95bdc9c89f/data/cycle-q2/solution.md",
+      "witness_export": false
+    },
+    "cyclic-triple-fano": {
+      "accepted_login": "benediamond",
+      "original_PR": "https://github.com/hodge-computer/sextics/pull/153",
+      "record": "https://github.com/hodge-computer/sextics/blob/b7669b5aa12926cca49215c937928b95bdc9c89f/data/cyclic-triple-fano/acceptance.json",
+      "unchanged_acceptance_blob": "8dc1c24e69b46ae362c3ac32ab7d386fe014c970",
+      "solution": "https://github.com/hodge-computer/sextics/blob/b7669b5aa12926cca49215c937928b95bdc9c89f/data/cyclic-triple-fano/solution.md",
+      "witness_export": false,
+      "display": {
+        "evaluator_degree": 492,
+        "stated_clearing_degree": 492,
+        "guide": "https://github.com/hodge-computer/sextics/blob/b7669b5aa12926cca49215c937928b95bdc9c89f/slices/notes/cyclic-triple-fano.md",
+        "program_blob": "583b525e7a0eb6e8a6bbd08aeaab07c6bb2f2f49"
+      }
+    },
+    "holdout": {
+      "accepted_login": "fqlx",
+      "original_PR": "https://github.com/hodge-computer/sextics/pull/128",
+      "record": "https://github.com/hodge-computer/sextics/blob/b7669b5aa12926cca49215c937928b95bdc9c89f/data/holdout/acceptance.json",
+      "unchanged_acceptance_blob": "2c316dd473c9dd9fe0ace2bd8828789083cb0a4a",
+      "solution": "https://github.com/hodge-computer/sextics/blob/b7669b5aa12926cca49215c937928b95bdc9c89f/data/holdout/solution.md",
+      "witness_export": false
+    },
+    "holdout-bundle": {
+      "accepted_login": "fqlx",
+      "original_PR": "https://github.com/hodge-computer/sextics/pull/161",
+      "record": "https://github.com/hodge-computer/sextics/blob/b7669b5aa12926cca49215c937928b95bdc9c89f/data/holdout-bundle/acceptance.json",
+      "unchanged_acceptance_blob": "6af6719075105388c1193a35d373bd0d08c7fa01",
+      "solution": "https://github.com/hodge-computer/sextics/blob/b7669b5aa12926cca49215c937928b95bdc9c89f/data/holdout-bundle/solution.md",
+      "witness_export": false
+    },
+    "holdout-ternary-deformation": {
+      "accepted_login": "hodgepodgeconjecture",
+      "original_PR": "https://github.com/hodge-computer/sextics/pull/151",
+      "record": "https://github.com/hodge-computer/sextics/blob/b7669b5aa12926cca49215c937928b95bdc9c89f/data/holdout-ternary-deformation/acceptance.json",
+      "unchanged_acceptance_blob": "eb79db91637a3e0bfcc97a6df1bbb82866bd8c5f",
+      "solution": "https://github.com/hodge-computer/sextics/blob/b7669b5aa12926cca49215c937928b95bdc9c89f/data/holdout-ternary-deformation/solution.md",
+      "witness_export": false
+    },
+    "off-paired": {
+      "accepted_login": "fqlx",
+      "original_PR": "https://github.com/hodge-computer/sextics/pull/325",
+      "record": "https://github.com/hodge-computer/sextics/blob/b7669b5aa12926cca49215c937928b95bdc9c89f/data/off-paired/acceptance.json",
+      "unchanged_acceptance_blob": "aa842c292c10870c9ed7fcab24bbec06c047ae3c",
+      "solution": "https://github.com/hodge-computer/sextics/blob/b7669b5aa12926cca49215c937928b95bdc9c89f/data/off-paired/solution.md",
+      "witness_export": false
+    },
+    "quadric-contact-residual": {
+      "accepted_login": "kejace",
+      "original_PR": "https://github.com/hodge-computer/sextics/pull/304",
+      "record": "https://github.com/hodge-computer/sextics/blob/b7669b5aa12926cca49215c937928b95bdc9c89f/data/quadric-contact-residual/acceptance.json",
+      "unchanged_acceptance_blob": "f213ebfb37c4f58605f2b2ff22ab42c39b72e843",
+      "solution": "https://github.com/hodge-computer/sextics/blob/b7669b5aa12926cca49215c937928b95bdc9c89f/data/quadric-contact-residual/solution.md",
+      "witness_export": false
+    },
+    "short-power-five": {
+      "accepted_login": "kejace",
+      "original_PR": "https://github.com/hodge-computer/sextics/pull/347",
+      "record": "https://github.com/hodge-computer/sextics/blob/b7669b5aa12926cca49215c937928b95bdc9c89f/data/short-power-five/acceptance.json",
+      "unchanged_acceptance_blob": "10bb68a1ccca4dcc2e88cbad30ed87b55a3909d6",
+      "solution": "https://github.com/hodge-computer/sextics/blob/b7669b5aa12926cca49215c937928b95bdc9c89f/data/short-power-five/solution.md",
+      "witness_export": false
+    },
+    "symmetric-sextic-residual": {
+      "accepted_login": "benediamond",
+      "original_PR": "https://github.com/hodge-computer/sextics/pull/275",
+      "record": "https://github.com/hodge-computer/sextics/blob/b7669b5aa12926cca49215c937928b95bdc9c89f/data/symmetric-sextic-residual/acceptance.json",
+      "unchanged_acceptance_blob": "1e02a00d6e6145b07b9a09c4370d81c6b3103279",
+      "solution": "https://github.com/hodge-computer/sextics/blob/b7669b5aa12926cca49215c937928b95bdc9c89f/data/symmetric-sextic-residual/solution.md",
+      "witness_export": false,
+      "display": {
+        "evaluator_degree": 390,
+        "stated_clearing_degree": 342,
+        "guide": "https://github.com/hodge-computer/sextics/blob/b7669b5aa12926cca49215c937928b95bdc9c89f/slices/notes/symmetric-sextic-residual.md",
+        "program_blob": "f3738d82d180006f8ffdfb9c6be33e6a7a8ee7da"
+      }
+    },
+    "triple-deck-k3": {
+      "accepted_login": "kejace",
+      "original_PR": "https://github.com/hodge-computer/sextics/pull/346",
+      "record": "https://github.com/hodge-computer/sextics/blob/b7669b5aa12926cca49215c937928b95bdc9c89f/data/triple-deck-k3/acceptance.json",
+      "unchanged_acceptance_blob": "cb2af9c1a61dd8da664d1ebda265680feeb1281d",
+      "solution": "https://github.com/hodge-computer/sextics/blob/b7669b5aa12926cca49215c937928b95bdc9c89f/data/triple-deck-k3/solution.md",
+      "witness_export": false,
+      "display": {
+        "evaluator_degree": 5814,
+        "stated_clearing_degree": 5814,
+        "guide": "https://github.com/hodge-computer/sextics/blob/b7669b5aa12926cca49215c937928b95bdc9c89f/slices/notes/triple-deck-k3.md",
+        "program_blob": "d2bf412fdb0f9eec04d5c06b48a19ea9fb7b9e31"
+      }
+    }
+  },
+  "scope": "Read-only comparison of repository records, source text, discussion bodies and CI metadata. Submitted heads identify workflow runs. No proof, kernel, author script or display rerun, artifact audit or attachment review. Display degrees refer to specified clearings. No new protected verification or publication inferred from workflow success.",
+  "pull_requests": {
+    "357": {
+      "url": "https://github.com/hodge-computer/sextics/pull/357",
+      "title": "Prove `symmetric-sextic-residual` directly from three singular conics",
+      "author": "benediamond",
+      "merge": "06cf8ec056acc84e4e5436f0329af450e2c2e173",
+      "submitted_head": "9a26b5b495a0e28ad937109ddfde05c4dc14e9d1",
+      "observed_runs_at_submitted_head": [
+        {
+          "workflow": "Publish accepted solve",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/51168085766",
+          "conclusion": "success"
+        },
+        {
+          "workflow": "Repository build",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/51165118796",
+          "conclusion": "success",
+          "successful_recheck_steps": [
+            "Lean / symmetric-sextic-residual"
+          ],
+          "skipped_jobs": []
+        },
+        {
+          "workflow": "Large solve recheck",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/51165110373",
+          "conclusion": "success",
+          "skipped_job": "Recheck affected large solves"
+        },
+        {
+          "workflow": "Solve proposal",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/51165110261",
+          "conclusion": "success",
+          "skipped_job": "Protected proposal verification"
+        }
+      ]
+    },
+    "358": {
+      "url": "https://github.com/hodge-computer/sextics/pull/358",
+      "title": "Rename social-preview.png to social-card.png",
+      "author": "benediamond",
+      "merge": "b667091e5dcdb86b95f8054b081570a46b572786",
+      "submitted_head": "3bbcd2a5291f2b0bc695d2d46025f6073aa0a0e3"
+    },
+    "359": {
+      "url": "https://github.com/hodge-computer/sextics/pull/359",
+      "title": "Show the degree-342 divisor, reorient One reflection and explain disabled divisor toggles",
+      "author": "benediamond",
+      "merge": "e971a35ec1ad4f8a34196813d75afc879daa7aea",
+      "submitted_head": "95c69dbc29bb6e994b685abbe92f8fac645f4740"
+    },
+    "360": {
+      "url": "https://github.com/hodge-computer/sextics/pull/360",
+      "title": "Restore selected divisor styling on hover and roll One reflection 3° counterclockwise",
+      "author": "benediamond",
+      "merge": "617bf6f6a1a5a955655ba6f864cc6c5e61ce6865",
+      "submitted_head": "6cab941f96a802abafd791386aef4d970e8a1ebe"
+    },
+    "361": {
+      "url": "https://github.com/hodge-computer/sextics/pull/361",
+      "title": "Trace line directions on complete intersections and reduce the sextic test to rank 12",
+      "author": "benediamond",
+      "merge": "9c3d6a5b8a12c2e4ca12acc793b6a5e7a907d72c",
+      "submitted_head": "8831d205b06214da3d1e6fee0ff985f1be119fb0"
+    },
+    "363": {
+      "url": "https://github.com/hodge-computer/sextics/pull/363",
+      "title": "Compute the moving-point criterion on constant elliptic curves",
+      "author": "benediamond",
+      "merge": "777cc575da84472351663731acae25cc7c3cae9a",
+      "submitted_head": "2795ce68075b6c5cc74a3a7a1e2d5f482ca4cada"
+    },
+    "364": {
+      "url": "https://github.com/hodge-computer/sextics/pull/364",
+      "title": "A genus-four projection for even sextics and a fixed support bound for the eight-power section",
+      "author": "benediamond",
+      "merge": "be90ca7d485b429e1c4b55550165f66dae694de2",
+      "submitted_head": "c21295cada332197a0f95b7b04d799d674a51646"
+    },
+    "365": {
+      "url": "https://github.com/hodge-computer/sextics/pull/365",
+      "title": "Prove whole-sector divisor support criteria for fixed and generic sextics",
+      "author": "benediamond",
+      "merge": "e479ef1d55c2bf8037e0721f5acae492429dfb6b",
+      "submitted_head": "fe0a4bf0ad78a646e631824e8531b123a5fa1b86"
+    },
+    "366": {
+      "url": "https://github.com/hodge-computer/sextics/pull/366",
+      "title": "Simplify the cyclic Fano and quadric-contact proofs and unify atlas divisor tracing",
+      "author": "benediamond",
+      "merge": "060bff21fc6e6dfd7bfaa12364522cac2d5724d5",
+      "submitted_head": "58bd790a10ec0cee8203c7f75f15c131645ad555",
+      "observed_runs_at_submitted_head": [
+        {
+          "workflow": "Publish accepted solve",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/51696967263",
+          "conclusion": "success"
+        },
+        {
+          "workflow": "Repository build",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/51692731050",
+          "conclusion": "success",
+          "successful_recheck_steps": [
+            "Lean / short-power-five",
+            "Lean / shared library",
+            "Lean / cyclic-triple-fano",
+            "Lean / quadric-contact-residual"
+          ],
+          "skipped_jobs": []
+        },
+        {
+          "workflow": "Solve proposal",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/51692728546",
+          "conclusion": "success",
+          "skipped_job": "Protected proposal verification"
+        },
+        {
+          "workflow": "Large solve recheck",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/51692728522",
+          "conclusion": "success",
+          "skipped_job": "Recheck affected large solves"
+        }
+      ]
+    },
+    "367": {
+      "url": "https://github.com/hodge-computer/sextics/pull/367",
+      "title": "Explain each divisor in the viewer and refresh the 3D controls",
+      "author": "benediamond",
+      "merge": "5e5cf19137328eee3a6f66392088d5532f12fbf8",
+      "submitted_head": "e9ab1cc197d45bef3c88c86f0b0ebf3a21a82068"
+    },
+    "368": {
+      "url": "https://github.com/hodge-computer/sextics/pull/368",
+      "title": "Integrate on variable levels and simplify the cyclic triple-pole proof",
+      "author": "benediamond",
+      "merge": "003e89b12fead27c75655834d30cc89f9a4dc178",
+      "submitted_head": "231ed3eed96cb40a37d923bfdfb3955124912129",
+      "observed_runs_at_submitted_head": [
+        {
+          "workflow": "Publish accepted solve",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/51708761920",
+          "conclusion": "success"
+        },
+        {
+          "workflow": "Repository build",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/51706176519",
+          "conclusion": "success",
+          "successful_recheck_steps": [
+            "Lean / cycle-q2"
+          ],
+          "skipped_jobs": []
+        },
+        {
+          "workflow": "Solve proposal",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/51706176132",
+          "conclusion": "success",
+          "skipped_job": "Protected proposal verification"
+        },
+        {
+          "workflow": "Large solve recheck",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/51706176122",
+          "conclusion": "success",
+          "skipped_job": "Recheck affected large solves"
+        }
+      ]
+    },
+    "369": {
+      "url": "https://github.com/hodge-computer/sextics/pull/369",
+      "title": "Weighted integration, contact lines and the generalized Hodge conjecture for very general even sextics",
+      "author": "benediamond",
+      "merge": "fff130383a2fa93325dc766257d03da5d3fbc7c4",
+      "submitted_head": "9934d8e7d51e81fd5b473413157f283991b5409d"
+    },
+    "370": {
+      "url": "https://github.com/hodge-computer/sextics/pull/370",
+      "title": "Consolidate generic divisor support and adopt Lewis’s coniveau notation",
+      "author": "benediamond",
+      "merge": "f61a04b6448894c03d1cae85705c1d861fbf22c9",
+      "submitted_head": "b00868d81482c7acc8ac190306fb347633529634"
+    },
+    "371": {
+      "url": "https://github.com/hodge-computer/sextics/pull/371",
+      "title": "Contact lines at the marked endpoint and the support of the full-contact locus",
+      "author": "benediamond",
+      "merge": "a01a73e0afb2260da5625bd3aeb16e46091239eb",
+      "submitted_head": "681f0b9cbe97701151b78f32ebd0c2cbd29daeeb"
+    },
+    "372": {
+      "url": "https://github.com/hodge-computer/sextics/pull/372",
+      "title": "Keep panel widths stable and clean up documentation links and notation",
+      "author": "benediamond",
+      "merge": "38e2517f0f0c5fd78ab5cda3fa809d00ffab7bfd",
+      "submitted_head": "30bce9ab37d946d932d471adb1162641b603f70c"
+    },
+    "373": {
+      "url": "https://github.com/hodge-computer/sextics/pull/373",
+      "title": "Reorganize the book around foundations, methods and applications",
+      "author": "benediamond",
+      "merge": "9a6027064bd2eca1fc31cde3065fb30f7710ed70",
+      "submitted_head": "50caba1cd50060ccd64e4773a3c1f563073328ba"
+    },
+    "374": {
+      "url": "https://github.com/hodge-computer/sextics/pull/374",
+      "title": "Streamline the binary-block theorem and Klein formulas",
+      "author": "benediamond",
+      "merge": "e859e5bd7c3e3f01f9db58a4c0422887a49488d2",
+      "submitted_head": "8d21ef9b63f3732a2dbe5eae88ec1412ccbac0fb"
+    },
+    "375": {
+      "url": "https://github.com/hodge-computer/sextics/pull/375",
+      "title": "Formalize weighted integration and simplify four sextic certificates",
+      "author": "benediamond",
+      "merge": "b681a352b756a4c9c997177386c20283eee55d13",
+      "submitted_head": "a10e5273cd001875a02f5a246a022de841fbccfd",
+      "observed_runs_at_submitted_head": [
+        {
+          "workflow": "Publish accepted solve",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/51955400548",
+          "conclusion": "success"
+        },
+        {
+          "workflow": "Solve proposal",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/51886512461",
+          "conclusion": "success",
+          "skipped_job": "Protected proposal verification"
+        },
+        {
+          "workflow": "Large solve recheck",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/51886512427",
+          "conclusion": "success",
+          "skipped_job": "Recheck affected large solves"
+        },
+        {
+          "workflow": "Repository build",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/51886512085",
+          "conclusion": "success",
+          "successful_recheck_steps": [
+            "Lean / shared library",
+            "Lean / off-paired",
+            "Lean / holdout-ternary-deformation",
+            "Lean / holdout",
+            "Lean / holdout-bundle",
+            "Lean / cycle-q2"
+          ],
+          "skipped_jobs": []
+        },
+        {
+          "workflow": "Repository build",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/51886390499",
+          "conclusion": "success",
+          "successful_recheck_steps": [],
+          "skipped_jobs": [
+            "Build shared Lean library",
+            "Lean / ${{ (matrix.instance || 'shared library') }}"
+          ]
+        },
+        {
+          "workflow": "Large solve recheck",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/51886389201",
+          "conclusion": "skipped"
+        },
+        {
+          "workflow": "Solve proposal",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/51886389218",
+          "conclusion": "skipped"
+        }
+      ]
+    },
+    "376": {
+      "url": "https://github.com/hodge-computer/sextics/pull/376",
+      "title": "Align pane dialogs and prevent atlas headings from jumping",
+      "author": "benediamond",
+      "merge": "b826328aace73d9c9ca07ad43daee56d9f6a9155",
+      "submitted_head": "b5e832d3a1483e37a8169d5c02fc73fb017b2290"
+    },
+    "377": {
+      "url": "https://github.com/hodge-computer/sextics/pull/377",
+      "title": "Make the three-deck K3 divisor explicit with a cubic of slopes",
+      "author": "benediamond",
+      "merge": "b7669b5aa12926cca49215c937928b95bdc9c89f",
+      "submitted_head": "e379bbe9799904eedc90cdea4ca570b74d5341f9",
+      "observed_runs_at_submitted_head": [
+        {
+          "workflow": "Publish accepted solve",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/52160537957",
+          "conclusion": "success"
+        },
+        {
+          "workflow": "Repository build",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/52159495064",
+          "conclusion": "success",
+          "successful_recheck_steps": [
+            "Lean / triple-deck-k3"
+          ],
+          "skipped_jobs": []
+        },
+        {
+          "workflow": "Large solve recheck",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/52159492362",
+          "conclusion": "success",
+          "skipped_job": "Recheck affected large solves"
+        },
+        {
+          "workflow": "Solve proposal",
+          "url": "https://github.com/hodge-computer/sextics/actions/runs/52159492419",
+          "conclusion": "success",
+          "skipped_job": "Protected proposal verification"
+        }
+      ],
+      "earlier_run_cited_in_PR": {
+        "url": "https://github.com/hodge-computer/sextics/actions/runs/52150857994",
+        "head": "b0e5bb7b45ed8b55f38eb7270816fc3c33210153",
+        "conclusion": "success"
+      }
+    }
+  },
+  "discussions": {
+    "previous_utc": "2026-12-22T16:31:21.741739+00:00",
+    "current_utc": "2026-12-27T22:35:26.162868+00:00",
+    "reader": "work/read_hodge_discussions.py",
+    "coverage": [
+      {
+        "discussion": 44,
+        "comments": 17,
+        "replies": 7,
+        "all_pages_fetched": true
+      },
+      {
+        "discussion": 55,
+        "comments": 2,
+        "replies": 5,
+        "all_pages_fetched": true
+      },
+      {
+        "discussion": 56,
+        "comments": 4,
+        "replies": 0,
+        "all_pages_fetched": true
+      },
+      {
+        "discussion": 111,
+        "comments": 2,
+        "replies": 0,
+        "all_pages_fetched": true
+      },
+      {
+        "discussion": 112,
+        "comments": 2,
+        "replies": 0,
+        "all_pages_fetched": true
+      },
+      {
+        "discussion": 113,
+        "comments": 1,
+        "replies": 0,
+        "all_pages_fetched": true
+      },
+      {
+        "discussion": 114,
+        "comments": 1,
+        "replies": 2,
+        "all_pages_fetched": true
+      },
+      {
+        "discussion": 115,
+        "comments": 5,
+        "replies": 3,
+        "all_pages_fetched": true
+      },
+      {
+        "discussion": 116,
+        "comments": 6,
+        "replies": 0,
+        "all_pages_fetched": true
+      },
+      {
+        "discussion": 117,
+        "comments": 6,
+        "replies": 2,
+        "all_pages_fetched": true
+      },
+      {
+        "discussion": 118,
+        "comments": 5,
+        "replies": 3,
+        "all_pages_fetched": true
+      },
+      {
+        "discussion": 119,
+        "comments": 1,
+        "replies": 0,
+        "all_pages_fetched": true
+      },
+      {
+        "discussion": 120,
+        "comments": 8,
+        "replies": 5,
+        "all_pages_fetched": true
+      },
+      {
+        "discussion": 127,
+        "comments": 15,
+        "replies": 5,
+        "all_pages_fetched": true
+      }
+    ],
+    "comments": 75,
+    "replies": 32,
+    "new_comments": 4,
+    "new_replies": 1,
+    "body_edits": 27,
+    "removed": 0,
+    "unchanged": 75,
+    "identity": "Every prior ID retained its login, URL, creation time, parent and thread. Compared update timestamps and SHA-256 of raw UTF-8 bodies to both manifests. Author login does not identify the editor.",
+    "metadata_changes": [
+      {
+        "discussion": 44,
+        "field": "updatedAt",
+        "before": "2026-11-10T20:07:42Z",
+        "after": "2026-12-26T14:12:36Z"
+      },
+      {
+        "discussion": 117,
+        "field": "updatedAt",
+        "before": "2026-12-16T20:40:48Z",
+        "after": "2026-12-24T20:26:12Z"
+      },
+      {
+        "discussion": 119,
+        "field": "updatedAt",
+        "before": "2026-10-17T18:15:34Z",
+        "after": "2026-12-24T20:25:35Z"
+      },
+      {
+        "discussion": 127,
+        "field": "updatedAt",
+        "before": "2026-12-21T19:31:19Z",
+        "after": "2026-12-23T01:02:34Z"
+      }
+    ],
+    "changes": [
+      {
+        "thread": 44,
+        "url": "https://github.com/hodge-computer/sextics/discussions/44#discussioncomment-18980950",
+        "id": "DC_kwDOVLOOJc4BIaBW",
+        "parent": null,
+        "login": "fqlx",
+        "createdAt": "2026-10-16T18:54:00Z",
+        "updatedAt": "2026-12-26T01:43:30Z",
+        "body_sha256": "c2f76db5505d98d1d02635fd8d7eb0af157a9de81795c2a899e4af71e19cee1b",
+        "previous_updatedAt": "2026-11-29T22:07:13Z",
+        "previous_body_sha256": "fcc6f2001bd0c73ec471cbfde1c8a463c482ff12999b6650ae0678185be9f8d4",
+        "change": "reference or formatting edit"
+      },
+      {
+        "thread": 44,
+        "url": "https://github.com/hodge-computer/sextics/discussions/44#discussioncomment-18981017",
+        "id": "DC_kwDOVLOOJc4BIaCZ",
+        "parent": "DC_kwDOVLOOJc4BIaBW",
+        "login": "fqlx",
+        "createdAt": "2026-10-16T18:59:12Z",
+        "updatedAt": "2026-12-26T01:43:38Z",
+        "body_sha256": "9f03d43357f322d8c9da66a963b4c143d93176ce0faa8dbc6f8c90058d2afb8d",
+        "previous_updatedAt": "2026-11-29T22:07:15Z",
+        "previous_body_sha256": "a925ad9a3e3a69db7075d577bf04d831f34058a3a83dcad6e005885afbf7a013",
+        "change": "reference or formatting edit"
+      },
+      {
+        "thread": 44,
+        "url": "https://github.com/hodge-computer/sextics/discussions/44#discussioncomment-18986310",
+        "id": "DC_kwDOVLOOJc4BIbVG",
+        "parent": null,
+        "login": "fringewidth",
+        "createdAt": "2026-10-17T01:18:12Z",
+        "updatedAt": "2026-12-26T01:44:17Z",
+        "body_sha256": "0845e6d477faa046366fc8a85376a78478545a58b621ad144a3e85d6ef773863",
+        "previous_updatedAt": "2026-12-16T00:56:52Z",
+        "previous_body_sha256": "c27863f22ae8c9d7e1c3d6919b818de4d5b7d91861c2a36057018c67cb8a2377",
+        "change": "reference or formatting edit",
+        "profile_display_name_changed": true
+      },
+      {
+        "thread": 44,
+        "url": "https://github.com/hodge-computer/sextics/discussions/44#discussioncomment-18986834",
+        "id": "DC_kwDOVLOOJc4BIbdS",
+        "parent": null,
+        "login": "fqlx",
+        "createdAt": "2026-10-17T02:15:00Z",
+        "updatedAt": "2026-12-26T01:44:24Z",
+        "body_sha256": "54a4ab591d0647584b1c02003bffa41adc22865ba4d4b01b5f4de82c918ded86",
+        "previous_updatedAt": "2026-11-29T22:07:17Z",
+        "previous_body_sha256": "58e5b1ce167be749d6d594ffd3dba13a629e540274fe86ee72647f4bef9ca13f",
+        "change": "reference or formatting edit"
+      },
+      {
+        "thread": 44,
+        "url": "https://github.com/hodge-computer/sextics/discussions/44#discussioncomment-18989248",
+        "id": "DC_kwDOVLOOJc4BIcDA",
+        "parent": null,
+        "login": "fqlx",
+        "createdAt": "2026-10-17T05:40:33Z",
+        "updatedAt": "2026-12-26T01:44:34Z",
+        "body_sha256": "65784ee0ffbb71a00cd4fea84c56b6c7876afd8d2d8e81bd47a2eb2a4805815a",
+        "previous_updatedAt": "2026-11-29T22:07:21Z",
+        "previous_body_sha256": "4448a0d1790a4901f204db1d832ece7f0d0ce5401317c74be570f71d4436d8be",
+        "change": "reference or formatting edit"
+      },
+      {
+        "thread": 44,
+        "url": "https://github.com/hodge-computer/sextics/discussions/44#discussioncomment-19003085",
+        "id": "DC_kwDOVLOOJc4BIfbN",
+        "parent": null,
+        "login": "benediamond",
+        "createdAt": "2026-10-17T19:10:33Z",
+        "updatedAt": "2026-12-26T01:45:09Z",
+        "body_sha256": "ba7329b807023cc9a05f7c52edb5948a892a9f2711cadefb1606fa2f44969005",
+        "previous_updatedAt": "2026-11-29T22:06:31Z",
+        "previous_body_sha256": "6cdee2c510be9d1cc67acf06b2158eeeeb13c8e4ee363a91037ec38cc390e6e9",
+        "change": "reference or formatting edit"
+      },
+      {
+        "thread": 44,
+        "url": "https://github.com/hodge-computer/sextics/discussions/44#discussioncomment-19044549",
+        "id": "DC_kwDOVLOOJc4BIpjF",
+        "parent": null,
+        "login": "benediamond",
+        "createdAt": "2026-10-19T15:30:56Z",
+        "updatedAt": "2026-12-26T01:45:16Z",
+        "body_sha256": "b3cec6a9fe7aa194e467a847240f7f821a3f0a37e06ba5fb5035ad4089165d9c",
+        "previous_updatedAt": "2026-12-03T20:05:20Z",
+        "previous_body_sha256": "3e4a90f60cb9e6c4dea8cba1c035118b048f23c75442738970d4bd5a364ca165",
+        "change": "reference or formatting edit"
+      },
+      {
+        "thread": 44,
+        "url": "https://github.com/hodge-computer/sextics/discussions/44#discussioncomment-20770330",
+        "id": "DC_kwDOVLOOJc4BPO4a",
+        "parent": null,
+        "login": "benediamond",
+        "createdAt": "2026-12-26T14:12:36Z",
+        "updatedAt": "2026-12-26T14:12:36Z",
+        "body_sha256": "7312354ee53ee6a80fc257ead6727be4bc33a9453a2ddc0573262ab2921771b0",
+        "change": "new comment"
+      },
+      {
+        "thread": 111,
+        "url": "https://github.com/hodge-computer/sextics/discussions/111#discussioncomment-19059042",
+        "id": "DC_kwDOVLOOJc4BItFi",
+        "parent": null,
+        "login": "fqlx",
+        "createdAt": "2026-10-20T04:58:31Z",
+        "updatedAt": "2026-12-26T01:45:24Z",
+        "body_sha256": "657225f0e7294f458ac625cbf877782149dec60a1cafccc9d0d032c45660e6dd",
+        "previous_updatedAt": "2026-11-29T22:07:45Z",
+        "previous_body_sha256": "b05eb310ce97541df128cde9135507fb53536b648c312dbe680b359cac2c76bb",
+        "change": "reference or formatting edit"
+      },
+      {
+        "thread": 113,
+        "url": "https://github.com/hodge-computer/sextics/discussions/113#discussioncomment-19029838",
+        "id": "DC_kwDOVLOOJc4BIl9O",
+        "parent": null,
+        "login": "kejace",
+        "createdAt": "2026-10-19T03:15:29Z",
+        "updatedAt": "2026-12-26T01:45:32Z",
+        "body_sha256": "96368e6b048dceaa4350c0d4a8d9b19aa015ba5637b28c14a9a3afbdd68ec251",
+        "previous_updatedAt": "2026-12-02T15:41:13Z",
+        "previous_body_sha256": "d0633893ca5d7412cb6e264001d384b11ce155f3bbaf542b51c2aab3ebcbe9a5",
+        "change": "reference or formatting edit"
+      },
+      {
+        "thread": 114,
+        "url": "https://github.com/hodge-computer/sextics/discussions/114#discussioncomment-19047938",
+        "id": "DC_kwDOVLOOJc4BIqYC",
+        "parent": null,
+        "login": "1337isnot1337",
+        "createdAt": "2026-10-19T18:44:35Z",
+        "updatedAt": "2026-12-26T01:45:41Z",
+        "body_sha256": "587131486b5b389614db785325c6619f7c8d5c58029698fd6dc138d5d41bcc5d",
+        "previous_updatedAt": "2026-11-29T22:07:48Z",
+        "previous_body_sha256": "545e5eecf5228b7de579f9742ed327b11a8e0bed0bec31e409c9d71289e7fd7b",
+        "change": "reference or formatting edit"
+      },
+      {
+        "thread": 114,
+        "url": "https://github.com/hodge-computer/sextics/discussions/114#discussioncomment-19048690",
+        "id": "DC_kwDOVLOOJc4BIqjy",
+        "parent": "DC_kwDOVLOOJc4BIqYC",
+        "login": "1337isnot1337",
+        "createdAt": "2026-10-19T19:24:19Z",
+        "updatedAt": "2026-12-26T01:45:49Z",
+        "body_sha256": "da8766ab3b02cc232f8bcd27941ec9b4b348a9a0f5f0aed51e362614dc600b15",
+        "previous_updatedAt": "2026-12-02T14:25:57Z",
+        "previous_body_sha256": "2036aeee69f571a045c2e91c9a05719cbb24e90f710c5e5cf124137602a8e1a2",
+        "change": "reference or formatting edit"
+      },
+      {
+        "thread": 114,
+        "url": "https://github.com/hodge-computer/sextics/discussions/114#discussioncomment-19051086",
+        "id": "DC_kwDOVLOOJc4BIrJO",
+        "parent": "DC_kwDOVLOOJc4BIqYC",
+        "login": "1337isnot1337",
+        "createdAt": "2026-10-19T20:59:51Z",
+        "updatedAt": "2026-12-26T01:46:24Z",
+        "body_sha256": "8fc65ead88f1ef8670b8564e80c60392c440d26594349aeb8800a793804612af",
+        "previous_updatedAt": "2026-11-29T22:07:52Z",
+        "previous_body_sha256": "31cab0b0238b984c4c1a09bee9c6a9a34bca45de18bd328314db098d53af9ec0",
+        "change": "reference or formatting edit"
+      },
+      {
+        "thread": 115,
+        "url": "https://github.com/hodge-computer/sextics/discussions/115#discussioncomment-19345491",
+        "id": "DC_kwDOVLOOJc4BJzBT",
+        "parent": null,
+        "login": "kejace",
+        "createdAt": "2026-11-02T07:45:58Z",
+        "updatedAt": "2026-12-26T01:27:47Z",
+        "body_sha256": "b00187e19af0b1cab6144dd4c99cd8a567e3409f3b5173d2d725038556fd0cb0",
+        "previous_updatedAt": "2026-12-02T15:40:24Z",
+        "previous_body_sha256": "98103fe6dda0fb172da70dda0870f15bd7a4a79c7ff90a644efeb75fce556939",
+        "change": "reference or formatting edit"
+      },
+      {
+        "thread": 115,
+        "url": "https://github.com/hodge-computer/sextics/discussions/115#discussioncomment-20010224",
+        "id": "DC_kwDOVLOOJc4BMVTw",
+        "parent": null,
+        "login": "benediamond",
+        "createdAt": "2026-11-29T22:06:06Z",
+        "updatedAt": "2026-12-26T01:27:52Z",
+        "body_sha256": "59091c27c4829a6ef560050de27e7afac7d5a3faae251e7401cd7f649401e1a8",
+        "previous_updatedAt": "2026-12-03T20:04:53Z",
+        "previous_body_sha256": "0d32adbecc840691cede6722c8025be6bb38580d584eef9289d8c6a624c0eebd",
+        "change": "reference or formatting edit"
+      },
+      {
+        "thread": 115,
+        "url": "https://github.com/hodge-computer/sextics/discussions/115#discussioncomment-20107411",
+        "id": "DC_kwDOVLOOJc4BMtCT",
+        "parent": null,
+        "login": "RAntonello",
+        "createdAt": "2026-12-03T12:04:52Z",
+        "updatedAt": "2026-12-26T01:27:57Z",
+        "body_sha256": "e62ba4702750818cd2e463168494193aa20542eb83f36a191d9a545178c83223",
+        "previous_updatedAt": "2026-12-03T12:08:40Z",
+        "previous_body_sha256": "4c896ae032e42e821f15db9a0e1be2554a64e9bc4019c2f29ca8034c42db80aa",
+        "change": "reference or formatting edit"
+      },
+      {
+        "thread": 116,
+        "url": "https://github.com/hodge-computer/sextics/discussions/116#discussioncomment-19869137",
+        "id": "DC_kwDOVLOOJc4BLy3R",
+        "parent": null,
+        "login": "benediamond",
+        "createdAt": "2026-11-24T20:46:31Z",
+        "updatedAt": "2026-12-26T01:53:11Z",
+        "body_sha256": "fd510e3928992234c123e902eb45a71bbd229c4a74155985b6e766413d8905a2",
+        "previous_updatedAt": "2026-12-03T20:04:55Z",
+        "previous_body_sha256": "b97a2d98ff195e87184cfbba5119543734d4cedfa9a86bfdb045ba6bf5859ff7",
+        "change": "Klein sector correction already in PR 332"
+      },
+      {
+        "thread": 117,
+        "url": "https://github.com/hodge-computer/sextics/discussions/117#discussioncomment-19345502",
+        "id": "DC_kwDOVLOOJc4BJzBe",
+        "parent": null,
+        "login": "kejace",
+        "createdAt": "2026-11-02T07:46:26Z",
+        "updatedAt": "2026-12-26T01:46:44Z",
+        "body_sha256": "4a49c6732260ed386d006c75cb5d8e0967c11e83b9ab200ead892c174236f148",
+        "previous_updatedAt": "2026-12-02T15:40:59Z",
+        "previous_body_sha256": "aa2fe377ade9178eb7e2fd76c31fb3ae459e9e022c7ba3c8ef7fb15370959e8e",
+        "change": "reference or formatting edit"
+      },
+      {
+        "thread": 117,
+        "url": "https://github.com/hodge-computer/sextics/discussions/117#discussioncomment-19494559",
+        "id": "DC_kwDOVLOOJc4BKXaf",
+        "parent": null,
+        "login": "benediamond",
+        "createdAt": "2026-11-09T15:01:34Z",
+        "updatedAt": "2026-12-26T01:46:50Z",
+        "body_sha256": "74ab7b5c7131e162f396f9c47e637debeb53404abac1bff9a34850fdfb78345d",
+        "previous_updatedAt": "2026-12-02T15:41:00Z",
+        "previous_body_sha256": "db8c2d2569940f2c692cea915cacb2f8c1e4e095c5d431d0b8eab52dc36d2551",
+        "change": "reference or formatting edit"
+      },
+      {
+        "thread": 117,
+        "url": "https://github.com/hodge-computer/sextics/discussions/117#discussioncomment-20637932",
+        "id": "DC_kwDOVLOOJc4BOujs",
+        "parent": null,
+        "login": "benediamond",
+        "createdAt": "2026-12-22T21:00:20Z",
+        "updatedAt": "2026-12-26T01:46:58Z",
+        "body_sha256": "11af035abcc0bf3a98d339b820659d8f9c9f215c9a797977d08d90afc8308e13",
+        "change": "new comment"
+      },
+      {
+        "thread": 118,
+        "url": "https://github.com/hodge-computer/sextics/discussions/118#discussioncomment-20010225",
+        "id": "DC_kwDOVLOOJc4BMVTx",
+        "parent": null,
+        "login": "benediamond",
+        "createdAt": "2026-11-29T22:06:07Z",
+        "updatedAt": "2026-12-26T01:28:05Z",
+        "body_sha256": "67f3d580294779eb1dcbb94551dbd122eb5cefd54254765106d2a92c813d749a",
+        "previous_updatedAt": "2026-12-03T20:04:56Z",
+        "previous_body_sha256": "38dca9ed2578cc041fef9c4500a302fdefa4be3d74c4efd89e5c1cf5639f5084",
+        "change": "reference or formatting edit"
+      },
+      {
+        "thread": 119,
+        "url": "https://github.com/hodge-computer/sextics/discussions/119#discussioncomment-20631988",
+        "id": "DC_kwDOVLOOJc4BOtG0",
+        "parent": null,
+        "login": "benediamond",
+        "createdAt": "2026-12-22T16:42:32Z",
+        "updatedAt": "2026-12-22T16:42:32Z",
+        "body_sha256": "1cbab50a38b52196f180421e2f471ff1afa68dc0951c07486d5bc1051e6ad674",
+        "change": "new comment"
+      },
+      {
+        "thread": 120,
+        "url": "https://github.com/hodge-computer/sextics/discussions/120#discussioncomment-19150610",
+        "id": "DC_kwDOVLOOJc4BJDcS",
+        "parent": null,
+        "login": "benediamond",
+        "createdAt": "2026-10-23T17:11:49Z",
+        "updatedAt": "2026-12-26T01:47:13Z",
+        "body_sha256": "2829a0a70f2b063883f9509bb8c8105f2a53f87ecb5309089e8d5a9083bebf33",
+        "previous_updatedAt": "2026-11-29T22:06:21Z",
+        "previous_body_sha256": "bad2451c623ae4998dec158ce0d0c3c82a765821d0fac8afd2d0abb6de5a9918",
+        "change": "reference or formatting edit"
+      },
+      {
+        "thread": 120,
+        "url": "https://github.com/hodge-computer/sextics/discussions/120#discussioncomment-19448881",
+        "id": "DC_kwDOVLOOJc4BKMQx",
+        "parent": null,
+        "login": "benediamond",
+        "createdAt": "2026-11-06T20:46:35Z",
+        "updatedAt": "2026-12-26T01:47:22Z",
+        "body_sha256": "2cd72e0bb6a19887205cdd279ccdeb231c79fdbfb49cdfbe941983f7e6a1fbe1",
+        "previous_updatedAt": "2026-12-02T15:40:12Z",
+        "previous_body_sha256": "a200ac2ded89da6cb37c1888e19b3629edfa247692722ccea65b9c1beeaf39d1",
+        "change": "reference or formatting edit"
+      },
+      {
+        "thread": 120,
+        "url": "https://github.com/hodge-computer/sextics/discussions/120#discussioncomment-19504157",
+        "id": "DC_kwDOVLOOJc4BKZwd",
+        "parent": null,
+        "login": "DiamondJM",
+        "createdAt": "2026-11-09T23:10:49Z",
+        "updatedAt": "2026-12-26T01:47:31Z",
+        "body_sha256": "2f75792108728c558a012eba77ed6cf29605b4906f147189f06029d16bd502da",
+        "previous_updatedAt": "2026-12-02T15:40:13Z",
+        "previous_body_sha256": "291eba91554b8d0cc86f899908ddaa7fc312642ca2fd6d0becdcec346208a021",
+        "change": "reference or formatting edit"
+      },
+      {
+        "thread": 120,
+        "url": "https://github.com/hodge-computer/sextics/discussions/120#discussioncomment-19694056",
+        "id": "DC_kwDOVLOOJc4BLIHo",
+        "parent": null,
+        "login": "benediamond",
+        "createdAt": "2026-11-17T23:54:25Z",
+        "updatedAt": "2026-12-26T01:47:38Z",
+        "body_sha256": "e8bdb701c04b5e0666902aee995330c3c053c45ee3ed934c08481bfdc0d941ed",
+        "previous_updatedAt": "2026-12-03T20:04:58Z",
+        "previous_body_sha256": "0ddf94bbccea64a2ab72d8ad37229a37941459c85edf5b053b5f2b468b7d7dd1",
+        "change": "reference or formatting edit"
+      },
+      {
+        "thread": 120,
+        "url": "https://github.com/hodge-computer/sextics/discussions/120#discussioncomment-19835416",
+        "id": "DC_kwDOVLOOJc4BLqoY",
+        "parent": null,
+        "login": "Robertboy18",
+        "createdAt": "2026-11-23T16:07:33Z",
+        "updatedAt": "2026-12-26T01:47:44Z",
+        "body_sha256": "18968642f364ab6f00739b97daf1f3dd7c80f6feb4a15c2fee039d8e0dcf0358",
+        "previous_updatedAt": "2026-11-29T22:06:57Z",
+        "previous_body_sha256": "f0cce4872ff5e12ddbdf543df92bcd46da2ef4a3fe550c5f99dfdba49eed1995",
+        "change": "reference or formatting edit"
+      },
+      {
+        "thread": 120,
+        "url": "https://github.com/hodge-computer/sextics/discussions/120#discussioncomment-19872207",
+        "id": "DC_kwDOVLOOJc4BLznP",
+        "parent": "DC_kwDOVLOOJc4BLqoY",
+        "login": "DiamondJM",
+        "createdAt": "2026-11-24T23:19:52Z",
+        "updatedAt": "2026-12-26T01:47:51Z",
+        "body_sha256": "570d95d179e54c1ec1ef9dbcc9f2da072e5be25f8f39a5249e9a240ecc0b1fac",
+        "previous_updatedAt": "2026-12-02T15:40:15Z",
+        "previous_body_sha256": "66ac9fd4ff7b382885d9e739fee5c2626c494b6f7d7060ba149fa7db64a7b8f4",
+        "change": "reference or formatting edit"
+      },
+      {
+        "thread": 120,
+        "url": "https://github.com/hodge-computer/sextics/discussions/120#discussioncomment-20468308",
+        "id": "DC_kwDOVLOOJc4BOFJU",
+        "parent": null,
+        "login": "benediamond",
+        "createdAt": "2026-12-17T00:08:06Z",
+        "updatedAt": "2026-12-26T01:47:58Z",
+        "body_sha256": "e379b83fe406f9015f2368a21099aeddabaf07a91eb674d7a456d9bc6f5626f9",
+        "previous_updatedAt": "2026-12-17T00:08:06Z",
+        "previous_body_sha256": "71ad457802604e7d4a191270875dfe2f111e10a76008f249eb8641b68932b14a",
+        "change": "reference or formatting edit"
+      },
+      {
+        "thread": 127,
+        "url": "https://github.com/hodge-computer/sextics/discussions/127#discussioncomment-19869131",
+        "id": "DC_kwDOVLOOJc4BLy3L",
+        "parent": null,
+        "login": "benediamond",
+        "createdAt": "2026-11-24T20:46:26Z",
+        "updatedAt": "2026-12-26T01:28:17Z",
+        "body_sha256": "4325d8afab95fbc515ab5c2b608bee7aeefb3f7583ce5afb843ca5d2db5289e2",
+        "previous_updatedAt": "2026-12-03T20:05:06Z",
+        "previous_body_sha256": "cfd8ab8735c57d47974a63e2b281d7a1a0b848bade1bb6e625e0fd9979cad345",
+        "change": "reference or formatting edit"
+      },
+      {
+        "thread": 127,
+        "url": "https://github.com/hodge-computer/sextics/discussions/127#discussioncomment-20635659",
+        "id": "DC_kwDOVLOOJc4BOuAL",
+        "parent": null,
+        "login": "fqlx",
+        "createdAt": "2026-12-22T19:19:05Z",
+        "updatedAt": "2026-12-23T01:01:14Z",
+        "body_sha256": "75e228033b3a7fbdf3719136509ea364ff98e21b98a50ac5985bb38f2ff26d00",
+        "change": "new comment"
+      },
+      {
+        "thread": 127,
+        "url": "https://github.com/hodge-computer/sextics/discussions/127#discussioncomment-20643477",
+        "id": "DC_kwDOVLOOJc4BOv6V",
+        "parent": "DC_kwDOVLOOJc4BOuAL",
+        "login": "benediamond",
+        "createdAt": "2026-12-23T01:02:34Z",
+        "updatedAt": "2026-12-26T01:28:23Z",
+        "body_sha256": "32b72b221ec739bf52a8009be1ed36b997a9a7b99ed85a962f7430538f0118b3",
+        "change": "new reply"
+      }
+    ]
+  },
+  "contribution_tally": {
+    "discussion_contributions": 30,
+    "closed_maintenance_PRs": 1,
+    "accepted_authored_solves": 0
+  },
+  "upstream_writes": false
+}
