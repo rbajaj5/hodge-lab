@@ -1,0 +1,195 @@
+{
+  "observed_utc": "2026-12-28T17:01:37.122500+00:00",
+  "notebook_parent": "29fbe21104ee2c1e104f375d7cf603f3e15b65db",
+  "upstream_previous": "d6825503fc2ed98a1d02f01d609947fd0959db42",
+  "upstream_head": "d6825503fc2ed98a1d02f01d609947fd0959db42",
+  "upstream_source": "https://github.com/hodge-computer/sextics/commit/d6825503fc2ed98a1d02f01d609947fd0959db42",
+  "upstream_commits": 0,
+  "target": {
+    "instance": "klein-coupled-character",
+    "source": "https://github.com/hodge-computer/sextics/blob/d6825503fc2ed98a1d02f01d609947fd0959db42/data/klein-coupled-character/instance.rec",
+    "git_blob": "f80ebc9fff5245ba258e6cd9fa1f601060ffc616",
+    "published_acceptance": false,
+    "solution_lean": false,
+    "witness_export": false
+  },
+  "repository": {
+    "complete_tree": true,
+    "changed_blobs": 0,
+    "target_and_policy_pin_count": 311,
+    "record_comparison": {
+      "instance.rec": {
+        "before": 80,
+        "after": 80,
+        "changes": 0
+      },
+      "acceptance.json": {
+        "before": 66,
+        "after": 66,
+        "changes": 0
+      },
+      "Solution.lean": {
+        "before": 66,
+        "after": 66,
+        "changes": 0
+      },
+      "proof.json": {
+        "before": 0,
+        "after": 0,
+        "changes": 0
+      },
+      "witness.json": {
+        "before": 41,
+        "after": 41,
+        "changes": 0
+      },
+      "provenance.json": {
+        "before": 80,
+        "after": 80,
+        "changes": 0
+      },
+      "why.md": {
+        "before": 80,
+        "after": 80,
+        "changes": 0
+      },
+      "solution.md": {
+        "before": 66,
+        "after": 66,
+        "changes": 0
+      }
+    },
+    "open_targets": 14
+  },
+  "policy": {
+    "watched": 12,
+    "changed": []
+  },
+  "discussions": {
+    "baseline": "20261228T160037Z",
+    "current": "20261228T170137Z",
+    "numbers": [
+      44,
+      55,
+      56,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      127
+    ],
+    "all_pages": true,
+    "comments": 76,
+    "replies": 33,
+    "previous_records_unchanged": 108,
+    "compared": [
+      "id",
+      "createdAt",
+      "updatedAt",
+      "author",
+      "url",
+      "parent",
+      "thread",
+      "discussion",
+      "body_sha256"
+    ],
+    "added": [
+      {
+        "id": "DC_kwDOVLOOJc4BPf1w",
+        "createdAt": "2026-12-28T16:01:33Z",
+        "updatedAt": "2026-12-28T16:34:48Z",
+        "author": {
+          "login": "DiamondJM",
+          "name": "Josh Diamond"
+        },
+        "url": "https://github.com/hodge-computer/sextics/discussions/116#discussioncomment-20839792",
+        "parent": "DC_kwDOVLOOJc4BNhw5",
+        "thread": "D_kwDOVLOOJc4AqKTc",
+        "discussion": 116,
+        "body_sha256": "cf10caeaa280444c6add9794cf7a041b15cd7f219d6cca908c67340c7f67f239"
+      }
+    ],
+    "parent_record": {
+      "id": "DC_kwDOVLOOJc4BNhw5",
+      "createdAt": "2026-12-11T17:08:24Z",
+      "updatedAt": "2026-12-15T15:47:29Z",
+      "author": {
+        "login": "kejace",
+        "name": "Kristoffer Josefsson"
+      },
+      "url": "https://github.com/hodge-computer/sextics/discussions/116#discussioncomment-20323385",
+      "parent": null,
+      "thread": "D_kwDOVLOOJc4AqKTc",
+      "discussion": 116,
+      "body_sha256": "4007969489726f9bfdb3327442f46bc2d273af03f2b6f6c91136842de7398389"
+    },
+    "removed": 0,
+    "modified_prior_records": 0,
+    "metadata_changes": [
+      {
+        "discussion": 116,
+        "field": "updatedAt",
+        "before": "2026-12-17T22:19:10Z",
+        "after": "2026-12-28T16:01:33Z"
+      }
+    ],
+    "body_hash": "SHA-256 of the UTF-8 GraphQL body exactly as captured",
+    "version_scope": "New since the previous snapshot. Created and updated times differ. Only the observed version was compared."
+  },
+  "attribution": [
+    {
+      "author": {
+        "login": "kejace",
+        "name": "Kristoffer Josefsson"
+      },
+      "url": "https://github.com/hodge-computer/sextics/discussions/116#discussioncomment-19345484"
+    },
+    {
+      "author": {
+        "login": "kejace",
+        "name": "Kristoffer Josefsson"
+      },
+      "url": "https://github.com/hodge-computer/sextics/discussions/116#discussioncomment-20323385"
+    },
+    {
+      "author": {
+        "login": "benediamond",
+        "name": "Benjamin Diamond"
+      },
+      "url": "https://github.com/hodge-computer/sextics/discussions/116#discussioncomment-19869137"
+    },
+    {
+      "author": {
+        "login": "fqlx",
+        "name": "Ben Burns"
+      },
+      "url": "https://github.com/hodge-computer/sextics/discussions/116#discussioncomment-19187716"
+    }
+  ],
+  "author_report": {
+    "assistance": "Claude Code",
+    "prime": 1009,
+    "denominator_degree": 7,
+    "single_character_classes": 14,
+    "reported_empty": 10,
+    "reported_surviving": 4,
+    "full_system_sample": "Four points of the X0 curve only",
+    "coefficient_and_augmented_ranks": [
+      571,
+      572
+    ],
+    "scope": "No exclusion of the entire curve, mixtures of characters or all degree-seven denominators."
+  },
+  "checks_by_hodge_lab": "Compared pinned GitHub trees, target and publication records, cached source, complete discussion snapshots and hashes. No attachment inspection, computation replay, Lean run or new protected verification.",
+  "tally": {
+    "discussion_contributions": 30,
+    "closed_maintenance_prs": 1,
+    "accepted_authored_solves": 0
+  }
+}
