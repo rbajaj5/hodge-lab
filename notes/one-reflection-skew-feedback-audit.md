@@ -77,3 +77,8 @@ identify who edited a comment. No upstream edit or proof replay occurred.
 ## Monitoring addendum — 27 December 2026
 
 [Diamond and Burns’ post](https://github.com/hodge-computer/sextics/discussions/127#discussioncomment-20635659) and [Diamond’s reply](https://github.com/hodge-computer/sextics/discussions/127#discussioncomment-20643477) describe a moving-point criterion and a holomorphic refinement. Their degree bounds depend on the pole support. The decomposition in (19) for the fixed form (6) remains open. See the [conditions and scope](upstream-monitor-20261227-skew-and-support.md#moving-points-on-the-skew-sextic). No certificate, new exclusion or independent proof check is recorded.
+
+
+## 28 December 2026 — one point and three forms
+
+[Diamond’s new report](https://github.com/hodge-computer/sextics/discussions/127#discussioncomment-20818671) describes a nonzero projected trace using a single elliptic point. That point would have to recover three forms by varying the holomorphic two-form. The reported pencil obstruction has a critical-point hypothesis, and the 36-monomial comparison fixes a particular ratio. No qualifying point or accepted solve is supplied. [Conditions, earlier sources and limits](upstream-monitor-20261228-skew-trace.md#what-one-point-would-have-to-supply)
