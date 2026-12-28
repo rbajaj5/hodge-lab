@@ -15,6 +15,8 @@ Lean is benched in the current solution-focused batch at the user's direction.
 
 ## Current frontier
 
+**28 December 2026, 00:35 UTC.** Upstream now places individual book credits in PR descriptions. PR 379 retains Burns’ moving-point attribution and corrects the ambient space of a hyperplane double cover. Acceptance remains **66 of 80**. [Source changes and verification scope](notes/upstream-monitor-20261227-skew-and-support.md#28-december-2026-book-attribution-and-a-correction)
+
 **27 December 2026, 22:35 UTC.** Diamond and Burns describe a moving-point criterion for `one-reflection-skew`. The specific decomposition is still open. The revised cyclic-Fano proof explicitly credits `rbajaj5` for the cyclic quotient and uses a new weighted Taylor construction. Ten accepted implementations changed. **80 targets, 66 acceptances, 14 without acceptance.** [Discussion, support results, attribution and CI scope](notes/upstream-monitor-20261227-skew-and-support.md) · [Previous status table](https://github.com/rbajaj5/hodge-lab/blob/6ed241d69b7ea0c9d2952d21ca24107a2907f93d/README.md#current-frontier)
 
 **22 December 2026, 16:31 UTC.** Upstream maintenance describes strict constructions with denominator degrees **408, 84 and 42** for three already accepted targets, retaining DiamondJM’s and HeadOfNaps’ original credit. The three application rechecks succeeded; degree and expanded-witness claims were not independently verified here. Symmetric-residual geometry, norm and specialization corrections are recorded explicitly. Catalogue unchanged: **80 targets, 66 acceptances, 14 without acceptance**. [Constructions, CI scope, corrections and display limits](notes/upstream-monitor-20261222-traceable-certificates.md).

@@ -1,0 +1,279 @@
+{
+  "observed_utc": "2026-12-28T00:35:13.697130+00:00",
+  "upstream_previous": "abc1654dbd7978f53521f0b26d5063d60dc8df3b",
+  "upstream_head": "a69948830cff669855ab2a48fa4bfb27cf701c7c",
+  "notebook_parent": "3c62a8ea37c3949f30d6d59025f4b4858c15fd96",
+  "notebook_previous_head": "3c62a8ea37c3949f30d6d59025f4b4858c15fd96",
+  "upstream_url": "https://github.com/hodge-computer/sextics/commit/a69948830cff669855ab2a48fa4bfb27cf701c7c",
+  "commits": [
+    "02815499bf3e8eee2c504ed037ac0db61991668e",
+    "a69948830cff669855ab2a48fa4bfb27cf701c7c"
+  ],
+  "comparison": "Two complete recursive GitHub trees matched the eight file paths in the compare response.",
+  "changed_blobs": [
+    {
+      "path": "CONTRIBUTING.md",
+      "before": "6c2c9aef1cb4d155a35ed91dabc9f25d33375cfa",
+      "after": "b5c33555154aa3c569677f3fd31da1b5e1707641"
+    },
+    {
+      "path": "docs/03-fibrations.md",
+      "before": "db10d90a60e099627fcad532dbaab383f5d1c79b",
+      "after": "5e52613cf3f9e577dc9fd44b81ace41194def241"
+    },
+    {
+      "path": "docs/11-weighted-threefolds.md",
+      "before": "94c72335b11f4b0d7bd090615854a14ff94333b8",
+      "after": "c45afe96e7f018afb6b6f309a18224a09abfa4a8"
+    },
+    {
+      "path": "docs/13-hodge-families.md",
+      "before": "2ba7426a9e7bbdcc77d90c4468272ff82be0e6ac",
+      "after": "a709ef4dbea2b32644823115d5ce6d2e5d80ebc6"
+    },
+    {
+      "path": "docs/14-coefficient-families.md",
+      "before": "312f000fad477635fc8e0570944653734694af21",
+      "after": "259548281925349778ac238392b63f30859e17f0"
+    },
+    {
+      "path": "docs/overview.md",
+      "before": "bda5d9a788c9118a03cd54c1ed54632d43b651d2",
+      "after": "26094fffee1c912263bc05842843a9095bee5142"
+    },
+    {
+      "path": "scripts/content.py",
+      "before": "fe3d69ae155feca42d78d6d76c10ae41f1d28f12",
+      "after": "21dd116d9f935919419a1df43ee2eb3c2acc38c9"
+    },
+    {
+      "path": "scripts/test-maintenance.py",
+      "before": "32534fc2dafb5a44e5196b83eac48c0f58d4204d",
+      "after": "842e33339fa2c43e85ba92d9ba13def5669756a4"
+    }
+  ],
+  "records": {
+    "instance.rec": {
+      "before": 80,
+      "after": 80,
+      "changes": 0
+    },
+    "acceptance.json": {
+      "before": 66,
+      "after": 66,
+      "changes": 0
+    },
+    "proof.json": {
+      "before": 66,
+      "after": 66,
+      "changes": 0
+    },
+    "witness.json": {
+      "before": 41,
+      "after": 41,
+      "changes": 0
+    },
+    "provenance.json": {
+      "before": 80,
+      "after": 80,
+      "changes": 0
+    },
+    "why.md": {
+      "before": 80,
+      "after": 80,
+      "changes": 0
+    },
+    "solution.md": {
+      "before": 66,
+      "after": 66,
+      "changes": 0
+    }
+  },
+  "catalogue_blob": "c4c3da91e7ddae8f2cbda8ed5636513fec5d250b",
+  "discussion_index_blob": "77079141826ee580a89caba5dd30266f75020821",
+  "policy": {
+    "guidance_changed": "CONTRIBUTING.md",
+    "renderer_changed": "scripts/content.py",
+    "separate_pins_unchanged": {
+      ".github/solve-policy.json": "b20b96fe2bfa27b109b75c2698ae6b9953c06bc5",
+      ".github/workflows/solve-proposal.yml": "bbaade7016fb73e46b33458fb95b21ad65eadb75",
+      ".github/workflows/repository-build.yml": "bb8b9cdca9c49f28b812f7eb25e8d8b47d2afeae",
+      "scripts/proposals/sandbox.py": "d9bb29e5e23bd285703039338e16eda6f9d12f1e",
+      "scripts/check-library.py": "1a953ae5c7dde2801be1c28a9e93e64e46c0270a",
+      "formal/LEAN_GUIDELINES.md": "96c7fbbfdb688be6dc64f0f96f8b34b3f5b6737a",
+      "formal/TECHNIQUES.md": "47a2aa1b82d483550014a3498506f514127c7dc4",
+      ".github/workflows/large-recheck.yml": "3bc7751a80302d3c8279edae0c4957b369f49645",
+      ".github/scripts/ec2-runner.py": "a34e348b4a242930a57c58677b8d94ec1591f8e2",
+      "infra/aws/README.md": "7af7a8c590fa2296dc0d18e4eb18380d19197a54",
+      "MAINTAINING.md": "ad93493d0d28f1e76ca93feaadb8f7678c8909e5",
+      "scripts/discord-alerts.py": "9d99400b62b663664bb596729cb83b3802c1bf00"
+    }
+  },
+  "attribution": {
+    "pr": "https://github.com/hodge-computer/sextics/pull/379",
+    "author": "benediamond",
+    "submitted_head": "02815499bf3e8eee2c504ed037ac0db61991668e",
+    "merged_at": "2026-12-27T23:31:00Z",
+    "description_updated_at": "2026-12-27T23:31:02Z",
+    "description_sha256": "f195d8114a7925722f84b4d03f62a53e5ceefb02b04a31f7ce1b8ca23f0bc4fb",
+    "criterion_source": "https://github.com/hodge-computer/sextics/discussions/127#discussioncomment-20635659",
+    "criterion_post_sha256": "75e228033b3a7fbdf3719136509ea364ff98e21b98a50ac5985bb38f2ff26d00",
+    "scope": "PR 379 names Ben Burns for the elliptic criterion and primitive. The linked post lists Ben Diamond and Alexander “Ben” Burns as coauthors."
+  },
+  "workflow_runs_at_submitted_head": [
+    {
+      "name": "Publish accepted solve",
+      "url": "https://github.com/hodge-computer/sextics/actions/runs/52188480139",
+      "conclusion": "success",
+      "jobs": {
+        "publish": "success"
+      }
+    },
+    {
+      "name": "Solve proposal",
+      "url": "https://github.com/hodge-computer/sextics/actions/runs/52188037598",
+      "conclusion": "success",
+      "jobs": {
+        "Classify and validate proposal": "success",
+        "Provision large AWS runner": "skipped",
+        "Protected proposal verification": "skipped",
+        "Terminate large AWS runner": "skipped"
+      }
+    },
+    {
+      "name": "Large solve recheck",
+      "url": "https://github.com/hodge-computer/sextics/actions/runs/52188037555",
+      "conclusion": "success",
+      "jobs": {
+        "Identify affected large solves": "success",
+        "Provision large AWS runner": "skipped",
+        "Terminate large AWS runner": "skipped",
+        "Recheck affected large solves": "skipped"
+      }
+    },
+    {
+      "name": "Repository build",
+      "url": "https://github.com/hodge-computer/sextics/actions/runs/52188037449",
+      "conclusion": "success",
+      "jobs": {
+        "build": "success",
+        "Build shared Lean library": "skipped",
+        "Lean / ${{ (matrix.instance || 'shared library') }}": "skipped"
+      },
+      "selected_steps": {
+        "Test maintenance routing and credit recording": "success",
+        "Check Lean formatting and style": "success",
+        "Check the book's finite algebraic witnesses": "success",
+        "Build the public release": "success"
+      }
+    }
+  ],
+  "finite_witness_step_configured": [
+    "verify-norm-contact-span.py",
+    "verify-extension-dimensions.py",
+    "verify-hodge-locus-span.py"
+  ],
+  "scope": "Read-only source, CI metadata, catalogue and discussion comparisons. No independent execution of tests, calculations or proofs. Workflow conclusions alone do not establish acceptance.",
+  "discussions": {
+    "reader": "work/read_hodge_discussions.py",
+    "previous_utc": "2026-12-27T23:29:23.933184+00:00",
+    "current_utc": "2026-12-28T00:35:13.695104+00:00",
+    "coverage": [
+      {
+        "discussion": 44,
+        "comments": 17,
+        "replies": 7,
+        "all_pages_fetched": true
+      },
+      {
+        "discussion": 55,
+        "comments": 2,
+        "replies": 5,
+        "all_pages_fetched": true
+      },
+      {
+        "discussion": 56,
+        "comments": 4,
+        "replies": 0,
+        "all_pages_fetched": true
+      },
+      {
+        "discussion": 111,
+        "comments": 2,
+        "replies": 0,
+        "all_pages_fetched": true
+      },
+      {
+        "discussion": 112,
+        "comments": 2,
+        "replies": 0,
+        "all_pages_fetched": true
+      },
+      {
+        "discussion": 113,
+        "comments": 1,
+        "replies": 0,
+        "all_pages_fetched": true
+      },
+      {
+        "discussion": 114,
+        "comments": 1,
+        "replies": 2,
+        "all_pages_fetched": true
+      },
+      {
+        "discussion": 115,
+        "comments": 5,
+        "replies": 3,
+        "all_pages_fetched": true
+      },
+      {
+        "discussion": 116,
+        "comments": 6,
+        "replies": 0,
+        "all_pages_fetched": true
+      },
+      {
+        "discussion": 117,
+        "comments": 6,
+        "replies": 2,
+        "all_pages_fetched": true
+      },
+      {
+        "discussion": 118,
+        "comments": 5,
+        "replies": 3,
+        "all_pages_fetched": true
+      },
+      {
+        "discussion": 119,
+        "comments": 1,
+        "replies": 0,
+        "all_pages_fetched": true
+      },
+      {
+        "discussion": 120,
+        "comments": 8,
+        "replies": 5,
+        "all_pages_fetched": true
+      },
+      {
+        "discussion": 127,
+        "comments": 15,
+        "replies": 5,
+        "all_pages_fetched": true
+      }
+    ],
+    "comments": 75,
+    "replies": 32,
+    "changed_records": 0,
+    "metadata_changes": 0,
+    "comparison": "Compared IDs, timestamps, authors, URLs, parents and thread identities across snapshots. Verified SHA-256 hashes of the UTF-8 bodies against both manifests."
+  },
+  "contribution_tally": [
+    30,
+    1,
+    0
+  ],
+  "upstream_writes": false
+}
