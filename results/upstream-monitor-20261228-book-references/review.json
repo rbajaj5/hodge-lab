@@ -1,0 +1,210 @@
+{
+  "observed_utc": "2026-12-28T17:58:49.456810+00:00",
+  "notebook_parent": "787ed8bf5b5ce633c941c57a017f65b1fbca8946",
+  "notebook_previous": "29fbe21104ee2c1e104f375d7cf603f3e15b65db",
+  "upstream_previous": "d6825503fc2ed98a1d02f01d609947fd0959db42",
+  "upstream_head": "d1f926717f662cc8df2b2c3536772d386df811a0",
+  "comparison": "https://github.com/hodge-computer/sextics/compare/d6825503fc2ed98a1d02f01d609947fd0959db42...d1f926717f662cc8df2b2c3536772d386df811a0",
+  "commits": [
+    "1b3c17374fab7970ba0f611c71f122440041ec5a",
+    "c500cad0e8d6c768ee00af96fa3738374f6509fc",
+    "3733bb7ece10032e8c9bcf48cf735a52c1631d91",
+    "5c9269e12f7a7ac0517df4dcd22b58acaaa41cc5",
+    "cd18276e4055090d0d9b2cc1210fdcce48a35f98",
+    "8e719dd025ffe2e5307c7525e50f23cf16e48f8d",
+    "d1f926717f662cc8df2b2c3536772d386df811a0"
+  ],
+  "changed_paths": 31,
+  "complete_local_and_remote_trees_match": true,
+  "book": {
+    "pr": "https://github.com/hodge-computer/sextics/pull/385",
+    "author": "benediamond",
+    "submission": "8e719dd025ffe2e5307c7525e50f23cf16e48f8d",
+    "merged_at": "2026-12-28T17:29:15Z",
+    "source_scope": "Scanned the 15 numbered chapter source files for level-two numbered headings, statement delimiters and citations. Counted in source order with one counter per numbered section.",
+    "unchanged_numbered_headings": 99,
+    "unique_labels": 288,
+    "kinds": {
+      "definition": 8,
+      "proposition": 59,
+      "remark": 66,
+      "lemma": 33,
+      "theorem": 57,
+      "corollary": 48,
+      "example": 17
+    },
+    "chapter_citation_occurrences": 442,
+    "unresolved_labels": [],
+    "labels": {
+      "surface-fibrations": "Corollary 3.2.6",
+      "threefold-fibrations": "Corollary 3.2.8",
+      "moving-point-criterion": "Corollary 3.3.2",
+      "elliptic-product": "Proposition 3.3.7",
+      "holomorphic-coefficients": "Proposition 3.3.12",
+      "k3-exterior-powers": "Theorem 10.6.1",
+      "cubic-cover-graph": "Example 6.1.1",
+      "polynomial-integration": "Proposition 4.9.1"
+    },
+    "old_reply_reference": "https://github.com/hodge-computer/sextics/blob/main/docs/02-geometric-support.md#elliptic-quotients-of-the-generic-curve",
+    "moved_to": "https://github.com/hodge-computer/sextics/blob/d1f926717f662cc8df2b2c3536772d386df811a0/docs/03-fibrations.md#L429-L459",
+    "instance_citation_only_edits": {
+      "data/cycle-three/solution.md": 172,
+      "data/eight-plane-configuration/why.md": 15,
+      "data/holdout-moving-branch/solution.md": 64,
+      "data/mixed-biweight/solution.md": 28,
+      "data/mixed-polar/solution.md": 114,
+      "data/triple-deck-k3/why.md": 25
+    },
+    "author_report": "Content, validation, link and formula checks, 31 maintenance tests, cycle-three preflight, syntax, whitespace and simulated DOM checks passed locally. Visual browser verification was outstanding in the PR description."
+  },
+  "records": {
+    "instance.rec": {
+      "before": 80,
+      "after": 80,
+      "changes": 0
+    },
+    "acceptance.json": {
+      "before": 66,
+      "after": 66,
+      "changes": 0
+    },
+    "Solution.lean": {
+      "before": 66,
+      "after": 66,
+      "changes": 0
+    },
+    "proof.json": {
+      "before": 0,
+      "after": 0,
+      "changes": 0
+    },
+    "witness.json": {
+      "before": 41,
+      "after": 41,
+      "changes": 0
+    },
+    "provenance.json": {
+      "before": 80,
+      "after": 80,
+      "changes": 0
+    },
+    "why.md": {
+      "before": 80,
+      "after": 80,
+      "changes": 2
+    },
+    "solution.md": {
+      "before": 66,
+      "after": 66,
+      "changes": 4
+    }
+  },
+  "policy": {
+    "additional_watched_pins": 12,
+    "changed": [],
+    "main_pin_changes": [
+      {
+        "path": "CONTRIBUTING.md",
+        "before": "b1a209a930ca15cad3a0e042b47a837edcb46ea7",
+        "after": "004d52532cdd0da2f1e807326e3abfa6e1dcb530"
+      },
+      {
+        "path": "data/eight-plane-configuration/why.md",
+        "before": "628d65b31db4f61de72f0b1fca2455e7b6647447",
+        "after": "a8e52e6def68d5b4e29de209ebcdb81a29d4d46f"
+      },
+      {
+        "path": "data/triple-deck-k3/why.md",
+        "before": "32595b0626d1a87dc9a975fd28bf240d5ae3e371",
+        "after": "54f5ea04525154ef28213505ce65c2920f4a2a5d"
+      }
+    ],
+    "explanation_checker": "https://github.com/hodge-computer/sextics/blob/d1f926717f662cc8df2b2c3536772d386df811a0/scripts/proposals/check-explanation.py#L39-L66"
+  },
+  "published": {
+    "targets": 80,
+    "accepted": 66,
+    "exported_witnesses": 41,
+    "open": 14,
+    "acceptance_changes": 0,
+    "credit_changes": 0,
+    "open_checked": [
+      "klein-coupled-character",
+      "one-reflection-skew"
+    ]
+  },
+  "discussions": {
+    "baseline": "20261228T170137Z",
+    "current": "20261228T175849Z",
+    "threads": [
+      44,
+      55,
+      56,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      127
+    ],
+    "all_pages": true,
+    "comments": 76,
+    "replies": 33,
+    "compared": [
+      "id",
+      "createdAt",
+      "updatedAt",
+      "author",
+      "url",
+      "parent",
+      "thread",
+      "discussion",
+      "body_sha256"
+    ],
+    "unchanged": 109,
+    "changes": 0,
+    "metadata_changes": 0,
+    "body_hash": "SHA-256 of UTF-8 GraphQL body as captured",
+    "linked_records": [
+      {
+        "id": "DC_kwDOVLOOJc4BOv6V",
+        "createdAt": "2026-12-23T01:02:34Z",
+        "updatedAt": "2026-12-26T01:28:23Z",
+        "author": {
+          "login": "benediamond",
+          "name": "Benjamin Diamond"
+        },
+        "url": "https://github.com/hodge-computer/sextics/discussions/127#discussioncomment-20643477",
+        "parent": "DC_kwDOVLOOJc4BOuAL",
+        "thread": "D_kwDOVLOOJc4AqP2y",
+        "discussion": 127,
+        "body_sha256": "32b72b221ec739bf52a8009be1ed36b997a9a7b99ed85a962f7430538f0118b3"
+      },
+      {
+        "id": "DC_kwDOVLOOJc4BPf1w",
+        "createdAt": "2026-12-28T16:01:33Z",
+        "updatedAt": "2026-12-28T16:34:48Z",
+        "author": {
+          "login": "DiamondJM",
+          "name": "Josh Diamond"
+        },
+        "url": "https://github.com/hodge-computer/sextics/discussions/116#discussioncomment-20839792",
+        "parent": "DC_kwDOVLOOJc4BNhw5",
+        "thread": "D_kwDOVLOOJc4AqKTc",
+        "discussion": 116,
+        "body_sha256": "cf10caeaa280444c6add9794cf7a041b15cd7f219d6cca908c67340c7f67f239"
+      }
+    ]
+  },
+  "scope": "Source and discussion comparison only. No proof or attachment review, Lean execution, CI replay, rendering or new protected verification by Hodge Lab.",
+  "tally": {
+    "discussion_contributions": 30,
+    "closed_maintenance_prs": 1,
+    "accepted_authored_solves": 0
+  }
+}

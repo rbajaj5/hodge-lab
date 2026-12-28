@@ -82,3 +82,7 @@ identify who edited a comment. No upstream edit or proof replay occurred.
 ## 28 December 2026 — one point and three forms
 
 [Diamond’s new report](https://github.com/hodge-computer/sextics/discussions/127#discussioncomment-20818671) describes a nonzero projected trace using a single elliptic point. That point would have to recover three forms by varying the holomorphic two-form. The reported pencil obstruction has a critical-point hypothesis, and the 36-monomial comparison fixes a particular ratio. No qualifying point or accepted solve is supplied. [Conditions, earlier sources and limits](upstream-monitor-20261228-skew-trace.md#what-one-point-would-have-to-supply)
+
+## 28 December 2026 — updated source for the holomorphic coefficients
+
+[Diamond’s unchanged reply](https://github.com/hodge-computer/sextics/discussions/127#discussioncomment-20643477) links to an elliptic-quotient heading formerly in §2.2. The current source is [§3.3, Proposition 3.3.12](https://github.com/hodge-computer/sextics/blob/d1f926717f662cc8df2b2c3536772d386df811a0/docs/03-fibrations.md#L429-L459). This is a reference update. The existence of a qualifying point remains open. [Book changes and scope](upstream-monitor-20261228-book-references.md)
