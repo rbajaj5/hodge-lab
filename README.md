@@ -15,6 +15,8 @@ Lean is benched in the current solution-focused batch at the user's direction.
 
 ## Current frontier
 
+**28 December 2026, 07:45 UTC.** Upstream now uses fixed Lean theorem names in `Solution.lean` and has retired `proof.json`. All 66 acceptances and contributor credits are unchanged. [Submission rules and CI coverage](notes/upstream-monitor-20261228-solve-conventions.md)
+
 **28 December 2026, 04:38 UTC.** Diamond reports that one elliptic point would have to recover three prescribed forms for `one-reflection-skew`. No point is supplied and the target remains open. The revised three-deck K3 proof keeps `kejace`’s acceptance. The catalogue remains **66 of 80 accepted**. [Trace criterion, denominator degrees and recheck scope](notes/upstream-monitor-20261228-skew-trace.md)
 
 **28 December 2026, 00:35 UTC.** Upstream now places individual book credits in PR descriptions. PR 379 retains Burns’ moving-point attribution and corrects the ambient space of a hyperplane double cover. Acceptance remains **66 of 80**. [Source changes and verification scope](notes/upstream-monitor-20261227-skew-and-support.md#28-december-2026-book-attribution-and-a-correction)

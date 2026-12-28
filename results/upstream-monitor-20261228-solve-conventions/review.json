@@ -1,0 +1,248 @@
+{
+  "observed_utc": "2026-12-28T07:45:17.745626+00:00",
+  "notebook_parent": "d55a1cc74d1a1de1b69112d930a1088a285e2674",
+  "upstream_previous": "19fef4f577009aee37467884f177ab6f40ab84ea",
+  "upstream_head": "d6825503fc2ed98a1d02f01d609947fd0959db42",
+  "source": "https://github.com/hodge-computer/sextics/commit/d6825503fc2ed98a1d02f01d609947fd0959db42",
+  "comparison": "https://github.com/hodge-computer/sextics/compare/19fef4f577009aee37467884f177ab6f40ab84ea...d6825503fc2ed98a1d02f01d609947fd0959db42",
+  "commits": 2,
+  "changed_paths": 182,
+  "matching_complete_git_and_api_trees": true,
+  "maintenance": {
+    "pr": "https://github.com/hodge-computer/sextics/pull/384",
+    "author": "benediamond",
+    "merged_at": "2026-12-28T07:04:05Z",
+    "submitted_head": "921037c33e17343120cf042cb3a1e394c47dfc1c",
+    "author_report": "43 tests passed and the generated HodgeChecked.lean matched byte for byte for 66 solves including 41 exports. Hodge Lab did not repeat these tests or regenerate Lean."
+  },
+  "published": {
+    "total": 80,
+    "accepted": 66,
+    "with_witness": 41,
+    "without_witness": 25,
+    "open": [
+      "cycle-hesse",
+      "cyclic-triple-residual",
+      "dense-rational",
+      "diagonal-permutation",
+      "eight-plane-configuration",
+      "fourth-conic",
+      "klein-coupled-character",
+      "one-reflection-skew",
+      "polarized-k3-remainder",
+      "quadratic-cubic-pullback",
+      "rank-one-biquartic",
+      "reflection-coupled-residual",
+      "reflection-k3-swap",
+      "short-power-presentation"
+    ],
+    "new_acceptances": 0,
+    "credit_changes": 0
+  },
+  "comparisons": {
+    "data_folder_files": {
+      "instance.rec": {
+        "before": 80,
+        "after": 80,
+        "changed_including_additions_or_removals": 0
+      },
+      "acceptance.json": {
+        "before": 66,
+        "after": 66,
+        "changed_including_additions_or_removals": 66
+      },
+      "proof.json": {
+        "before": 66,
+        "after": 0,
+        "changed_including_additions_or_removals": 66
+      },
+      "Solution.lean": {
+        "before": 66,
+        "after": 66,
+        "changed_including_additions_or_removals": 0
+      },
+      "witness.json": {
+        "before": 41,
+        "after": 41,
+        "changed_including_additions_or_removals": 0
+      },
+      "provenance.json": {
+        "before": 80,
+        "after": 80,
+        "changed_including_additions_or_removals": 0
+      },
+      "presentation.json": {
+        "before": 80,
+        "after": 80,
+        "changed_including_additions_or_removals": 0
+      },
+      "why.md": {
+        "before": 80,
+        "after": 80,
+        "changed_including_additions_or_removals": 0
+      },
+      "solution.md": {
+        "before": 66,
+        "after": 66,
+        "changed_including_additions_or_removals": 1
+      }
+    },
+    "changed_lean_paths": 0,
+    "retained_changed_json": 95,
+    "only_removed_top_level_field": "schemaVersion",
+    "groups": {
+      "acceptance": 66,
+      "slice_divisor": 26,
+      "catalogue": 1,
+      "docs_index": 1,
+      "solve_policy": 1
+    },
+    "old_manifest_matches": {
+      "Submission.certificate": 66,
+      "Submission.witness": 41
+    },
+    "old_manifest_ids_equal_current_Solution_folders_and_acceptance_ids": true,
+    "changed_explanation": "data/quadric-contact-residual/solution.md",
+    "scope": "Git blob identity, parsed JSON field comparison, path sets and source review. No Lean execution, proof audit, rendering or research by Hodge Lab."
+  },
+  "hashes": {
+    "algorithm": "SHA-256 of UTF-8 JSON, sorted keys, compact separators, ensure_ascii=False, no final newline. Keys are instance folder IDs except where noted.",
+    "acceptances_after_removing_old_schemaVersion": "d75d15ae31af436af1a806c7c4f30b147482cf71edc86a36c69f12331fa7924d",
+    "accepted_ids_sorted": "12019bf0a20b9a35ae8d8fe5b1427a6ae05c72e1a68caffe96efb008bd1d0695",
+    "witnessexport_ids_sorted": "a557d41f0b5304ebe5e6dab3eb9dc9547f617cea774adfa8c47d4ed58c3eb1e2",
+    "all_95_new_json_records_by_path": "b98881a897e7e80ddcb87ef3138223bb4c2aac2ba2f9fe3f43b2e736101eb4b0",
+    "instance_rec_git_blobs": "24e4098530ff60d4602161adeb89bc5616cb57cea3493e9ff74375540c13e2c9",
+    "Solution_lean_git_blobs": "a213056d9f3ef257eadb0da9bc829901913a0af975cc95a0da73177ec39fd5e5",
+    "witness_json_git_blobs": "6ecc4d65f040b5954cfa9c1aa0f9bc4b0cfbb60b591a993301f2e35fae07351f"
+  },
+  "policy": {
+    "watched": 12,
+    "changed": [
+      {
+        "path": ".github/solve-policy.json",
+        "before": "b20b96fe2bfa27b109b75c2698ae6b9953c06bc5",
+        "after": "fa63cd28e298896116ed6dbf0b49dd375eaca093"
+      },
+      {
+        "path": ".github/workflows/solve-proposal.yml",
+        "before": "bbaade7016fb73e46b33458fb95b21ad65eadb75",
+        "after": "8df67ce6add74871770f1f3d445611908c459ca0"
+      },
+      {
+        "path": "scripts/proposals/sandbox.py",
+        "before": "d9bb29e5e23bd285703039338e16eda6f9d12f1e",
+        "after": "96bf129b94e61de02524bb487a2915a2a99f6790"
+      },
+      {
+        "path": "scripts/check-library.py",
+        "before": "1a953ae5c7dde2801be1c28a9e93e64e46c0270a",
+        "after": "1efd051c27579d44babddba196d0622ba3b68e9b"
+      },
+      {
+        "path": "MAINTAINING.md",
+        "before": "ec989339547425d96704dc8ac8b0c7d0fdae1dbe",
+        "after": "26ea5cafc88efb9939488a232c3a5de98e0f7d7a"
+      },
+      {
+        "path": "scripts/discord-alerts.py",
+        "before": "9d99400b62b663664bb596729cb83b3802c1bf00",
+        "after": "192047d9bcc286a4795cfe4f805193d76c972e5c"
+      }
+    ],
+    "source": "https://github.com/hodge-computer/sextics/blob/d6825503fc2ed98a1d02f01d609947fd0959db42/.github/solve-policy.json",
+    "limits_changed": false
+  },
+  "workflows": [
+    {
+      "name": "Publish accepted solve",
+      "url": "https://github.com/hodge-computer/sextics/actions/runs/52244625581",
+      "conclusion": "success",
+      "event": "pull_request_target",
+      "head_sha": "921037c33e17343120cf042cb3a1e394c47dfc1c",
+      "jobs": {
+        "publish": "success"
+      }
+    },
+    {
+      "name": "Solve proposal",
+      "url": "https://github.com/hodge-computer/sextics/actions/runs/52224986494",
+      "conclusion": "success",
+      "event": "pull_request_target",
+      "head_sha": "921037c33e17343120cf042cb3a1e394c47dfc1c",
+      "jobs": {
+        "Classify and validate proposal": "success",
+        "Protected proposal verification": "skipped",
+        "Provision large AWS runner": "skipped",
+        "Terminate large AWS runner": "skipped"
+      }
+    },
+    {
+      "name": "Large solve recheck",
+      "url": "https://github.com/hodge-computer/sextics/actions/runs/52224986611",
+      "conclusion": "success",
+      "event": "pull_request_target",
+      "head_sha": "921037c33e17343120cf042cb3a1e394c47dfc1c",
+      "jobs": {
+        "Identify affected large solves": "success",
+        "Provision large AWS runner": "skipped",
+        "Recheck affected large solves": "skipped",
+        "Terminate large AWS runner": "skipped"
+      }
+    },
+    {
+      "name": "Repository build",
+      "url": "https://github.com/hodge-computer/sextics/actions/runs/52224986376",
+      "conclusion": "success",
+      "event": "pull_request",
+      "head_sha": "921037c33e17343120cf042cb3a1e394c47dfc1c",
+      "total_jobs": 69,
+      "successful_jobs": 69,
+      "successful_recheck_steps": 67,
+      "application_ids_equal_accepted_ids": true,
+      "shared_library_recheck_job": 161535551132
+    }
+  ],
+  "ci_scope": "GitHub job and step metadata for PR 384. Repository build rechecks covered the shared library and all 66 accepted IDs. Protected proposal verification and the large recheck skipped. Publication workflow success alone does not establish a new acceptance.",
+  "discussions": {
+    "baseline": "20261228T064617Z",
+    "current": "20261228T074517Z",
+    "threads": [
+      44,
+      55,
+      56,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      127
+    ],
+    "all_pages": true,
+    "top_level": 76,
+    "replies": 32,
+    "changed_records": 0,
+    "changed_metadata": 0,
+    "compared": [
+      "id",
+      "createdAt",
+      "updatedAt",
+      "author",
+      "url",
+      "parent",
+      "thread",
+      "discussion",
+      "body_sha256"
+    ],
+    "records_sha256": "9d80284b179dd1c1d00fa7dd5b2dbe8585fa90aee017552cd16a206626fdf4f3"
+  },
+  "tally": {
+    "discussion_contributions": 30,
+    "closed_maintenance_prs": 1,
+    "accepted_authored_solves": 0
+  }
+}
