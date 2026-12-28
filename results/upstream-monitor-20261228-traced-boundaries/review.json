@@ -1,0 +1,158 @@
+{
+  "observed_utc": "2026-12-28T22:04:13.203130+00:00",
+  "notebook_parent": "35aa0c5114b952cb7593522ceb776e6d4d4934ae",
+  "upstream_previous": "d1f926717f662cc8df2b2c3536772d386df811a0",
+  "upstream_head": "68093e14875e9ab1c3510f9f7bd4f52ccf2f562d",
+  "comparison": "https://github.com/hodge-computer/sextics/compare/d1f926717f662cc8df2b2c3536772d386df811a0...68093e14875e9ab1c3510f9f7bd4f52ccf2f562d",
+  "commits": [
+    "0706bf84de26aa4383d67da4e8457978eb78e398",
+    "d506816366e4943645a269cd89b9235257437b70",
+    "68093e14875e9ab1c3510f9f7bd4f52ccf2f562d"
+  ],
+  "changed_paths": {
+    "docs/03-fibrations.md": {
+      "previous_blob": "2b238dfc665c453c1e75d0c852a8992a8eb462cf",
+      "current_blob": "ee988ef6d1253e5bb24f08191255c70c90af7c31"
+    },
+    "docs/04-explicit-constructions.md": {
+      "previous_blob": "705dd188a52779602d34834cb3094e70c9c537a1",
+      "current_blob": "c2b6c08338f538c6162a215995c663406cb24760"
+    },
+    "docs/05-variation.md": {
+      "previous_blob": "74d6cfa0c9c582e4532a7f65097448202c7c9c62",
+      "current_blob": "ce389478afc1ed7405fc418dc24588b2578b7bcf"
+    }
+  },
+  "complete_git_and_api_trees_match": true,
+  "book": {
+    "pr": "https://github.com/hodge-computer/sextics/pull/386",
+    "author": "benediamond",
+    "submitted_head": "d506816366e4943645a269cd89b9235257437b70",
+    "merged_at": "2026-12-28T21:43:13Z",
+    "labels": {
+      "genus-four-projection": {
+        "statement": "Theorem 3.5.1",
+        "path": "docs/03-fibrations.md",
+        "line": 614
+      },
+      "genus-four-products": {
+        "statement": "Corollary 3.5.2",
+        "path": "docs/03-fibrations.md",
+        "line": 704
+      },
+      "fixed-pair-trace": {
+        "statement": "Remark 3.5.3",
+        "path": "docs/03-fibrations.md",
+        "line": 726
+      },
+      "one-certificate": {
+        "statement": "Corollary 5.2.1",
+        "path": "docs/05-variation.md",
+        "line": 98
+      }
+    },
+    "previous_numbers_preserved_in_changed_chapters": true,
+    "method": "Counted statement delimiters in each numbered section of the three Markdown sources at both commits.",
+    "reported_checks": "Benjamin Diamond reports local content and record checks, links and formula rendering, and git diff --check. Hodge Lab did not rerun these."
+  },
+  "records": {
+    "instance.rec": {
+      "before": 80,
+      "after": 80,
+      "changes": 0
+    },
+    "acceptance.json": {
+      "before": 66,
+      "after": 66,
+      "changes": 0
+    },
+    "Solution.lean": {
+      "before": 66,
+      "after": 66,
+      "changes": 0
+    },
+    "proof.json": {
+      "before": 0,
+      "after": 0,
+      "changes": 0
+    },
+    "witness.json": {
+      "before": 41,
+      "after": 41,
+      "changes": 0
+    },
+    "provenance.json": {
+      "before": 80,
+      "after": 80,
+      "changes": 0
+    },
+    "why.md": {
+      "before": 80,
+      "after": 80,
+      "changes": 0
+    },
+    "solution.md": {
+      "before": 66,
+      "after": 66,
+      "changes": 0
+    }
+  },
+  "policy": {
+    "watched": 12,
+    "changed": [],
+    "other_pin_count": 311,
+    "other_pin_changes": []
+  },
+  "published": {
+    "targets": 80,
+    "accepted": 66,
+    "exported_witnesses": 41,
+    "open": 14,
+    "acceptance_changes": 0,
+    "credit_changes": 0
+  },
+  "discussions": {
+    "baseline": "20261228T210442Z",
+    "current": "20261228T220413Z",
+    "threads": [
+      44,
+      55,
+      56,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      127
+    ],
+    "all_pages": true,
+    "comments": 76,
+    "replies": 33,
+    "compared": [
+      "id",
+      "createdAt",
+      "updatedAt",
+      "author",
+      "url",
+      "parent",
+      "thread",
+      "discussion",
+      "body_sha256"
+    ],
+    "unchanged": 109,
+    "changes": 0,
+    "metadata_changes": 0,
+    "body_hash": "SHA-256 of UTF-8 GraphQL body as captured"
+  },
+  "scope": "Hodge Lab compared source trees, numbered statements, target and acceptance records, policy and discussion snapshots. No proof verification, Lean runs, site rendering or upstream communication.",
+  "tally": {
+    "discussion_contributions": 30,
+    "closed_maintenance_prs": 1,
+    "accepted_authored_solves": 0
+  }
+}

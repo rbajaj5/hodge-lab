@@ -76,3 +76,7 @@ The [contributor guide](https://github.com/hodge-computer/sextics/blob/a69948830
 ## 28 December 2026 — revised three-deck clearing
 
 The degree-5,814 entry above describes the earlier program. In [PR 381](https://github.com/hodge-computer/sextics/pull/381) that degree belongs to the path factor. The new guide describes a degree-75,592 common denominator before final extraction. [The current comparison](upstream-monitor-20261228-skew-trace.md#denominator-degrees-and-atlas-status) also covers the two holdout guides. These degrees refer to specific choices and leave the original acceptance records intact.
+
+## 28 December 2026 — scope of the generic certificate
+
+**22:04 UTC.** The monomial above was the choice in the earlier source. [Corollary 5.2.1](https://github.com/hodge-computer/sextics/blob/68093e14875e9ab1c3510f9f7bd4f52ccf2f562d/docs/05-variation.md#L96-L113) now permits any fixed nonzero odd sextic over the algebraic numbers. The generic hypothesis remains. [The updated note](upstream-monitor-20261228-traced-boundaries.md) also distinguishes the genus-four trace criterion from sufficiency of the 240 contact differences.

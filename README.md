@@ -15,6 +15,8 @@ Lean is benched in the current solution-focused batch at the user's direction.
 
 ## Current frontier
 
+**28 December 2026, 22:04 UTC.** Diamond’s one-certificate criterion now allows any fixed nonzero odd sextic over the algebraic numbers. It still requires a certificate on the geometric generic member. All 66 acceptances are unchanged. [Generic scope, genus-four test and critical-degree limits](notes/upstream-monitor-20261228-traced-boundaries.md)
+
 **28 December 2026, 17:58 UTC.** The book corrects the Hessian grading, K3 normalization and Weierstrass corner equations. The elliptic-quotient argument cited in #127 moved to Proposition 3.3.12. All 66 acceptances are unchanged. [Corrections and current references](notes/upstream-monitor-20261228-book-references.md)
 
 **28 December 2026, 17:01 UTC.** Josh Diamond reports that four of fourteen individual character classes survive a degree-seven test modulo 1009 for coupled Klein. The full system failed at four points on one curve. The target remains open. [What the two tests cover](notes/upstream-monitor-20261228-klein-degree-seven.md)
