@@ -1,0 +1,109 @@
+{
+  "upstream": "8d14c89b7d19f5c8b79a2b813032ac75c409dee9",
+  "notebook_parent": "7582c6e1766ea18569952aa11aedf784b2994dba",
+  "checkpoint": 199,
+  "discussion_read_utc": "2026-12-30T12:39:31.712284+00:00",
+  "discussion_records": [
+    {
+      "number": 127,
+      "url": "https://github.com/hodge-computer/sextics/discussions/127",
+      "top_level": 16,
+      "replies": 5,
+      "all_pages": true,
+      "matched_baseline": true,
+      "records_sha256": "4103cb0c2ad9fdfdf6292ea19a696f3880d410197f7d09131157472cf95d503d"
+    },
+    {
+      "number": 116,
+      "url": "https://github.com/hodge-computer/sextics/discussions/116",
+      "top_level": 6,
+      "replies": 1,
+      "all_pages": true,
+      "matched_baseline": true,
+      "records_sha256": "3b0df0b6c08f20841b32c198794a93bbff2f3cd683e84d2a1fada8695211a7d3"
+    }
+  ],
+  "discussion_hash_method": "UTF-8 compact JSON, keys sorted, unescaped Unicode, records sorted by id. Entries include id, url, author, updatedAt and body_sha256.",
+  "sources": "results/skew-moving-20261230/sources.json",
+  "targets": [
+    {
+      "path": "data/one-reflection-skew/instance.rec",
+      "git_blob": "2eb2d72427b8cca49a49029c930fe4aa88b81720",
+      "sha256": "c6621c8845addf857ed30726f86449d5ea3310c7609641db9e326f9b85f10fbd"
+    },
+    {
+      "path": "data/klein-coupled-character/instance.rec",
+      "git_blob": "f80ebc9fff5245ba258e6cd9fa1f601060ffc616",
+      "sha256": "ccd0a28623a349a1fa8ade959cb9339923bb575399b5cf7a19ea5392eb230da0"
+    }
+  ],
+  "geometry": {
+    "tests": [
+      "lines",
+      "zero"
+    ],
+    "python": "3.12.10",
+    "sympy": "1.14.0",
+    "pyyaml": "6.0.3",
+    "replay_matched": true,
+    "scope": "Symbolic identities only. Geometric exclusions depend on the cited draft."
+  },
+  "klein": {
+    "order": [
+      "hessian",
+      "opposite",
+      "triples",
+      "zero_block",
+      "check_diagonal",
+      "check_reverse",
+      "cubic",
+      "mixed",
+      "mixed_four",
+      "reuse"
+    ],
+    "python": "3.11.9",
+    "python_flint": "0.9.0",
+    "sympy": "1.14.0",
+    "fresh_replay_matched": true,
+    "mixed_excluded": 8080,
+    "mixed_undecided": 8289,
+    "open_five": 58,
+    "scope": "Degree seven modulo the sextic. The smaller supports also use the preceding pure results."
+  },
+  "figures": {
+    "script": "figures.py",
+    "matplotlib": "3.10.8",
+    "numpy": "2.4.2"
+  },
+  "sha256_lf": {
+    "results/skew-two-20261230/checks.json": "4dabdad6960b63e2147aaeb067b335252995c154c4471b1b138f8bc1c2cc06e8",
+    "results/skew-two-20261230/zero.json": "4cbc85515f44a6061d53627be00d2ca080da52cff86b44e858a5e36483dc2ce9",
+    "results/skew-two-20261230/figures.py": "7ca855a29f604f572183e39f2bc3e60d5d1d8b7d67518292e23eabd6f6a8fd99",
+    "results/skew-two-20261230/lines.py": "bccd97f6fc106fffd0beed4e0e33247e70db2e2b9285db7fdaa1eb5681fd6b1d",
+    "results/skew-two-20261230/zero.py": "59c659f1b86f1dead6e888bfecb5eb04fe989c6d3e7b711ddbbcd5b97bbe22e2",
+    "results/klein-mixed-20261230/hessian.py": "16b3eab41ce7d9343f41ba86d87e233af84c91e539fa6471351b6e549c94b827",
+    "results/klein-mixed-20261230/hessian.json": "36da67d743ea21a6b1cccf91ad697e9c5f0e99125da53d214a7b43deee087633",
+    "results/klein-mixed-20261230/opposite.py": "2005873c4880fc7316d50ccfc19e2cae4c36a319cecc1a1c485c75938eb296c6",
+    "results/klein-mixed-20261230/opposite.json": "0317246b15480a50de1e864457d7a0b44953907ebe65de5b1f21c7a229cae5a7",
+    "results/klein-mixed-20261230/triples.py": "83c9fcf8dfd752ae84f7e39914daab2ccf4a1c2e0ee5b10e2e6ce37998a21009",
+    "results/klein-mixed-20261230/triples.json": "b455f4e579b96bc044bac09e7c2ecc2ed9fda4675d6274a2d500e709daf7a6cc",
+    "results/klein-mixed-20261230/zero_block.py": "11673becafcc2f0861a3f221f2f988f86a1292f10c82fe42bf5104468f97b26d",
+    "results/klein-mixed-20261230/zero_block.json": "b5b37bdc520960e03a8e848795ec7747995b01af450ccf7f27f49566f5fd25b7",
+    "results/klein-mixed-20261230/check_diagonal.py": "aa850094434a6790b45e09d08f4b3ce6bfa22b6aea27bc8231c3bfae5478b55c",
+    "results/klein-mixed-20261230/check_diagonal.json": "5d798d0c742f5995f13758fdee211d50a21ff2b0fa6cedc1518cbc7895664e7b",
+    "results/klein-mixed-20261230/check_reverse.py": "fd1c917452e81479326ab266810f5fa88555abed7de007bc30d535b757ea0866",
+    "results/klein-mixed-20261230/check_reverse.json": "52e94b97acc05908203ffbc8b3ca1a4cab0d9ac25d2fe29900987c3aa4729ac8",
+    "results/klein-mixed-20261230/cubic.py": "5b004beea49df62d40d0820d5fbda58d724dac19e8c59cd198a9880b4e0de491",
+    "results/klein-mixed-20261230/cubic.json": "16e111f4c49cc09e6c16ab5fbecf6bcbe41447b9faf311fca20edac1fdf1cdf0",
+    "results/klein-mixed-20261230/mixed.py": "fa606d921f6b4bab4480aa2b4dc39f867ffd219f681dc6fdccabbee1f262a4b1",
+    "results/klein-mixed-20261230/mixed.json": "1f245a4a1ca23389d978f7dcedbd9e234e9a14fd8ca8fd065ee4c565b60a12c5",
+    "results/klein-mixed-20261230/mixed_four.py": "5d819dd76f124469634a52d7c60f962a717f4784ed031853230a55c888ba47bd",
+    "results/klein-mixed-20261230/mixed_four.json": "9616fb5de19229d24f3c7f13ffd43fb9d5e2ef8d64f3c75b297035ddf76101d1",
+    "results/klein-mixed-20261230/reuse.py": "30f420bb5502780346856fd7a4da727fcba3fcd477f4ed60c22c7c9ba5da3c45",
+    "results/klein-mixed-20261230/reuse.json": "ee360ad8e5198d31917bee7f5cc987d7d178e5b7794390cfe08a3edd0350a637"
+  },
+  "formal_verification": false,
+  "protected_verification": false,
+  "solution_claim": false,
+  "upstream_activity": "read only"
+}

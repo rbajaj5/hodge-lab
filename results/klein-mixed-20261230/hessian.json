@@ -1,0 +1,422 @@
+{
+  "blob": "f80ebc9fff5245ba258e6cd9fa1f601060ffc616",
+  "prime": 1009,
+  "quartic_injective_by_weight": [
+    93,
+    63,
+    49,
+    52,
+    49,
+    52,
+    46,
+    33,
+    49,
+    63,
+    46,
+    63,
+    46,
+    52
+  ],
+  "J14": [
+    {
+      "weight": 1,
+      "columns": 879,
+      "quartic_koszul": 133,
+      "modular_rank": 746,
+      "rational_upper_bound": 746
+    },
+    {
+      "weight": 3,
+      "columns": 868,
+      "quartic_koszul": 152,
+      "modular_rank": 716,
+      "rational_upper_bound": 716
+    },
+    {
+      "weight": 5,
+      "columns": 868,
+      "quartic_koszul": 152,
+      "modular_rank": 716,
+      "rational_upper_bound": 716
+    },
+    {
+      "weight": 7,
+      "columns": 765,
+      "quartic_koszul": 99,
+      "modular_rank": 666,
+      "rational_upper_bound": 666
+    },
+    {
+      "weight": 9,
+      "columns": 879,
+      "quartic_koszul": 133,
+      "modular_rank": 746,
+      "rational_upper_bound": 746
+    },
+    {
+      "weight": 11,
+      "columns": 879,
+      "quartic_koszul": 133,
+      "modular_rank": 746,
+      "rational_upper_bound": 746
+    },
+    {
+      "weight": 13,
+      "columns": 868,
+      "quartic_koszul": 152,
+      "modular_rank": 716,
+      "rational_upper_bound": 716
+    }
+  ],
+  "tests": [
+    {
+      "weight": 2,
+      "variables": 6,
+      "output": 7,
+      "quadrics": 20,
+      "tests": [
+        {
+          "degree": 2,
+          "products": 20,
+          "monomials": 21,
+          "rank": 20
+        },
+        {
+          "degree": 3,
+          "products": 120,
+          "monomials": 56,
+          "rank": 56
+        }
+      ]
+    },
+    {
+      "weight": 3,
+      "variables": 8,
+      "output": 9,
+      "quadrics": 30,
+      "tests": [
+        {
+          "degree": 2,
+          "products": 30,
+          "monomials": 36,
+          "rank": 30
+        },
+        {
+          "degree": 3,
+          "products": 240,
+          "monomials": 120,
+          "rank": 119
+        },
+        {
+          "degree": 4,
+          "products": 1080,
+          "monomials": 330,
+          "rank": 330
+        }
+      ]
+    },
+    {
+      "weight": 4,
+      "variables": 6,
+      "output": 11,
+      "quadrics": 20,
+      "tests": [
+        {
+          "degree": 2,
+          "products": 20,
+          "monomials": 21,
+          "rank": 20
+        },
+        {
+          "degree": 3,
+          "products": 120,
+          "monomials": 56,
+          "rank": 56
+        }
+      ]
+    },
+    {
+      "weight": 5,
+      "variables": 8,
+      "output": 13,
+      "quadrics": 30,
+      "tests": [
+        {
+          "degree": 2,
+          "products": 30,
+          "monomials": 36,
+          "rank": 30
+        },
+        {
+          "degree": 3,
+          "products": 240,
+          "monomials": 120,
+          "rank": 119
+        },
+        {
+          "degree": 4,
+          "products": 1080,
+          "monomials": 330,
+          "rank": 330
+        }
+      ]
+    },
+    {
+      "weight": 6,
+      "variables": 6,
+      "output": 1,
+      "quadrics": 20,
+      "tests": [
+        {
+          "degree": 2,
+          "products": 20,
+          "monomials": 21,
+          "rank": 20
+        },
+        {
+          "degree": 3,
+          "products": 120,
+          "monomials": 56,
+          "rank": 56
+        }
+      ]
+    },
+    {
+      "weight": 7,
+      "variables": 3,
+      "output": 3,
+      "quadrics": 6,
+      "tests": [
+        {
+          "degree": 2,
+          "products": 6,
+          "monomials": 6,
+          "rank": 6
+        }
+      ]
+    },
+    {
+      "weight": 8,
+      "variables": 6,
+      "output": 5,
+      "quadrics": 20,
+      "tests": [
+        {
+          "degree": 2,
+          "products": 20,
+          "monomials": 21,
+          "rank": 20
+        },
+        {
+          "degree": 3,
+          "products": 120,
+          "monomials": 56,
+          "rank": 56
+        }
+      ]
+    },
+    {
+      "weight": 10,
+      "variables": 6,
+      "output": 9,
+      "quadrics": 20,
+      "tests": [
+        {
+          "degree": 2,
+          "products": 20,
+          "monomials": 21,
+          "rank": 20
+        },
+        {
+          "degree": 3,
+          "products": 120,
+          "monomials": 56,
+          "rank": 56
+        }
+      ]
+    },
+    {
+      "weight": 12,
+      "variables": 6,
+      "output": 13,
+      "quadrics": 20,
+      "tests": [
+        {
+          "degree": 2,
+          "products": 20,
+          "monomials": 21,
+          "rank": 20
+        },
+        {
+          "degree": 3,
+          "products": 120,
+          "monomials": 56,
+          "rank": 56
+        }
+      ]
+    },
+    {
+      "weight": 13,
+      "variables": 8,
+      "output": 1,
+      "quadrics": 30,
+      "tests": [
+        {
+          "degree": 2,
+          "products": 30,
+          "monomials": 36,
+          "rank": 30
+        },
+        {
+          "degree": 3,
+          "products": 240,
+          "monomials": 120,
+          "rank": 119
+        },
+        {
+          "degree": 4,
+          "products": 1080,
+          "monomials": 330,
+          "rank": 330
+        }
+      ]
+    }
+  ],
+  "supports": {
+    "counts": [
+      {
+        "size": 2,
+        "total": 91,
+        "excluded": 78,
+        "untested": 13
+      },
+      {
+        "size": 3,
+        "total": 364,
+        "excluded": 330,
+        "untested": 34
+      },
+      {
+        "size": 4,
+        "total": 1001,
+        "excluded": 887,
+        "untested": 114
+      },
+      {
+        "size": 5,
+        "total": 2002,
+        "excluded": 1563,
+        "untested": 439
+      },
+      {
+        "size": 6,
+        "total": 3003,
+        "excluded": 1569,
+        "untested": 1434
+      },
+      {
+        "size": 7,
+        "total": 3432,
+        "excluded": 619,
+        "untested": 2813
+      },
+      {
+        "size": 8,
+        "total": 3003,
+        "excluded": 0,
+        "untested": 3003
+      },
+      {
+        "size": 9,
+        "total": 2002,
+        "excluded": 0,
+        "untested": 2002
+      },
+      {
+        "size": 10,
+        "total": 1001,
+        "excluded": 0,
+        "untested": 1001
+      },
+      {
+        "size": 11,
+        "total": 364,
+        "excluded": 0,
+        "untested": 364
+      },
+      {
+        "size": 12,
+        "total": 91,
+        "excluded": 0,
+        "untested": 91
+      },
+      {
+        "size": 13,
+        "total": 14,
+        "excluded": 0,
+        "untested": 14
+      },
+      {
+        "size": 14,
+        "total": 1,
+        "excluded": 0,
+        "untested": 1
+      }
+    ],
+    "remaining_pairs": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        0,
+        9
+      ],
+      [
+        0,
+        11
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        2,
+        9
+      ],
+      [
+        3,
+        10
+      ],
+      [
+        4,
+        11
+      ],
+      [
+        5,
+        12
+      ],
+      [
+        6,
+        13
+      ],
+      [
+        9,
+        11
+      ]
+    ],
+    "witnesses_sha256": "a2df63d96e358bdbcf4aa1d1501654ed6756d0e85370041b0976c09e2067966d"
+  }
+}

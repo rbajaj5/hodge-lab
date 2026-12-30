@@ -1,0 +1,403 @@
+{
+  "both_characters": [
+    [
+      [
+        7,
+        11,
+        16
+      ],
+      [
+        11,
+        16,
+        7
+      ],
+      [
+        18,
+        7,
+        12
+      ],
+      [
+        4,
+        7,
+        12
+      ],
+      [
+        11,
+        16,
+        7
+      ],
+      [
+        14,
+        4,
+        8
+      ]
+    ],
+    [
+      [
+        22,
+        11,
+        16
+      ],
+      [
+        11,
+        16,
+        23
+      ],
+      [
+        18,
+        25,
+        12
+      ],
+      [
+        18,
+        7,
+        12
+      ],
+      [
+        11,
+        16,
+        23
+      ],
+      [
+        14,
+        21,
+        8
+      ]
+    ],
+    [
+      [
+        22,
+        29,
+        16
+      ],
+      [
+        31,
+        16,
+        23
+      ],
+      [
+        18,
+        25,
+        34
+      ],
+      [
+        18,
+        25,
+        12
+      ],
+      [
+        31,
+        16,
+        23
+      ],
+      [
+        14,
+        21,
+        30
+      ]
+    ]
+  ],
+  "residual_disc": "-X1**2*(27*X1**4 + 54*X1**2*X2**2 - 4*X1*X2**3 + 27*X2**4)",
+  "trace_matrix": "Matrix([[3, 0, 2*p], [0, 2*p, 3*q], [2*p, 3*q, 2*p**2]])",
+  "upstream": "8d14c89b7d19f5c8b79a2b813032ac75c409dee9",
+  "parent": "7582c6e1766ea18569952aa11aedf784b2994dba",
+  "input_blob": "2eb2d72427b8cca49a49029c930fe4aa88b81720",
+  "python": "3.12.10",
+  "sympy": "1.14.0",
+  "pyyaml": "6.0.3",
+  "surface": {
+    "twist": 0,
+    "main": {
+      "degree": 5,
+      "ambient": [
+        40,
+        37,
+        37,
+        23,
+        47,
+        16
+      ],
+      "first_cut": [
+        3,
+        3,
+        0,
+        0,
+        10,
+        0
+      ],
+      "extra_H1": [
+        0,
+        3,
+        3,
+        0,
+        0,
+        10
+      ],
+      "total": [
+        37,
+        37,
+        40,
+        23,
+        37,
+        26
+      ]
+    },
+    "cut4": {
+      "degree": 1,
+      "ambient": [
+        3,
+        3,
+        3,
+        0,
+        3,
+        0
+      ],
+      "first_cut": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "extra_H1": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "total": [
+        3,
+        3,
+        3,
+        0,
+        3,
+        0
+      ]
+    },
+    "cut6": {
+      "degree": -1,
+      "ambient": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "first_cut": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "extra_H1": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "total": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "dimensions": [
+      34,
+      34,
+      37,
+      23,
+      34,
+      26
+    ],
+    "total": 188
+  },
+  "twisted": {
+    "twist": 1,
+    "main": {
+      "degree": 6,
+      "ambient": [
+        63,
+        58,
+        58,
+        39,
+        73,
+        29
+      ],
+      "first_cut": [
+        6,
+        6,
+        1,
+        1,
+        16,
+        0
+      ],
+      "extra_H1": [
+        0,
+        6,
+        6,
+        1,
+        1,
+        16
+      ],
+      "total": [
+        57,
+        58,
+        63,
+        39,
+        58,
+        45
+      ]
+    },
+    "cut4": {
+      "degree": 2,
+      "ambient": [
+        7,
+        7,
+        7,
+        2,
+        8,
+        1
+      ],
+      "first_cut": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "extra_H1": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "total": [
+        7,
+        7,
+        7,
+        2,
+        7,
+        2
+      ]
+    },
+    "cut6": {
+      "degree": 0,
+      "ambient": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "first_cut": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "extra_H1": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "total": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    "dimensions": [
+      49,
+      50,
+      55,
+      37,
+      50,
+      43
+    ],
+    "total": 284
+  },
+  "required": [
+    44,
+    132
+  ],
+  "lines": [
+    {
+      "label": "split velocities",
+      "center": 1,
+      "parameter": "X2",
+      "u": "w**2*(1 - w)*(-w/4 + (1 - w/2)*(X2**2/2 + X2/2 + 1/2))",
+      "v": "w**3*(1 - w)*(-X2*(1 - w/2)*(X2 + 1)/2 + w/8) + 1",
+      "eisenstein": "-(2*X2**2 + 2*X2 - 1)/4",
+      "double_root_derivative": "-36",
+      "discriminant_derivative": "1152",
+      "residual": "(-X2 + x)*(x - 1)*(X2 + x + 1)",
+      "jacobian": "w**4*(2*X2 + 1)*(w - 2)*(w - 1)*(2*X2**2*w**2 - 6*X2**2*w + 4*X2**2 + 2*X2*w**2 - 6*X2*w + 4*X2 - 11*w**2 + 20*w - 8)/32"
+    },
+    {
+      "label": "cyclic residue",
+      "center": 1,
+      "parameter": "X1",
+      "u": "-w**3*(1 - w)/4",
+      "v": "w**3*(1 - w)*(X1*(1 - w/2)/2 + w/8) + 1",
+      "eisenstein": "(2*X1 + 1)/4",
+      "double_root_derivative": "-12*(X1 + 2)",
+      "discriminant_derivative": "384*(X1 + 2)",
+      "residual": "-X1 + x**3",
+      "jacobian": "w**5*(w - 2)*(w - 1)*(4*w - 3)/16"
+    },
+    {
+      "label": "moving vertical limit",
+      "center": 2,
+      "parameter": "h",
+      "u": "(4*w - 4)/w",
+      "v": "X1*w*(w - 2)**2*(w - 1)**2 + h*(w - 2)*(2*w - 2)/w - 2*w + 3",
+      "eisenstein": "4*(h + 1)",
+      "double_root_derivative": "-6*h",
+      "discriminant_derivative": "192*h",
+      "vertical_limit": "x=h",
+      "independence": "u depends only on w and v has pole with nonconstant residue 4h"
+    },
+    {
+      "label": "S3 residue",
+      "center": 1,
+      "parameter": "X1",
+      "u": "w**2*(1 - w)*(X1*X2*(1 - w/2)/2 - w/4)",
+      "v": "w**3*(1 - w)*(X1*(1 - w/2)*(X1**2 + X2**2)/2 + w/8) + 1",
+      "eisenstein": "(2*X1**3 + 2*X1*X2**2 + 1)/4",
+      "double_root_derivative": "-12*(X1**3 + X1*X2**2 + X1*X2 + 2)",
+      "discriminant_derivative": "384*(X1**3 + X1*X2**2 + X1*X2 + 2)",
+      "residual": "-X1**3 - X1*X2**2 - X1*X2*x + x**3",
+      "jacobian": "w**4*(w - 2)*(w - 1)*(14*X1**3*X2*w**2 - 30*X1**3*X2*w + 12*X1**3*X2 + 24*X1**2*w**2 - 18*X1**2*w - 2*X1*X2**3*w**2 + 6*X1*X2**3*w - 4*X1*X2**3 + 8*X2**2*w**2 - 6*X2**2*w + 5*X2*w**2 - 4*X2*w)/32"
+    }
+  ],
+  "critical_alpha_cubed": "-22295/54",
+  "slope_relation": "108*A**2*D*(-B + g**2) + 27*A**2*(4*B*D - C**2) + 18*A*C*(-B + g**2)**2 + 4*B*(-B + g**2)**3 + (-B + g**2)**4",
+  "growth": [
+    16,
+    8
+  ],
+  "scope": "Polynomial, jet and character identities. Geometric deductions in the notes."
+}

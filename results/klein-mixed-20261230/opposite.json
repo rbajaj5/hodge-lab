@@ -1,0 +1,623 @@
+{
+  "blob": "f80ebc9fff5245ba258e6cd9fa1f601060ffc616",
+  "prime": 1009,
+  "opposite": [
+    {
+      "t": 2,
+      "opposite": 9,
+      "output": 7,
+      "variables": 6,
+      "J_columns": 765,
+      "added_opposite": 66,
+      "rank_mod": 693,
+      "rank_Q": 693,
+      "quadrics": 16,
+      "degree": 3,
+      "products": 96,
+      "monomials": 56,
+      "full_rank": 56
+    },
+    {
+      "t": 4,
+      "opposite": 11,
+      "output": 11,
+      "variables": 6,
+      "J_columns": 879,
+      "added_opposite": 66,
+      "rank_mod": 773,
+      "rank_Q": 773,
+      "quadrics": 16,
+      "degree": 3,
+      "products": 96,
+      "monomials": 56,
+      "full_rank": 56
+    },
+    {
+      "t": 6,
+      "opposite": 13,
+      "output": 1,
+      "variables": 6,
+      "J_columns": 879,
+      "added_opposite": 36,
+      "rank_mod": 776,
+      "rank_Q": 776,
+      "quadrics": 16,
+      "degree": 3,
+      "products": 96,
+      "monomials": 56,
+      "full_rank": 56
+    },
+    {
+      "t": 7,
+      "opposite": 0,
+      "output": 3,
+      "variables": 3,
+      "J_columns": 868,
+      "added_opposite": 300,
+      "rank_mod": 773,
+      "rank_Q": 773,
+      "quadrics": 6,
+      "degree": 2,
+      "products": 6,
+      "monomials": 6,
+      "full_rank": 6
+    },
+    {
+      "t": 8,
+      "opposite": 1,
+      "output": 5,
+      "variables": 6,
+      "J_columns": 868,
+      "added_opposite": 66,
+      "rank_mod": 743,
+      "rank_Q": 743,
+      "quadrics": 16,
+      "degree": 3,
+      "products": 96,
+      "monomials": 56,
+      "full_rank": 56
+    },
+    {
+      "t": 10,
+      "opposite": 3,
+      "output": 9,
+      "variables": 6,
+      "J_columns": 879,
+      "added_opposite": 36,
+      "rank_mod": 776,
+      "rank_Q": 776,
+      "quadrics": 16,
+      "degree": 3,
+      "products": 96,
+      "monomials": 56,
+      "full_rank": 56
+    },
+    {
+      "t": 12,
+      "opposite": 5,
+      "output": 13,
+      "variables": 6,
+      "J_columns": 868,
+      "added_opposite": 36,
+      "rank_mod": 746,
+      "rank_Q": 746,
+      "quadrics": 16,
+      "degree": 3,
+      "products": 96,
+      "monomials": 56,
+      "full_rank": 56
+    }
+  ],
+  "off_diagonal": [
+    {
+      "t": 1,
+      "output": 5,
+      "rank_Q": 743,
+      "stacked_Q": 743,
+      "rank_mod": 743,
+      "mod_kernel_dimension": 191,
+      "forced_squares": [
+        3,
+        4,
+        5,
+        7,
+        8,
+        9
+      ],
+      "coordinates": [
+        [
+          0,
+          [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          1,
+          [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          3,
+          [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        [
+          3,
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        [
+          4,
+          [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          4,
+          [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        [
+          4,
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        [
+          5,
+          [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          5,
+          [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        [
+          5,
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "t": 9,
+      "output": 7,
+      "rank_Q": 693,
+      "stacked_Q": 693,
+      "rank_mod": 693,
+      "mod_kernel_dimension": 138,
+      "forced_squares": [
+        3,
+        4,
+        5,
+        7,
+        8,
+        9
+      ],
+      "coordinates": [
+        [
+          0,
+          [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          3,
+          [
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        [
+          3,
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        [
+          4,
+          [
+            0,
+            1,
+            0,
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          4,
+          [
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        [
+          4,
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        [
+          5,
+          [
+            0,
+            1,
+            0,
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          5,
+          [
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        [
+          5,
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ]
+        ]
+      ]
+    },
+    {
+      "t": 11,
+      "output": 11,
+      "rank_Q": 773,
+      "stacked_Q": 773,
+      "rank_mod": 773,
+      "mod_kernel_dimension": 172,
+      "forced_squares": [
+        3,
+        4,
+        5,
+        7,
+        8,
+        9
+      ],
+      "coordinates": [
+        [
+          0,
+          [
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          2,
+          [
+            0,
+            0,
+            2,
+            0,
+            0,
+            0
+          ]
+        ],
+        [
+          3,
+          [
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ]
+        ],
+        [
+          3,
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ]
+        ],
+        [
+          4,
+          [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          4,
+          [
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ]
+        ],
+        [
+          4,
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ]
+        ],
+        [
+          5,
+          [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          5,
+          [
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ]
+        ],
+        [
+          5,
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ]
+        ]
+      ]
+    }
+  ],
+  "combined_counts": [
+    {
+      "size": 2,
+      "total": 91,
+      "isolated": 78,
+      "additional": 7,
+      "remaining": 6
+    },
+    {
+      "size": 3,
+      "total": 364,
+      "isolated": 330,
+      "additional": 24,
+      "remaining": 10
+    },
+    {
+      "size": 4,
+      "total": 1001,
+      "isolated": 887,
+      "additional": 84,
+      "remaining": 30
+    },
+    {
+      "size": 5,
+      "total": 2002,
+      "isolated": 1563,
+      "additional": 304,
+      "remaining": 135
+    },
+    {
+      "size": 6,
+      "total": 3003,
+      "isolated": 1569,
+      "additional": 806,
+      "remaining": 628
+    },
+    {
+      "size": 7,
+      "total": 3432,
+      "isolated": 619,
+      "additional": 1038,
+      "remaining": 1775
+    },
+    {
+      "size": 8,
+      "total": 3003,
+      "isolated": 0,
+      "additional": 427,
+      "remaining": 2576
+    },
+    {
+      "size": 9,
+      "total": 2002,
+      "isolated": 0,
+      "additional": 0,
+      "remaining": 2002
+    },
+    {
+      "size": 10,
+      "total": 1001,
+      "isolated": 0,
+      "additional": 0,
+      "remaining": 1001
+    },
+    {
+      "size": 11,
+      "total": 364,
+      "isolated": 0,
+      "additional": 0,
+      "remaining": 364
+    },
+    {
+      "size": 12,
+      "total": 91,
+      "isolated": 0,
+      "additional": 0,
+      "remaining": 91
+    },
+    {
+      "size": 13,
+      "total": 14,
+      "isolated": 0,
+      "additional": 0,
+      "remaining": 14
+    },
+    {
+      "size": 14,
+      "total": 1,
+      "isolated": 0,
+      "additional": 0,
+      "remaining": 1
+    }
+  ]
+}

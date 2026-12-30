@@ -1,0 +1,110 @@
+{
+  "blob": "f80ebc9fff5245ba258e6cd9fa1f601060ffc616",
+  "prime": 1009,
+  "direct": [
+    {
+      "t": 9,
+      "linear": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "K_by_linear": {
+        "0": [
+          6,
+          48
+        ],
+        "1": [
+          12,
+          48
+        ],
+        "2": [
+          10,
+          48
+        ],
+        "3": [
+          7,
+          36
+        ]
+      },
+      "B_columns": 969,
+      "rank_mod": 375,
+      "quadrics": 7,
+      "products": 35,
+      "monomials": 35,
+      "rank": 35,
+      "rank_Q": 375
+    },
+    {
+      "t": 11,
+      "linear": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "K_by_linear": {
+        "0": [
+          10,
+          48
+        ],
+        "1": [
+          2,
+          58
+        ],
+        "2": [
+          0,
+          102
+        ],
+        "3": [
+          11,
+          58
+        ]
+      },
+      "B_columns": 1432,
+      "rank_mod": 467,
+      "quadrics": 7,
+      "products": 35,
+      "monomials": 35,
+      "rank": 35,
+      "rank_Q": 467
+    }
+  ],
+  "reverse_mod": {
+    "outputs": [
+      {
+        "output": 3,
+        "nuisance_rank": 347,
+        "projected_rank": 117
+      },
+      {
+        "output": 2,
+        "nuisance_rank": 255,
+        "projected_rank": 152
+      }
+    ],
+    "shared_K2": 58,
+    "tensor_rows": 1345,
+    "tensor_cols": 1450,
+    "tensor_rank": 1016,
+    "cubics": 23,
+    "spans": [
+      {
+        "degree": 3,
+        "monomials": 35,
+        "rank": 23
+      },
+      {
+        "degree": 4,
+        "monomials": 70,
+        "rank": 69
+      },
+      {
+        "degree": 5,
+        "monomials": 126,
+        "rank": 126
+      }
+    ]
+  }
+}

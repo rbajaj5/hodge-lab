@@ -1,0 +1,114 @@
+{
+  "blob": "f80ebc9fff5245ba258e6cd9fa1f601060ffc616",
+  "prime": 1009,
+  "midpoint_tests": [
+    {
+      "endpoints": [
+        1,
+        9
+      ],
+      "rank_Q": 719,
+      "rank_mod": 719,
+      "checks": [
+        {
+          "support": [
+            1,
+            5,
+            9
+          ],
+          "t": 5,
+          "quadrics": 29,
+          "degree": 4,
+          "products": 1044,
+          "monomials": 330,
+          "rank": 330
+        },
+        {
+          "support": [
+            1,
+            9,
+            12
+          ],
+          "t": 12,
+          "quadrics": 17,
+          "degree": 3,
+          "products": 102,
+          "monomials": 56,
+          "rank": 56
+        }
+      ]
+    },
+    {
+      "endpoints": [
+        1,
+        11
+      ],
+      "rank_Q": 749,
+      "rank_mod": 749,
+      "checks": [
+        {
+          "support": [
+            1,
+            6,
+            11
+          ],
+          "t": 6,
+          "quadrics": 17,
+          "degree": 3,
+          "products": 102,
+          "monomials": 56,
+          "rank": 56
+        },
+        {
+          "support": [
+            1,
+            11,
+            13
+          ],
+          "t": 13,
+          "quadrics": 29,
+          "degree": 4,
+          "products": 1044,
+          "monomials": 330,
+          "rank": 330
+        }
+      ]
+    },
+    {
+      "endpoints": [
+        9,
+        11
+      ],
+      "rank_Q": 749,
+      "rank_mod": 749,
+      "checks": [
+        {
+          "support": [
+            3,
+            9,
+            11
+          ],
+          "t": 3,
+          "quadrics": 29,
+          "degree": 4,
+          "products": 1044,
+          "monomials": 330,
+          "rank": 330
+        },
+        {
+          "support": [
+            9,
+            10,
+            11
+          ],
+          "t": 10,
+          "quadrics": 17,
+          "degree": 3,
+          "products": 102,
+          "monomials": 56,
+          "rank": 56
+        }
+      ]
+    }
+  ]
+}

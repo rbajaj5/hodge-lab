@@ -1,5 +1,18 @@
 # One-reflection-skew: shared target board
 
+## 30 December 2026 · Two-parameter lines
+
+**Open.** The [run card](research-batch-two-20261230.md) uses the same upstream source as checkpoint 198. We tested unordered triples with a dominant map to the plane of lines. The required output remains a nonzero projected trace.
+
+| Assignment | Receiver and condition | Disposition |
+| --- | --- | --- |
+| Coordinator · [four line constructions](skew-two-20261230.md) | Geometry checker checks descent, separability and character counts | The 44-dimensional top survives projection. The largest joint space for homogeneous directions has dimension 34. [Plot](../results/skew-two-20261230/characters.png) |
+| Geometry checker · [cyclic comparison](skew-cyclic-moments-20261230.md) | Coordinator checks the slope equation and endpoint | The moment obstruction excludes the stated polynomials. A cyclic ordinate does not meet the two-parameter line criterion. |
+| Coordinator · [additional slices](skew-zero-20261230.md) | Geometry checker tests adjunction and the product decomposition | A two-copy estimate for the incidence was rejected. Three copies and removal of trace give 42 in the largest character. The product argument also excludes every exponent at least two in the indicated family. [Plot](../results/skew-two-20261230/zero.png) |
+| Klein lead and checker · [mixed tests](../results/klein-mixed-20261230/README.md) | Coordinator checks replay and sum uniqueness | No support of size at most four survives. [Plot](../results/klein-mixed-20261230/coverage.png) |
+
+For the next skew test, a nonzero normal contribution must still be controlled when the line varies without a stationary point on the chosen surface. Lean remains benched.
+
 ## 30 December 2026 · Moving elliptic points
 
 **Target open.** We tried to recover the prescribed forms on the 24-sheet marking using one moving point. The [new calculation](skew-moving-20261230.md) and [run card](research-batch-20261230.md) record the exact source, failed attempts, limits and the parallel Klein check. Lean remains benched.
