@@ -15,6 +15,8 @@ Lean is benched in the current solution-focused batch at the user's direction.
 
 ## Current frontier
 
+**30 December 2026 · [Moving points and degree seven](notes/research-batch-20261230.md).** On [#127](notes/skew-moving-20261230.md), a cyclic point passes symmetry but fails the three-form test. The residue argument excludes specified families of pencils in every point degree, conditional on Diamond's draft. On [#116](results/klein-septic-20261230/README.md), exact elimination rules out degree-seven denominators in any one of the 14 character spaces over $\mathbf C$. Mixed characters remain open. Neither target is solved.
+
 **28 December 2026, 22:04 UTC.** Diamond’s one-certificate criterion now allows any fixed nonzero odd sextic over the algebraic numbers. It still requires a certificate on the geometric generic member. All 66 acceptances are unchanged. [Generic scope, genus-four test and critical-degree limits](notes/upstream-monitor-20261228-traced-boundaries.md)
 
 **28 December 2026, 17:58 UTC.** The book corrects the Hessian grading, K3 normalization and Weierstrass corner equations. The elliptic-quotient argument cited in #127 moved to Proposition 3.3.12. All 66 acceptances are unchanged. [Corrections and current references](notes/upstream-monitor-20261228-book-references.md)

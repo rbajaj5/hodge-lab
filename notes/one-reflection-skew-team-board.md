@@ -1,5 +1,19 @@
 # One-reflection-skew: shared target board
 
+## 30 December 2026 · Moving elliptic points
+
+**Target open.** We tried to recover the prescribed forms on the 24-sheet marking using one moving point. The [new calculation](skew-moving-20261230.md) and [run card](research-batch-20261230.md) record the exact source, failed attempts, limits and the parallel Klein check. Lean remains benched.
+
+| Assignment | Receiver and criterion | Outcome |
+| --- | --- | --- |
+| Geometry worker · [cyclic descent](skew-cyclic-symmetry-20261230.md) | Coordinator checks the isogeny and tests an equivariant ordinate | Symmetry survives. The third form gives a nonexact residue. |
+| Coordinator · evaluate the marked cubic at fixed and moving parameters | Geometry checker tests all four slopes, both angular orders and the equality case | The specified pencils fail. The change to the other affine chart did not justify a general exclusion. |
+| Coordinator · [local identities](../results/skew-moving-20261230/checks.json) | Integrate only corrected discriminants, derivatives and coefficient reductions | The higher coefficient for the exact pencil confirms the obstruction independently of the first coefficient. [Plot](../results/skew-moving-20261230/residue.png) |
+
+The next construction must escape these local conditions and still give a nonzero trace with a global holomorphic coefficient. An ordinate algebraically independent of its marking translate is one untested direction. The October rational current remains partial. Its residual has not been cancelled by this geometric calculation.
+
+## Archived board · 24 October 2026
+
 Updated 24 October 2026. **Status: bounded batch complete, target open; Lean benched
 at the user's direction.** This instantiates the
 [assured research protocol](assured-research-workflow.md), rather than adding
