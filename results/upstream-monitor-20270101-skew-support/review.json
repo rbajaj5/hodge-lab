@@ -1,0 +1,207 @@
+{
+  "observed_utc": "2027-01-01T16:15:10.513016+00:00",
+  "notebook_parent": "1f435a6e717c1363f6345624e3f2c0904d9bba2f",
+  "upstream_previous": "8d14c89b7d19f5c8b79a2b813032ac75c409dee9",
+  "upstream_head": "8d14c89b7d19f5c8b79a2b813032ac75c409dee9",
+  "source": "https://github.com/hodge-computer/sextics/commit/8d14c89b7d19f5c8b79a2b813032ac75c409dee9",
+  "commits": 0,
+  "source_comparison": {
+    "upstream_head": "8d14c89b7d19f5c8b79a2b813032ac75c409dee9",
+    "prior_head": "8d14c89b7d19f5c8b79a2b813032ac75c409dee9",
+    "previous_notebook": "1f435a6e717c1363f6345624e3f2c0904d9bba2f",
+    "notebook_at_collection": "1f435a6e717c1363f6345624e3f2c0904d9bba2f",
+    "complete": true,
+    "blob_count": 1604,
+    "changed_paths": [],
+    "target_and_policy_pins": 311,
+    "policy": {
+      ".github/solve-policy.json": "fa63cd28e298896116ed6dbf0b49dd375eaca093",
+      ".github/workflows/solve-proposal.yml": "8df67ce6add74871770f1f3d445611908c459ca0",
+      ".github/workflows/repository-build.yml": "bb8b9cdca9c49f28b812f7eb25e8d8b47d2afeae",
+      "scripts/proposals/sandbox.py": "96bf129b94e61de02524bb487a2915a2a99f6790",
+      "scripts/check-library.py": "1efd051c27579d44babddba196d0622ba3b68e9b",
+      "formal/LEAN_GUIDELINES.md": "96c7fbbfdb688be6dc64f0f96f8b34b3f5b6737a",
+      "formal/TECHNIQUES.md": "dc5e77ecb1b915f8ae80f5e589c2d011e4a40f50",
+      ".github/workflows/large-recheck.yml": "3bc7751a80302d3c8279edae0c4957b369f49645",
+      ".github/scripts/ec2-runner.py": "a34e348b4a242930a57c58677b8d94ec1591f8e2",
+      "infra/aws/README.md": "7af7a8c590fa2296dc0d18e4eb18380d19197a54",
+      "MAINTAINING.md": "ca1a6534bee0d8ec48584df3725086c5bcf90b2c",
+      "scripts/discord-alerts.py": "192047d9bcc286a4795cfe4f805193d76c972e5c"
+    },
+    "record_counts": {
+      "instance.rec": {
+        "before": 80,
+        "after": 80,
+        "changes": 0
+      },
+      "acceptance.json": {
+        "before": 66,
+        "after": 66,
+        "changes": 0
+      },
+      "proof.json": {
+        "before": 0,
+        "after": 0,
+        "changes": 0
+      },
+      "Solution.lean": {
+        "before": 66,
+        "after": 66,
+        "changes": 0
+      },
+      "witness.json": {
+        "before": 41,
+        "after": 41,
+        "changes": 0
+      },
+      "provenance.json": {
+        "before": 80,
+        "after": 80,
+        "changes": 0
+      },
+      "presentation.json": {
+        "before": 80,
+        "after": 80,
+        "changes": 0
+      },
+      "why.md": {
+        "before": 80,
+        "after": 80,
+        "changes": 0
+      },
+      "solution.md": {
+        "before": 66,
+        "after": 66,
+        "changes": 0
+      }
+    },
+    "open_targets": [
+      "cycle-hesse",
+      "cyclic-triple-residual",
+      "dense-rational",
+      "diagonal-permutation",
+      "eight-plane-configuration",
+      "fourth-conic",
+      "klein-coupled-character",
+      "one-reflection-skew",
+      "polarized-k3-remainder",
+      "quadratic-cubic-pullback",
+      "rank-one-biquartic",
+      "reflection-coupled-residual",
+      "reflection-k3-swap",
+      "short-power-presentation"
+    ]
+  },
+  "discussions": {
+    "baseline": "20270101T012916Z",
+    "snapshot": "20270101T161510Z",
+    "threads": [
+      44,
+      55,
+      56,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      127
+    ],
+    "before": {
+      "comments": 76,
+      "replies": 33
+    },
+    "after": {
+      "comments": 77,
+      "replies": 33
+    },
+    "all_pages_fetched": true,
+    "fields_compared": [
+      "discussion",
+      "thread",
+      "id",
+      "parent",
+      "createdAt",
+      "updatedAt",
+      "url",
+      "author",
+      "body_sha256"
+    ],
+    "unchanged": 109,
+    "added": [
+      {
+        "id": "DC_kwDOVLOOJc4BQEA8",
+        "url": "https://github.com/hodge-computer/sextics/discussions/127#discussioncomment-20987964",
+        "createdAt": "2027-01-01T16:07:47Z",
+        "updatedAt": "2027-01-01T16:07:47Z",
+        "author": {
+          "login": "benediamond",
+          "name": "Benjamin Diamond"
+        },
+        "body_sha256": "3c1fea26ee0177fbd6bafa81099a621097a160e118492889337a4469444931b3"
+      }
+    ],
+    "edited": [],
+    "removed": [],
+    "metadata_changes": [
+      {
+        "discussion": 127,
+        "field": "updatedAt",
+        "before": "2026-12-28T04:30:23Z",
+        "after": "2027-01-01T16:07:48Z"
+      }
+    ]
+  },
+  "attachments": {
+    "skew-support.zip": {
+      "url": "https://github.com/user-attachments/files/37082508/skew-support.zip",
+      "bytes": 39934,
+      "sha256": "f8687585d93f6f11b1e1954f301a704f14ce17c1d90bd3dfc2591c94c2c953fb"
+    },
+    "skew-support.pdf": {
+      "url": "https://github.com/user-attachments/files/37082506/skew-support.pdf",
+      "bytes": 323527,
+      "sha256": "d235a6431c1da54beb1ebd3c996ba813409bab5f9e186200b4b8e90e78aaee03"
+    }
+  },
+  "target": {
+    "id": "one-reflection-skew",
+    "instance_blob": "2eb2d72427b8cca49a49029c930fe4aa88b81720",
+    "accepted": false,
+    "published_acceptances": 66,
+    "instances": 80
+  },
+  "author_report": {
+    "scope": "Research note for review. No certificate supplied.",
+    "degree_minimum": 8,
+    "degree_minimum_simultaneous_deck_and_both_signs": 9,
+    "unrestricted_degree_eight": "open",
+    "linear_test": "Nonzero module map for some exceptional divisors and orders. Testing generators covers all degrees for fixed data.",
+    "moving_point": "An extension of the slope field alone is insufficient. A second independent elliptic factor on the geometric generic surface fiber of the point field is necessary.",
+    "generator_tests_skew_zero": 6,
+    "acknowledgment": {
+      "page": 24,
+      "handles": [
+        "rbajaj5",
+        "kejace",
+        "fqlx",
+        "benediamond"
+      ],
+      "scope": "Discussion work motivating the two tests. No individual result assigned."
+    }
+  },
+  "notebook_checks": [
+    "Compared full Git tree blob maps and matched the saved catalogue and policy pins.",
+    "Recomputed UTF-8 body hashes and compared comment and reply identities, dates, parents and thread metadata.",
+    "Read selected PDF sections, source attribution and supplement logs. Checked attachment hashes."
+  ],
+  "supplement_executed": false,
+  "independent_proof_review": false,
+  "protected_verification": false,
+  "upstream_mutations": false,
+  "contribution_delta": 0
+}

@@ -86,3 +86,7 @@ identify who edited a comment. No upstream edit or proof replay occurred.
 ## 28 December 2026 — updated source for the holomorphic coefficients
 
 [Diamond’s unchanged reply](https://github.com/hodge-computer/sextics/discussions/127#discussioncomment-20643477) links to an elliptic-quotient heading formerly in §2.2. The current source is [§3.3, Proposition 3.3.12](https://github.com/hodge-computer/sextics/blob/d1f926717f662cc8df2b2c3536772d386df811a0/docs/03-fibrations.md#L429-L459). This is a reference update. The existence of a qualifying point remains open. [Book changes and scope](upstream-monitor-20261228-book-references.md)
+
+## 1 January 2027 — a test for the point’s field
+
+[Diamond’s January note](https://github.com/hodge-computer/sextics/discussions/127#discussioncomment-20987964) reports that a finite extension of the slope field alone cannot suffice, even for a point using all marking coordinates. Under the reported criterion, two parameters moving a triple on the elliptic curve do not establish a second independent elliptic factor on the geometric generic surface fiber. Page 24 acknowledges rbajaj5 alongside kejace, fqlx and benediamond for discussion work motivating the tests. [Linear test, degree bounds and verification scope](upstream-monitor-20270101-skew-support.md)

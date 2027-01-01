@@ -44,3 +44,7 @@ The [Lean conclusion](https://github.com/hodge-computer/sextics/blob/19fef4f5770
 Separate protected proposal verification and large-solve rechecks skipped on both heads. Diamond’s local replay, axiom, determinant and rendering checks remain author-reported. We compared sources, records and CI metadata. We did not run proofs, mathematical scripts or rendering. Historical protected receipts remain tied to the original submissions.
 
 The [previous pin](https://github.com/hodge-computer/sextics/commit/a69948830cff669855ab2a48fa4bfb27cf701c7c) and current pin differ by 14 commits. Both complete Git trees matched the retrieved trees. All statements, acceptances, proof manifests, witnesses, provenance records and discussion mappings match. The maintenance and techniques guides changed while solve-policy and verification workflow pins stayed fixed. All 107 earlier comments and replies across the 14 threads match, including their timestamps and UTF-8 body hashes. The one new top-level post brings the total to 76 comments and 32 replies. No upstream communication or contribution occurred.
+
+## 1 January 2027 follow-up
+
+[Diamond’s subsequent note](upstream-monitor-20270101-skew-support.md) reports a necessary second elliptic factor on the geometric generic surface fiber of the point’s own field. This restricts the possible covers in the December criterion. No successful point is known from the report.
