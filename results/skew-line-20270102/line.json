@@ -1,0 +1,50 @@
+{
+  "instance_blob": "2eb2d72427b8cca49a49029c930fe4aa88b81720",
+  "prime": 101,
+  "sections": [
+    {
+      "shift": 0,
+      "rows": 1820,
+      "columns": 1140,
+      "rank": 1140
+    },
+    {
+      "shift": 1,
+      "rows": 1820,
+      "columns": 1140,
+      "rank": 1140
+    }
+  ],
+  "weights": [
+    {
+      "a": "x",
+      "top": "6*I*E*x**5 + t**6",
+      "both_derivatives_nonzero": true
+    },
+    {
+      "a": "t - x",
+      "top": "-6*I*E*x**5 + t**6",
+      "both_derivatives_nonzero": true
+    }
+  ],
+  "central": [
+    0,
+    0,
+    100,
+    -400
+  ],
+  "shifted": [
+    {
+      "h": 5,
+      "s": -5,
+      "z": -1,
+      "kappa": -15
+    },
+    {
+      "h": 10,
+      "s": -2310,
+      "z": -252,
+      "kappa": -11880
+    }
+  ]
+}
