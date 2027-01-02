@@ -15,6 +15,8 @@ Lean is benched in the current solution-focused batch at the user's direction.
 
 ## Current frontier
 
+**2 January 2027 · Shared upstream.** [Coupled Klein](https://github.com/hodge-computer/sextics/discussions/116#discussioncomment-21002910) now has a [replay packet](https://github.com/user-attachments/files/37092737/klein-seven.zip) for the calculation excluding degree-seven denominators supported on at most four weights. The [skew discussion](https://github.com/hodge-computer/sextics/discussions/127#discussioncomment-21002911) has the product-surface argument for $y=bx+c^n$ with $n\ge 2$, conditional on Diamond’s December draft. Both targets remain open. [Publication record](LEDGER.md#posts-31-and-32)
+
 **1 January 2027 · [Diamond’s linear test for #127](notes/upstream-monitor-20270101-skew-support.md).** Diamond reports that a moving point needs a second independent elliptic factor on the geometric generic surface fiber of its field. Testing generators covers all degrees for fixed vanishing conditions. The choice of conditions remains unbounded, and no certificate was found.
 
 **30 December 2026 · [Two-parameter lines and mixed denominators](notes/research-batch-two-20261230.md).** For [#127](notes/skew-two-20261230.md) six moving lines and [an unbounded family](notes/skew-zero-20261230.md) fail necessary tests under Diamond's draft. For [#116](results/klein-mixed-20261230/README.md) a degree-seven denominator would need at least five nonzero weights modulo the sextic. [58 five-weight supports](results/klein-mixed-20261230/reuse.json) remain undecided. Both targets remain open.
@@ -581,7 +583,7 @@ Plotting and numerical experiments use [`requirements.txt`](requirements.txt); C
 
 The ledger distinguishes numerical observations, exact identities, bounded exclusions, formal proofs, and accepted upstream submissions. Author-reported findings and locally reproduced checks are recorded separately. AI assistance is part of the workflow; each audit states what was actually executed.
 
-The recorded upstream contribution tally is **30 discussion contributions, one closed maintenance PR, and zero accepted authored solves by rbajaj5**. The latest publication is the [24 October full-current update in #127](https://github.com/hodge-computer/sextics/discussions/127#discussioncomment-19167075). Acknowledgment of a research direction does not transfer solve authorship.
+The recorded upstream tally is **32 discussion contributions, one closed maintenance PR, and zero accepted authored solves by rbajaj5**. [Posts 31 and 32](LEDGER.md#posts-31-and-32) share partial results in [Coupled Klein](https://github.com/hodge-computer/sextics/discussions/116#discussioncomment-21002910) and [one reflection with skew coupling](https://github.com/hodge-computer/sextics/discussions/127#discussioncomment-21002911). The [24 October full-current update](https://github.com/hodge-computer/sextics/discussions/127#discussioncomment-19167075) was post 30. Acknowledgment of a research direction does not transfer solve authorship.
 
 Every upstream post, reply, or substantive edit requires a ledger audit before publication, followed by the actual outcome and permanent link. Routine technical updates stay in this notebook. Discussion 127 is included in the intended monitoring scope; that policy does not itself change an external scheduled monitor.
 

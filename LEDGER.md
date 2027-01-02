@@ -7515,3 +7515,16 @@ This audit covers two distinct top-level discussion updates by rbajaj5. The [sna
 * [Skew draft](results/discussion-publication-20270102/comment-127.md) for [discussion 127](https://github.com/hodge-computer/sextics/discussions/127). The [product-surface argument](notes/skew-zero-20261230.md) specializes the December draft of Benjamin Diamond on the sheet where both b and r vanish. It applies his product obstruction and the Diamond–Burns criterion. The tangential derivative test stops at exponent one. This is a conditional application for moving triples on the elliptic curve, distinct from the projective line rulings of checkpoint 200 and our October denominator and current tests.
 
 Both drafts disclose OpenAI Codex assistance. No solve, independent human review, Lean verification or protected replay is claimed. Push and read back this audit before sharing. Confirm the author, body, location and permanent link after publication. The tally at audit time remains **30 discussion contributions, one closed maintenance PR, zero accepted authored solves**.
+
+### Checkpoint 202 — 2 January 2027, 03:07 UTC · verified publication
+
+The [checkpoint 201 audit](https://github.com/rbajaj5/hodge-lab/commit/e56fa1ed0c004e239ece2e76107de89f6aff61a7) was pushed and read back before either comment. The following entries continue the [Posts index](#posts). All earlier dated tallies remain historical.
+
+#### Posts 31 and 32
+
+31. **2 January 2027, 03:06:09 UTC · [Coupled Klein · degree-seven supports](https://github.com/hodge-computer/sextics/discussions/116#discussioncomment-21002910).** The computation excludes all supports with at most four nonzero weights modulo the sextic. The 58 undecided five-sets remain candidates for further tests. The [public replay archive](https://github.com/user-attachments/files/37092737/klein-seven.zip) includes all 13 checks. [Published text](results/discussion-publication-20270102/published-116.md)
+32. **2 January 2027, 03:06:11 UTC · [One reflection · moving lines on the skew sextic](https://github.com/hodge-computer/sextics/discussions/127#discussioncomment-21002911).** The product surface on the sheet $b=r=0$ obstructs the family $y=bx+c^n$ for integers $n\ge 2$, conditional on Diamond’s December draft. The normal derivative of the slope survives. The argument leaves $n=1$ open. [Published text](results/discussion-publication-20270102/published-127.md)
+
+[Readback receipt](results/discussion-publication-20270102/publication-outcome.json). Both top-level comments matched the audited drafts after filling the attachment link and normalizing line endings. We verified the rbajaj5 author, discussion IDs, bodies and permalinks individually and in full thread reads. No other records changed. Before posting, the attachment downloaded from the signed-in preview. After posting, the anonymous download also matched the audited 62,799 bytes. Both comments credit earlier work and disclose Codex assistance.
+
+**Current tally through 2 January 2027, 03:06 UTC** — **32 discussion contributions, one closed maintenance PR, zero accepted authored solves**. The two additions are partial results. No PR, upstream code change, protected verification or acceptance followed from posting them. Future upstream publication still requires a separate prior pushed audit and subsequent readback.
