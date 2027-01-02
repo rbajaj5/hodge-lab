@@ -172,3 +172,20 @@ pairs in the seven square outputs. The separate exponent calculation confirmed
 the 58 exclusions and the four broader square reductions by rank drops. The
 remaining 248 supports enter the next test as unresolved inputs. No Lean or
 publication credit follows from either handoff.
+
+## 2 January 2027 · simultaneous high contacts
+
+The geometry handoff reduced the interpolation test to projected multiplication.
+The algebra check required full multiplicities and control of the coefficient
+ideal at associated primes. The [combined proof](../results/skew-higher-20270102/proof.md)
+uses both. The [incidence computation](../results/skew-higher-20270102/directions.json)
+verifies the sufficient condition at the all-ones point for all five coordinate
+sections. The exceptional line through the other vertex fails that condition.
+Several points or configurations with a fourfold incidence remain possible
+directions. [Curve centers](../results/skew-higher-20270102/curves.md) use
+the earlier auxiliary divisor test separately.
+
+The [Klein calculation](../results/klein-nine-20270102/README.md) consumed
+the earlier list of 248 sets, retaining opposite-parity collisions. The next
+unresolved layer consists of 107 eleven-sets. The 187 total survivors are
+undecided inputs only. Both extracted computational packets replayed.
