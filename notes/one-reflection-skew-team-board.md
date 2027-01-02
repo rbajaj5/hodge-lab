@@ -189,3 +189,19 @@ The [Klein calculation](../results/klein-nine-20270102/README.md) consumed
 the earlier list of 248 sets, retaining opposite-parity collisions. The next
 unresolved layer consists of 107 eleven-sets. The 187 total survivors are
 undecided inputs only. Both extracted computational packets replayed.
+
+## 2 January 2027 · several ordinary points
+
+The geometry argument [lifts corrections over a projected point or line](../results/skew-multiple-20270102/multi.md).
+The algebra check [replaces the incidence hypothesis](../results/skew-multiple-20270102/exception.md)
+on the exceptional pencil. The [explicit triple](../results/skew-multiple-20270102/vertices.md)
+uses both inputs, including a check of the plane test in both orders. The
+[joining-line experiment](../results/skew-multiple-20270102/jets.md) moves both
+points onto the sixfold line itself. There the coprimality argument no longer
+applies, and the finite jet test left the all-degree question unresolved.
+
+For [Klein](../results/klein-eleven-20270102/README.md), the previous 107
+eleven-sets and 80 larger sets led to a reduction from all 120 coordinates.
+A separate symbolic construction and exact rank test confirmed all 261
+deletions. The earlier four-weight argument applies at every leaf. Further
+support enumeration at degree seven is redundant under these checks.

@@ -1,0 +1,71 @@
+{
+  "audited_utc": "2027-01-02T04:45:50.856616+00:00",
+  "lab_base": "d1eadeace1d550c6297f97c83c68aba704e28f03",
+  "research_base": "d4f05e00cd85521ffc9470ba0c31a119b041f1de",
+  "sextics": "8d14c89b7d19f5c8b79a2b813032ac75c409dee9",
+  "scope": "Two continuations. Normalized degree seven exclusion on Coupled Klein, multi-point interpolation on skew. Neither is an accepted solve.",
+  "replies": {
+    "116": {
+      "parent_url": "https://github.com/hodge-computer/sextics/discussions/116#discussioncomment-21002910",
+      "parent_id": "DC_kwDOVLOOJc4BQHqe",
+      "parent_body_sha256": "e9e9e8932728f3ea464a5e09372a8c1cd70fcfecc0fcf3888d740fd10143c85a",
+      "discussion": "D_kwDOVLOOJc4AqKTc",
+      "draft_sha256": "9543e812e1593ba41b425ae8bd050f6012d4764297969fb70505753ebfe3aceb",
+      "operation": "reply",
+      "status": "audited, pending",
+      "read_utc": "2027-01-02T04:26:52.312110+00:00",
+      "thread_records": 10,
+      "records_sha256": "b456e2d0713275bab83d5496f693668d658b5b25ce17359ba986f1b31fd70fce",
+      "zip": "klein-septic-bound.zip",
+      "zip_sha256": "7ad596606ec4c749fc8071f49de00d6793084ef6ec2d1a10f3922409838017a2",
+      "bytes": 9922,
+      "extracted_replay_matches": true
+    },
+    "127": {
+      "parent_url": "https://github.com/hodge-computer/sextics/discussions/127#discussioncomment-20987964",
+      "parent_id": "DC_kwDOVLOOJc4BQEA8",
+      "parent_body_sha256": "66f17455670cfcbea0ac6ef9564d3496b337407ea5b25f15c63198727272912e",
+      "discussion": "D_kwDOVLOOJc4AqP2y",
+      "draft_sha256": "4770863d3060334a1dab187c4ed3fc865b3d7c127ea19684754907740b1780ef",
+      "operation": "reply",
+      "status": "audited, pending",
+      "read_utc": "2027-01-02T04:26:52.312110+00:00",
+      "thread_records": 25,
+      "records_sha256": "6358de3c7f872a56ce93c9e5effd7beeaa3d032d03e37bc56c9f2778390b89fd",
+      "zip": "skew-points.zip",
+      "zip_sha256": "78af71d30f048972a4681e8937fd92795c61e243c7bc70673f892b40f8f35495",
+      "bytes": 31542,
+      "extracted_replay_matches": true
+    }
+  },
+  "normalization": "UTF-8, LF, outer whitespace stripped for body hashes. Substitute only the checked GitHub attachment URL.",
+  "extracted_runs": {
+    "pencil": {
+      "matched": true,
+      "seconds": 2.47,
+      "archive_sha256": "78af71d30f048972a4681e8937fd92795c61e243c7bc70673f892b40f8f35495"
+    },
+    "secant": {
+      "matched": true,
+      "seconds": 36.61,
+      "archive_sha256": "78af71d30f048972a4681e8937fd92795c61e243c7bc70673f892b40f8f35495"
+    },
+    "eleven": {
+      "matched": true,
+      "seconds": 41.69,
+      "archive_sha256": "7ad596606ec4c749fc8071f49de00d6793084ef6ec2d1a10f3922409838017a2"
+    },
+    "verify": {
+      "matched": true,
+      "seconds": 40.89,
+      "archive_sha256": "7ad596606ec4c749fc8071f49de00d6793084ef6ec2d1a10f3922409838017a2"
+    }
+  },
+  "previous_replay_116": {
+    "link": "https://github.com/user-attachments/files/37092737/klein-seven.zip",
+    "sha256": "e5d338258425007921e6232ac9e17db3963ad5900aa2436dda447e4b51f809f9",
+    "bytes": 62799,
+    "verified": "2027-01-02T03:06:25.369545+00:00",
+    "phase": "published"
+  }
+}
