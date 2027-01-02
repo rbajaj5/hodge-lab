@@ -155,3 +155,20 @@ a rational primitive, global clearing and the legal certificate remain
 separate obligations unless actually established. Publishing uses the existing
 ledger-first and verified-readback policy. This board changes coordination;
 it makes no new contribution or mathematical claim.
+
+## 2 January 2027 · branch orders and point jets
+
+The [run card](../results/skew-linear-20270102/README.md) records the current
+pins. Geometry supplied an interpolation criterion. Algebra checked the
+ambient minors at exceptional and strict primes and used a signed coefficient
+on the branch to derive the [order restriction](../results/skew-linear-20270102/orders.md).
+The test lead used both rows on two-point data. The first grid left only
+branch multiples or zero at total weight twelve, so the second grid tested
+shorter jets as well. The Fermat control detected a rank increase. No skew
+case did. The next construction needs to evade the auxiliary divisor bound.
+
+The [Klein check](../results/klein-five-20270102/README.md) used all unordered
+pairs in the seven square outputs. The separate exponent calculation confirmed
+the 58 exclusions and the four broader square reductions by rank drops. The
+remaining 248 supports enter the next test as unresolved inputs. No Lean or
+publication credit follows from either handoff.

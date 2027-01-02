@@ -15,6 +15,8 @@ Lean is benched in the current solution-focused batch at the user's direction.
 
 ## Current frontier
 
+**2 January 2027 · [Linear divisor tests](results/skew-linear-20270102/README.md) and [Coupled Klein](results/klein-five-20270102/README.md).** The [new order criterion](results/skew-linear-20270102/orders.md) requires a tight prime with positive branch order divisible by six. No rank increase appeared in 291 two-point cases. A Klein septic needs at least nine weights. The checks exclude all 58 previously undecided five-sets and leave 248 possible supports overall. Both instances remain open. [Search figure](results/skew-linear-20270102/search.png)
+
 **2 January 2027 · Shared upstream.** [Coupled Klein](https://github.com/hodge-computer/sextics/discussions/116#discussioncomment-21002910) now has a [replay packet](https://github.com/user-attachments/files/37092737/klein-seven.zip) for the calculation excluding degree-seven denominators supported on at most four weights. The [skew discussion](https://github.com/hodge-computer/sextics/discussions/127#discussioncomment-21002911) has the product-surface argument for $y=bx+c^n$ with $n\ge 2$, conditional on Diamond’s December draft. Both targets remain open. [Publication record](LEDGER.md#posts-31-and-32)
 
 **1 January 2027 · [Diamond’s linear test for #127](notes/upstream-monitor-20270101-skew-support.md).** Diamond reports that a moving point needs a second independent elliptic factor on the geometric generic surface fiber of its field. Testing generators covers all degrees for fixed vanishing conditions. The choice of conditions remains unbounded, and no certificate was found.
