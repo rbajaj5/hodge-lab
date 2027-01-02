@@ -1,0 +1,223 @@
+{
+  "blob": "f80ebc9fff5245ba258e6cd9fa1f601060ffc616",
+  "prime": 1009,
+  "results": [
+    {
+      "weight": 1,
+      "initial": {
+        "nuisance_rank": 1168,
+        "quadrics": 66,
+        "verified": 13
+      },
+      "doublets": {
+        "02": {
+          "nuisance_rank": 1051,
+          "quadrics": 42,
+          "linear_rank": 13,
+          "reduced_nuisance": 583,
+          "test": {
+            "variables": 4,
+            "relation_degree": 2,
+            "relations": 10,
+            "degree": 3,
+            "full_rank": 20
+          }
+        },
+        "12": {
+          "nuisance_rank": 1051,
+          "quadrics": 46,
+          "linear_rank": 11,
+          "reduced_nuisance": 835,
+          "test": {
+            "variables": 6,
+            "relation_degree": 2,
+            "relations": 16,
+            "degree": 3,
+            "full_rank": 56
+          }
+        }
+      },
+      "diagonal": {
+        "nuisance_rank": 973,
+        "quadrics": 34,
+        "Y1": {
+          "variables": 5,
+          "relation_degree": 2,
+          "relations": 7,
+          "degree": 3,
+          "full_rank": 35
+        },
+        "Y2": {
+          "variables": 5,
+          "relation_degree": 2,
+          "relations": 7,
+          "degree": 3,
+          "full_rank": 35
+        }
+      },
+      "residual": {
+        "nuisance_rank": 670,
+        "Y0": {
+          "variables": 5,
+          "relation_degree": 2,
+          "relations": 8,
+          "degree": 3,
+          "full_rank": 35
+        }
+      }
+    },
+    {
+      "weight": 9,
+      "initial": {
+        "nuisance_rank": 1004,
+        "quadrics": 68,
+        "verified": 13
+      },
+      "doublets": {
+        "02": {
+          "nuisance_rank": 887,
+          "quadrics": 44,
+          "linear_rank": 13,
+          "reduced_nuisance": 499,
+          "test": {
+            "variables": 4,
+            "relation_degree": 2,
+            "relations": 10,
+            "degree": 3,
+            "full_rank": 20
+          }
+        },
+        "12": {
+          "nuisance_rank": 885,
+          "quadrics": 48,
+          "linear_rank": 11,
+          "reduced_nuisance": 709,
+          "test": {
+            "variables": 6,
+            "relation_degree": 2,
+            "relations": 16,
+            "degree": 3,
+            "full_rank": 56
+          }
+        }
+      },
+      "diagonal": {
+        "nuisance_rank": 810,
+        "quadrics": 37,
+        "Y1": {
+          "variables": 5,
+          "relation_degree": 2,
+          "relations": 7,
+          "degree": 3,
+          "full_rank": 35
+        },
+        "Y2": {
+          "variables": 5,
+          "relation_degree": 2,
+          "relations": 7,
+          "degree": 3,
+          "full_rank": 35
+        }
+      },
+      "residual": {
+        "nuisance_rank": 553,
+        "Y0": {
+          "variables": 5,
+          "relation_degree": 2,
+          "relations": 8,
+          "degree": 3,
+          "full_rank": 35
+        }
+      }
+    },
+    {
+      "weight": 11,
+      "initial": {
+        "nuisance_rank": 1172,
+        "quadrics": 59,
+        "verified": 12
+      },
+      "doublets": {
+        "01": {
+          "nuisance_rank": 1109,
+          "quadrics": 27,
+          "linear_rank": 8,
+          "reduced_nuisance": 1038,
+          "test": {
+            "variables": 9,
+            "relation_degree": 2,
+            "relations": 15,
+            "degree": 5,
+            "full_rank": 1287
+          }
+        },
+        "02": {
+          "nuisance_rank": 1106,
+          "quadrics": 27,
+          "linear_rank": 8,
+          "reduced_nuisance": 1035,
+          "test": {
+            "variables": 9,
+            "relation_degree": 2,
+            "relations": 15,
+            "degree": 5,
+            "full_rank": 1287
+          }
+        },
+        "12": {
+          "nuisance_rank": 1108,
+          "quadrics": 31,
+          "linear_rank": 11,
+          "reduced_nuisance": 961,
+          "test": {
+            "variables": 6,
+            "relation_degree": 2,
+            "relations": 16,
+            "degree": 3,
+            "full_rank": 56
+          }
+        }
+      },
+      "tangent": {
+        "koszul": 195,
+        "auxiliary": 1,
+        "kernel": 185
+      },
+      "diagonal": {
+        "nuisance_rank": 966,
+        "quadrics": 21,
+        "Y0": {
+          "variables": 5,
+          "relation_degree": 2,
+          "relations": 6,
+          "degree": 4,
+          "full_rank": 70
+        }
+      },
+      "residual": {
+        "Y1": {
+          "outside_rank": 707,
+          "shared_rank": 930,
+          "test": {
+            "variables": 5,
+            "relation_degree": 3,
+            "relations": 30,
+            "degree": 4,
+            "full_rank": 70
+          }
+        },
+        "Y2": {
+          "outside_rank": 709,
+          "shared_rank": 928,
+          "test": {
+            "variables": 5,
+            "relation_degree": 3,
+            "relations": 30,
+            "degree": 4,
+            "full_rank": 70
+          }
+        }
+      }
+    }
+  ]
+}

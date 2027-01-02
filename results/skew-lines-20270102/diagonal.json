@@ -1,0 +1,117 @@
+{
+  "instance_blob": "2eb2d72427b8cca49a49029c930fe4aa88b81720",
+  "prime": 101,
+  "sections": [
+    {
+      "shift": 0,
+      "rows": 1820,
+      "columns": 1140,
+      "rank": 1140
+    },
+    {
+      "shift": 1,
+      "rows": 1820,
+      "columns": 1140,
+      "rank": 1140
+    }
+  ],
+  "weights": [
+    {
+      "a": "x",
+      "top": "6*I*E*x**5 + t**6",
+      "both_derivatives_nonzero": true
+    },
+    {
+      "a": "t - x",
+      "top": "-6*I*E*x**5 + t**6",
+      "both_derivatives_nonzero": true
+    }
+  ],
+  "central": [
+    0,
+    0,
+    100,
+    -400
+  ],
+  "shifted": [
+    {
+      "h": 5,
+      "s": -5,
+      "z": -1,
+      "kappa": -15,
+      "det": 1750
+    },
+    {
+      "h": 10,
+      "s": -2310,
+      "z": -252,
+      "kappa": -11880,
+      "det": 4951056825
+    }
+  ],
+  "sqrt_minus_one": 10,
+  "height_plane": "E=x+2b+3e",
+  "affine_N": [
+    1,
+    2,
+    3
+  ],
+  "triple": {
+    "0": {
+      "degree": 13,
+      "rows": 136,
+      "columns": 105,
+      "rank": 105
+    },
+    "1": {
+      "degree": 13,
+      "rows": 136,
+      "columns": 105,
+      "rank": 105
+    },
+    "2": {
+      "degree": 13,
+      "rows": 136,
+      "columns": 105,
+      "rank": 105
+    },
+    "3": {
+      "degree": 13,
+      "rows": 136,
+      "columns": 105,
+      "rank": 105
+    }
+  },
+  "U5": {
+    "0": {
+      "degree": 16,
+      "rows": 199,
+      "columns": 153,
+      "rank": 153
+    },
+    "5": {
+      "degree": 16,
+      "rows": 199,
+      "columns": 153,
+      "rank": 153
+    },
+    "10": {
+      "degree": 16,
+      "rows": 199,
+      "columns": 153,
+      "rank": 153
+    }
+  },
+  "affine_rank": {
+    "oblique": {
+      "0": 60,
+      "6": 60,
+      "12": 60
+    },
+    "vertex": {
+      "0": 60,
+      "6": 60,
+      "12": 60
+    }
+  }
+}

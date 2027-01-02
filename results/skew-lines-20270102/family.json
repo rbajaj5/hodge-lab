@@ -1,0 +1,330 @@
+{
+  "instance_blob": "2eb2d72427b8cca49a49029c930fe4aa88b81720",
+  "prime": 107,
+  "rho": 23,
+  "sections": [
+    {
+      "shift": "0",
+      "rows": 1820,
+      "columns": 1140,
+      "rank": 1140
+    },
+    {
+      "shift": "-X0 + X1",
+      "rows": 1820,
+      "columns": 1140,
+      "rank": 1140
+    },
+    {
+      "shift": "-23*X0 + Y0 + Y1",
+      "rows": 1820,
+      "columns": 1140,
+      "rank": 1140
+    }
+  ],
+  "cubic": "-45*l**2*t**2*(l*t + 1)**3/4",
+  "height_plane": "E=x+2B+3D",
+  "affine_N": [
+    1,
+    2,
+    3
+  ],
+  "projections": [
+    {
+      "slope": 1,
+      "contact": "t**2",
+      "triple": [
+        {
+          "degree": 13,
+          "rows": 136,
+          "columns": 105,
+          "rank": 105
+        },
+        {
+          "degree": 13,
+          "rows": 136,
+          "columns": 105,
+          "rank": 105
+        },
+        {
+          "degree": 13,
+          "rows": 136,
+          "columns": 105,
+          "rank": 105
+        },
+        {
+          "degree": 13,
+          "rows": 136,
+          "columns": 105,
+          "rank": 105
+        }
+      ],
+      "top": {
+        "degree": 17,
+        "rows": 224,
+        "columns": 171,
+        "rank": 171
+      },
+      "affine_rank": 60
+    },
+    {
+      "slope": 1,
+      "contact": "(-B + t)**2",
+      "triple": [
+        {
+          "degree": 13,
+          "rows": 136,
+          "columns": 105,
+          "rank": 105
+        },
+        {
+          "degree": 13,
+          "rows": 136,
+          "columns": 105,
+          "rank": 105
+        },
+        {
+          "degree": 13,
+          "rows": 136,
+          "columns": 105,
+          "rank": 105
+        },
+        {
+          "degree": 13,
+          "rows": 136,
+          "columns": 105,
+          "rank": 105
+        }
+      ],
+      "top": {
+        "degree": 17,
+        "rows": 224,
+        "columns": 171,
+        "rank": 171
+      },
+      "affine_rank": 60
+    },
+    {
+      "slope": 1,
+      "contact": "(-B + t)*(-D - E + t)",
+      "triple": [
+        {
+          "degree": 13,
+          "rows": 136,
+          "columns": 105,
+          "rank": 105
+        },
+        {
+          "degree": 13,
+          "rows": 136,
+          "columns": 105,
+          "rank": 105
+        },
+        {
+          "degree": 13,
+          "rows": 136,
+          "columns": 105,
+          "rank": 105
+        },
+        {
+          "degree": 13,
+          "rows": 136,
+          "columns": 105,
+          "rank": 105
+        }
+      ],
+      "top": {
+        "degree": 17,
+        "rows": 224,
+        "columns": 171,
+        "rank": 171
+      },
+      "affine_rank": 60
+    },
+    {
+      "slope": 1,
+      "contact": "t*(-B + t)",
+      "triple": [
+        {
+          "degree": 13,
+          "rows": 136,
+          "columns": 105,
+          "rank": 105
+        },
+        {
+          "degree": 13,
+          "rows": 136,
+          "columns": 105,
+          "rank": 105
+        },
+        {
+          "degree": 13,
+          "rows": 136,
+          "columns": 105,
+          "rank": 105
+        },
+        {
+          "degree": 13,
+          "rows": 136,
+          "columns": 105,
+          "rank": 105
+        }
+      ],
+      "top": {
+        "degree": 17,
+        "rows": 224,
+        "columns": 171,
+        "rank": 171
+      },
+      "affine_rank": 60
+    },
+    {
+      "slope": 2,
+      "contact": "t**2",
+      "triple": [
+        {
+          "degree": 13,
+          "rows": 136,
+          "columns": 105,
+          "rank": 105
+        },
+        {
+          "degree": 13,
+          "rows": 136,
+          "columns": 105,
+          "rank": 105
+        },
+        {
+          "degree": 13,
+          "rows": 136,
+          "columns": 105,
+          "rank": 105
+        },
+        {
+          "degree": 13,
+          "rows": 136,
+          "columns": 105,
+          "rank": 105
+        }
+      ],
+      "top": {
+        "degree": 17,
+        "rows": 224,
+        "columns": 171,
+        "rank": 171
+      },
+      "affine_rank": 60
+    },
+    {
+      "slope": 2,
+      "contact": "(-B + t)**2",
+      "triple": [
+        {
+          "degree": 13,
+          "rows": 136,
+          "columns": 105,
+          "rank": 105
+        },
+        {
+          "degree": 13,
+          "rows": 136,
+          "columns": 105,
+          "rank": 105
+        },
+        {
+          "degree": 13,
+          "rows": 136,
+          "columns": 105,
+          "rank": 105
+        },
+        {
+          "degree": 13,
+          "rows": 136,
+          "columns": 105,
+          "rank": 105
+        }
+      ],
+      "top": {
+        "degree": 17,
+        "rows": 224,
+        "columns": 171,
+        "rank": 171
+      },
+      "affine_rank": 60
+    },
+    {
+      "slope": 2,
+      "contact": "(-B + t)*(-D - E + t)",
+      "triple": [
+        {
+          "degree": 13,
+          "rows": 136,
+          "columns": 105,
+          "rank": 105
+        },
+        {
+          "degree": 13,
+          "rows": 136,
+          "columns": 105,
+          "rank": 105
+        },
+        {
+          "degree": 13,
+          "rows": 136,
+          "columns": 105,
+          "rank": 105
+        },
+        {
+          "degree": 13,
+          "rows": 136,
+          "columns": 105,
+          "rank": 105
+        }
+      ],
+      "top": {
+        "degree": 17,
+        "rows": 224,
+        "columns": 171,
+        "rank": 171
+      },
+      "affine_rank": 60
+    },
+    {
+      "slope": 2,
+      "contact": "t*(-B + t)",
+      "triple": [
+        {
+          "degree": 13,
+          "rows": 136,
+          "columns": 105,
+          "rank": 105
+        },
+        {
+          "degree": 13,
+          "rows": 136,
+          "columns": 105,
+          "rank": 105
+        },
+        {
+          "degree": 13,
+          "rows": 136,
+          "columns": 105,
+          "rank": 105
+        },
+        {
+          "degree": 13,
+          "rows": 136,
+          "columns": 105,
+          "rank": 105
+        }
+      ],
+      "top": {
+        "degree": 17,
+        "rows": 224,
+        "columns": 171,
+        "rank": 171
+      },
+      "affine_rank": 60
+    }
+  ]
+}
