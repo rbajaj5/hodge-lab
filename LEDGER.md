@@ -7597,3 +7597,14 @@ After [the audit](https://github.com/rbajaj5/hodge-lab/commit/d1eadeace1d550c629
 - [Skew draft](results/multiple-publication-20270102/reply-127.md) and [proof and checks](results/multiple-publication-20270102/skew-points.zip) under [Benjamin Diamond’s test](https://github.com/hodge-computer/sextics/discussions/127#discussioncomment-20987964). Keep the several-point hypotheses separate from the finite sixfold-line run.
 
 Verify this checkpoint remotely, check previews and the two threads again, and substitute only the verified attachment URLs. Both drafts disclose Codex assistance. No independent human review, Lean or protected verification, submission or acceptance. Tally unchanged at 36 discussion contributions, one closed maintenance PR and zero accepted authored solves.
+
+### Checkpoint 210 — 2 January 2027, 04:51 UTC · publication and readback
+
+Verified [checkpoint 209](https://github.com/rbajaj5/hodge-lab/commit/fb40eea31aa1ee33fd699ba51857263a39b70d77) on the remote before staging the two archives. Both complete threads matched the reads following the equation fixes in checkpoint 208, apart from retrieval time. Preview downloads matched the audited archives. Individual and full-thread readbacks confirmed each author, body, parent and permalink in the [outcome record](results/multiple-publication-20270102/outcome.json). The new replies were the only changes. Both public ZIPs returned HTTP 200 with byte-for-byte matches. Reloaded the live replies and checked the rendered mathematics in both.
+
+#### Replies 37 and 38
+
+37. **[Coupled Klein · 04:48:50 UTC](https://github.com/hodge-computer/sextics/discussions/116#discussioncomment-21005510)** under [post 31](https://github.com/hodge-computer/sextics/discussions/116#discussioncomment-21002910). The [9,922-byte packet](https://github.com/user-attachments/files/37094032/klein-septic-bound.zip) covers the new three-case reduction and its rank checks. The degree-seven exclusion uses the earlier normalization and four-weight calculation. [Published text](results/multiple-publication-20270102/published-116.md)
+38. **[Skew · 04:48:52 UTC](https://github.com/hodge-computer/sextics/discussions/127#discussioncomment-21005513)** under [Benjamin Diamond’s linear test](https://github.com/hodge-computer/sextics/discussions/127#discussioncomment-20987964). [The 31,542-byte packet](https://github.com/user-attachments/files/37094033/skew-points.zip) distinguishes the all-degree results under the several-point hypotheses from the 54 bounded tests on a sixfold line. [Published text](results/multiple-publication-20270102/published-127.md)
+
+**Tally after these replies** — **38 discussion contributions, one closed maintenance PR, zero accepted authored solves**. Display fixes and notebook maintenance do not add to the count. Both partial results disclose Codex assistance. No protected replay, solution submission or acceptance. Keep the ledger audit before future upstream actions.
